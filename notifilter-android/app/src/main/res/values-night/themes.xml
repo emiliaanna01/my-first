@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.NotiFilter" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#8AD6C9</item>
+        <item name="colorOnPrimary">#003731</item>
+        <item name="colorPrimaryContainer">#005048</item>
+        <item name="colorOnPrimaryContainer">#A6F2E5</item>
+        <item name="colorSecondaryContainer">#334B47</item>
+        <item name="colorOnSecondaryContainer">#CCE8E2</item>
+        <item name="colorSurface">#0F1513</item>
+        <item name="android:colorBackground">#0F1513</item>
+    </style>
+</resources>
