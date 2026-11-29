@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "IELTS is on 5 Dec (7 days). Today: the 60-minute timed Reading mock (Cambridge 18 Test 2). Nothing ticked done since 20 Oct; one session today restarts your streak.",
-    "Ask NSU for the English-medium letter now: Bologna QF, Kiel QF, Ulm, Hohenheim, Debrecen, BME and Brescia LMINT accept it.",
+    "IELTS is on 5 Dec (6 days). Today: update the Funds tab; tomorrow Cambridge 18 Test 2 Listening. Nothing ticked done since 20 Oct — one session restarts your streak.",
+    "Ask NSU for the English-medium letter now: Bologna QF, Kiel QF, Ulm, Mannheim, Hohenheim, Debrecen, BME and Brescia LMINT accept it or a similar form.",
     "Padua's Call Two for non-EU applicants opens 1 Dec (to 1 Mar); Corvinus MSc Finance early-bird deadline 20 Jan 2027.",
-    "Watch for the Stipendium Hungaricum 2027/28 call (still not out on 28 Nov) and Sapienza's pre-selection, expected from late December."
+    "Stipendium Hungaricum 2027/28 still says 'opening soon' (29 Nov); deadline is usually mid-January, so prepare documents now."
    ]
   },
   "sch": {
@@ -242,9 +242,9 @@
    ],
    "next": [
     "Eiffel backups: Bourgogne Europe by 4 Dec, Montpellier by 11 Dec. Paris-Saclay results due by 7 Dec. Only one university can nominate you.",
-    "Pick up to 3 Erasmus Mundus by 15 Dec: GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, EPOG or GLOBAL COOP 27 Jan.",
-    "Études en France: Master's deadline 15 Jan 2027; Eiffel files from universities by 6 Jan.",
-    "If you win a German or EU award, add Ulm MSc Finance (1 Feb – 15 Mar 2027) to your German list."
+    "Pick up to 3 Erasmus Mundus by 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan.",
+    "Études en France: Master's deadline 15 Jan 2027; Dauphine M1 Finance window 14 Jan – 24 Feb.",
+    "If you win a German or EU award, add Ulm (1 Feb – 15 Mar) and Mannheim MMFACT (1 Apr – 15 May 2027)."
    ]
   },
   "changedOn": "2026-11-24",
@@ -946,6 +946,30 @@
    "factor": "programmes",
    "link": "https://uni-ulm.de/en/mawi/master-in-finance/prospective-students/application",
    "verified": true
+  },
+  {
+   "id": "de-mannheim-mmfact-c1",
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "country": "de",
+   "title": "Mannheim finance Master: no GMAT, C1 English or a 40%-English degree form",
+   "detail": "Mannheim's MMFACT takes 2027/28 applications from 1 Apr to 15 May 2027, needs 36 ECTS in business and a 2.5 German grade, and accepts a university form for degrees taught at least 40% in English. No score change: self-funded Germany is still blocked by the Dhaka visa queue.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://www.bwl.uni-mannheim.de/en/programs/master/mmfact/application-information-mmfact/",
+   "verified": true
+  },
+  {
+   "id": "fr-dauphine-m1-finance-24feb",
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "country": "fr",
+   "title": "Paris Dauphine-PSL M1 Finance: 2027 applications 14 Jan – 24 Feb",
+   "detail": "Dauphine's official page lists a 14 Jan – 24 Feb 2027 window on MyCandidature for its Master's Year 1 in Finance, open to management bachelor's holders, with a file review and interview. Fees and an English-test rule are not stated.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://dauphine.psl.eu/en/training/masters-degrees/finance/finance-masters-year-1/admissions",
+   "verified": true
   }
  ],
  "picks": [
@@ -1507,6 +1531,32 @@
    "why": "Large public university in Rome with an English finance and risk track; the 2027/28 pre-selection is expected to open in late December.",
    "link": "https://www.uniroma1.it/en/admissions",
    "verified": false
+  },
+  {
+   "id": "de-mannheim-mmfact",
+   "name": "Mannheim: Master in Finance, Accounting and Taxation",
+   "country": "de",
+   "kind": "program",
+   "funding": "Public; BW non-EU fee €1,500/semester",
+   "deadline": "2027-05-15",
+   "added": "2026-11-29",
+   "fit": "medium",
+   "why": "Top German finance school with no GMAT requirement and an English-medium route; your 1.79 grade clears the 2.5 bar, but use it only with a German/EU award.",
+   "link": "https://www.bwl.uni-mannheim.de/en/programs/master/mmfact/application-information-mmfact/",
+   "verified": true
+  },
+  {
+   "id": "fr-dauphine-m1-finance",
+   "name": "Paris Dauphine-PSL: Master in Finance, Year 1",
+   "country": "fr",
+   "kind": "program",
+   "funding": "Fees not stated; Eiffel only via university nomination",
+   "deadline": "2027-02-24",
+   "added": "2026-11-29",
+   "fit": "medium",
+   "why": "A BBA Finance meets its management-bachelor rule, and the window (14 Jan – 24 Feb) falls after your IELTS result.",
+   "link": "https://dauphine.psl.eu/en/training/masters-degrees/finance/finance-masters-year-1/admissions",
+   "verified": true
   }
  ]
 }

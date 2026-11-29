@@ -320,6 +320,22 @@
   "verified": true
  },
  {
+  "id": "fr-dauphine-m1-finance",
+  "country": "France",
+  "deadline": "2027-02-24",
+  "deadlineNote": "2027 application window 14 Jan – 24 Feb 2027 on MyCandidature. Bangladeshi applicants also go through Études en France (Master's deadline 15 Jan 2027) – check which route Dauphine wants.",
+  "eligibility": "BAC+3 (180 ECTS) in management, applied economics or applied mathematics; English-language fluency; selection on file plus interview. Page does not name an English test or say whether an English-medium letter counts.",
+  "field": "Finance",
+  "fit": "medium",
+  "funding": "Tuition not shown on the admissions page (fees page marked work-in-progress). Eiffel needs a university nomination; Dauphine's Eiffel internal deadline for 2027 has likely passed.",
+  "kind": "program",
+  "link": "https://dauphine.psl.eu/en/training/masters-degrees/finance/finance-masters-year-1/admissions",
+  "name": "Université Paris Dauphine-PSL – Master in Finance, Year 1 (M1)",
+  "notes": "Official page read 2026-11-29. Highly selective; a BBA Finance fits the 'management' bachelor requirement. Language of instruction not stated on the page – confirm the English track before applying.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "boell",
   "country": "Germany",
   "deadline": "2027-03-01",
@@ -396,6 +412,22 @@
   "link": "https://dein-studium.uni-hohenheim.de/en/applying-and-enrollment/applying/applying-for-the-masters-in-economics-with-data-science",
   "name": "University of Hohenheim: MSc Economics with Data Science",
   "notes": "MOI-friendly: an English-taught bachelor's counts as English proof. Data/analytics angle fits your target. Self-funded German visa queue from Dhaka is still unpredictable, so treat as a backup or an option if you win an award. Non-EU fee figure is from Baden-Württemberg rules, not this page; confirm.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "de-mannheim-mmfact",
+  "country": "Germany",
+  "deadline": "2027-05-15",
+  "deadlineNote": "Fall 2027/28 application period 1 April – 15 May 2027 (page says dates may change).",
+  "eligibility": "Bachelor's with at least 36 ECTS in business administration; final grade 2.5 or better on the German scale (you are about 1.79). English at C1: accepted tests are in a fact sheet, or a degree taught at least 40% in English using Mannheim's form. GMAT/GRE not required (adds ranking points).",
+  "field": "Finance",
+  "fit": "medium",
+  "funding": "Public university; Baden-Württemberg charges non-EU students €1,500/semester plus the semester contribution (fee amount not shown on the application page – confirm on Mannheim's fees page).",
+  "kind": "program",
+  "link": "https://www.bwl.uni-mannheim.de/en/programs/master/mmfact/application-information-mmfact/",
+  "name": "University of Mannheim – Master in Finance, Accounting and Taxation (MMFACT)",
+  "notes": "Official page read 2026-11-29. Strong finance school with an English-medium route via the university form – ask NSU for the MOI letter. Germany self-funded is still blocked by the Dhaka visa queue, so treat this as a route only with a German/EU award.",
   "status": "to-check",
   "verified": true
  },
