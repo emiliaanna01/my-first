@@ -133,4 +133,24 @@ class EngineTest {
         val s = Matcher.suggestKeywords("Rate your experience with Pathao", "x.y")
         assertTrue(s, s.isNotBlank() && s.contains(" + "))
     }
+
+    // ---------- crypto / trading alerts (from user's screenshot) ----------
+    private val crypto = listOf(Presets.cryptoRule())
+    private fun cryptoDecide(pkg: String, title: String, text: String) = Engine.decideWith(noti(pkg, title, text), crypto, null, false)
+
+    @Test fun cryptoAlertsFromScreenshotBlocked() {
+        assertTrue(cryptoDecide("com.primexbt.trade", "🔥 BTC/USD: -1.24% move expected", "New trading idea — view analysis →").block)
+        assertTrue(cryptoDecide("a.b", "↘ BTC price alert", "BTC just dropped below \$59,000. Tap to view").block)
+        assertTrue(cryptoDecide("com.kubi.kucoin", "BTC Falls", "BTC falls below \$59000 and is now at \$58,9").block)
+        assertTrue(cryptoDecide("c.d", "BTC Price Plunge", "BTC price has fallen below 59000 USDT, now").block)
+        assertTrue(cryptoDecide("c.d", "ETH surges", "Ethereum is up 6% today").block)
+    }
+
+    @Test fun cryptoRuleKeepsOtherThings() {
+        assertFalse(cryptoDecide("weather", "29° in Dhaka", "Clear sky").block)
+        assertFalse(cryptoDecide("com.kubi.kucoin", "Withdrawal successful", "Your withdrawal of 0.01 BTC has been sent").block)
+        assertFalse(cryptoDecide("com.kubi.kucoin", "Security alert", "New login to your account. BTC price alert settings changed").block)
+        assertFalse(cryptoDecide("shop", "Price drop!", "Shoes now 20% off").block)
+        assertFalse(cryptoDecide("chat", "Sol", "Are you coming tonight?").block)
+    }
 }

@@ -57,6 +57,35 @@ object Presets {
     const val TAG_SMS_OTP = "sms-otp-allow"
     const val TAG_SMS_OPERATOR = "sms-operator-senders"
     const val TAG_SMS_PACKS = "sms-pack-offers"
+    const val TAG_CRYPTO = "crypto-price-alerts"
+
+    /** Bump when adding presets so existing installs get them on update. */
+    const val PRESET_VERSION = 2
+
+    /** Presets added after v1, applied once on upgrade. */
+    fun applyUpgrades(fromVersion: Int) {
+        if (fromVersion < 2 && !Repo.hasPreset(TAG_CRYPTO)) Repo.upsertRule(cryptoRule())
+    }
+
+    fun cryptoRule() = Rule(
+        name = "Crypto / trading price alerts (all apps)",
+        packages = mutableListOf(ALL_APPS),
+        action = RuleAction.BLOCK,
+        keywords = mutableListOf(
+            // "BTC falls below 59000", "BTC price plunge", "BTC/USD: -1.24% move expected"
+            "re:\\b(btc|bitcoin|eth|ethereum|crypto|usdt|bnb|sol|solana|xrp|doge|dogecoin|altcoins?|ton|ada|pepe|shib)\\b + " +
+                "re:\\b(price|drops?|dropped|dropping|falls?|fell|falling|plunges?|plunged|surges?|surged|soars?|soared|jumps?|jumped|" +
+                "pumps?|pumped|dumps?|dumped|crash(es|ed)?|rall(y|ies|ied)|moves?|moved|below|above|breaks?|broke|spikes?|spiked|alert)\\b",
+            "re:\\b(new )?trad(e|ing) (idea|signal)s?\\b",
+            "re:\\bmarket (update|analysis|outlook)\\b",
+            "re:[-+−]?[0-9]+(\\.[0-9]+)?%\\s*move",
+        ),
+        // Keep account and security messages from exchanges/wallets.
+        excludeKeywords = mutableListOf(
+            "re:\\b(otp|verification|verify|password|login|log-in|sign-in|security|withdraw(al)?|deposit(ed)?|received|sent|transfer(red)?)\\b",
+        ),
+        presetTag = TAG_CRYPTO,
+    )
 
     private val pathaoGuesses = listOf("com.pathao.driver", "com.pathao.drive", "com.pathao.rider", "com.pathao.partner")
 
@@ -73,6 +102,7 @@ object Presets {
     }
 
     fun applyAll(ctx: Context) {
+        if (!Repo.hasPreset(TAG_CRYPTO)) Repo.upsertRule(cryptoRule())
         applyPathao(ctx)
         applySmsOperators()
     }

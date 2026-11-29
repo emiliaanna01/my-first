@@ -48,7 +48,13 @@ object Repo {
         }
         if (!prefs.getBoolean("presetsApplied", false)) {
             Presets.applyAll(ctx)
-            prefs.edit().putBoolean("presetsApplied", true).apply()
+            prefs.edit().putBoolean("presetsApplied", true).putInt("presetVersion", Presets.PRESET_VERSION).apply()
+        } else {
+            val v = prefs.getInt("presetVersion", 1)
+            if (v < Presets.PRESET_VERSION) {
+                Presets.applyUpgrades(v)
+                prefs.edit().putInt("presetVersion", Presets.PRESET_VERSION).apply()
+            }
         }
     }
 
