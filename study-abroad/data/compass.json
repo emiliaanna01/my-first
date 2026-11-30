@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "IELTS is on 5 Dec (6 days). Today: update the Funds tab; tomorrow Cambridge 18 Test 2 Listening. Nothing ticked done since 20 Oct — one session restarts your streak.",
+    "IELTS is on 5 Dec (5 days). Today: Cambridge 18 Test 2 Listening (30 min). Nothing ticked done since 20 Oct — one session restarts your streak.",
+    "Padua Call Two for non-EU applicants opens 1 Dec (to 1 Mar); Corvinus MSc Finance early-bird deadline 20 Jan 2027.",
     "Ask NSU for the English-medium letter now: Bologna QF, Kiel QF, Ulm, Mannheim, Hohenheim, Debrecen, BME and Brescia LMINT accept it or a similar form.",
-    "Padua's Call Two for non-EU applicants opens 1 Dec (to 1 Mar); Corvinus MSc Finance early-bird deadline 20 Jan 2027.",
-    "Stipendium Hungaricum 2027/28 still says 'opening soon' (29 Nov); deadline is usually mid-January, so prepare documents now."
+    "Stipendium Hungaricum 2027/28 still says 'will open soon' (30 Nov); deadline is usually mid-January, so prepare documents now."
    ]
   },
   "sch": {
@@ -242,7 +242,7 @@
    ],
    "next": [
     "Eiffel backups: Bourgogne Europe by 4 Dec, Montpellier by 11 Dec. Paris-Saclay results due by 7 Dec. Only one university can nominate you.",
-    "Pick up to 3 Erasmus Mundus by 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan.",
+    "Pick up to 3 Erasmus Mundus by 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "Études en France: Master's deadline 15 Jan 2027; Dauphine M1 Finance window 14 Jan – 24 Feb.",
     "If you win a German or EU award, add Ulm (1 Feb – 15 Mar) and Mannheim MMFACT (1 Apr – 15 May 2027)."
    ]
@@ -970,6 +970,18 @@
    "factor": "programmes",
    "link": "https://dauphine.psl.eu/en/training/masters-degrees/finance/finance-masters-year-1/admissions",
    "verified": true
+  },
+  {
+   "id": "eu-egei-28feb",
+   "date": "2026-11-30",
+   "added": "2026-11-30",
+   "country": "eu",
+   "title": "Erasmus Mundus EGEI: economics master with a later 28 Feb 2027 deadline",
+   "detail": "About 10 full scholarships for 2027-28 through Bari, Lille, Ghent and others. It asks for IELTS 6.5 or proof of credits from an English-taught programme, and no GRE.",
+   "impact": "up",
+   "factor": "funding",
+   "link": "https://www.master-egei.eu/how-to-apply/",
+   "verified": true
   }
  ],
  "picks": [
@@ -1556,6 +1568,19 @@
    "fit": "medium",
    "why": "A BBA Finance meets its management-bachelor rule, and the window (14 Jan – 24 Feb) falls after your IELTS result.",
    "link": "https://dauphine.psl.eu/en/training/masters-degrees/finance/finance-masters-year-1/admissions",
+   "verified": true
+  },
+  {
+   "id": "emjm-egei",
+   "name": "Erasmus Mundus EGEI (Economics of Globalisation and European Integration)",
+   "country": "eu",
+   "kind": "scholarship",
+   "funding": "Full EMJM scholarship: fees + about €1,400/month",
+   "deadline": "2027-02-28",
+   "added": "2026-11-30",
+   "fit": "medium",
+   "why": "An economics-based EMJM whose scholarship deadline falls after your IELTS result, so it is a realistic third Erasmus pick.",
+   "link": "https://www.master-egei.eu/how-to-apply/",
    "verified": true
   }
  ]

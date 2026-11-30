@@ -336,6 +336,22 @@
   "verified": true
  },
  {
+  "id": "emjm-egei",
+  "country": "Erasmus Mundus (Italy Bari, France Lille, Belgium Ghent, Spain, Estonia)",
+  "deadline": "2027-02-28",
+  "deadlineNote": "Scholarship applicants (visa or not): 28 Feb 2027. Self-funded needing a visa: 30 Mar 2027.",
+  "eligibility": "180 ECTS in economics, applied economics or related; final-year students can apply with an expected-completion letter. IELTS 6.5 / TOEFL iBT 90, or proof of enough credits in an English-language programme (ask whether an NSU English-medium letter counts). No GRE/GMAT mentioned.",
+  "field": "Economics / international economics",
+  "fit": "medium",
+  "funding": "About 10 full EMJM scholarships for 2027-28: tuition (€8,000/yr) covered plus €1,400/month (the page also shows an older €1,000 figure, so confirm)",
+  "kind": "scholarship",
+  "link": "https://www.master-egei.eu/how-to-apply/",
+  "name": "Erasmus Mundus EGEI – Economics of Globalisation and European Integration",
+  "notes": "Read the official how-to-apply and scholarships pages on 30 Nov 2026. Later deadline than most EMJMs, so a good 3rd Erasmus pick after IELTS. Route includes Bari (Italy) and Lille (France). Contact: egei@uniba.it.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "boell",
   "country": "Germany",
   "deadline": "2027-03-01",
