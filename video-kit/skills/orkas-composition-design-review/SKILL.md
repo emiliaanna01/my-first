@@ -1,5 +1,5 @@
 ---
-name: composition-design-review
+name: orkas-composition-design-review
 description: Design review layer for OrkasVideoStudio COMPOSE previews and drafts. Review the complete snapshot index and inspect the cover and risky frames at full size before showing a visual preview. Return one complete, actionable repair set without opening another user gate.
 ---
 

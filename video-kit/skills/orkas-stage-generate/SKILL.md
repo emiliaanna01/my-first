@@ -1,5 +1,5 @@
 ---
-name: stage-generate
+name: orkas-stage-generate
 description: AI-generated footage plus execution of bounded semantic video-edit segments already approved by EDIT/AUTO. Generate per shot with `ovs video`, preserve signed reference/settings, then assemble. For recurring characters also read stage-consistency.
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: design-system-importer
+name: orkas-design-system-importer
 description: Reference-media and design-system input layer for OrkasVideoStudio. Treat reference images, videos, screenshots, brand guides, and design notes uniformly, compiling reproduce/edit/guide intent into executable spatial and temporal constraints.
 ---
 

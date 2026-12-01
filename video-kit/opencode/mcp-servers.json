@@ -1,0 +1,6 @@
+{
+  "elevenlabs": { "type": "remote", "url": "https://api.elevenlabs.io/v1/mcp" },
+  "heygen":     { "type": "remote", "url": "https://mcp.heygen.com/mcp/v1/" },
+  "higgsfield": { "type": "remote", "url": "https://mcp.higgsfield.ai/mcp" },
+  "figma":      { "type": "remote", "url": "https://mcp.figma.com/mcp" }
+}

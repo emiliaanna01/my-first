@@ -1,5 +1,5 @@
 ---
-name: stage-edit
+name: orkas-stage-edit
 description: Intelligent editing of real user-supplied footage—understand it with transcript/inspected-frame/scene/silence/quality evidence, then choose deterministic timeline operations or a constrained semantic AI edit. Trigger for repurpose, montage, cleanup, localization, narration, or local content changes.
 ---
 
