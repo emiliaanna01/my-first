@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "IELTS is on 5 Dec (5 days). Today: Cambridge 18 Test 2 Listening (30 min). Nothing ticked done since 20 Oct — one session restarts your streak.",
-    "Padua Call Two for non-EU applicants opens 1 Dec (to 1 Mar); Corvinus MSc Finance early-bird deadline 20 Jan 2027.",
-    "Ask NSU for the English-medium letter now: Bologna QF, Kiel QF, Ulm, Mannheim, Hohenheim, Debrecen, BME and Brescia LMINT accept it or a similar form.",
-    "Stipendium Hungaricum 2027/28 still says 'will open soon' (30 Nov); deadline is usually mid-January, so prepare documents now."
+    "IELTS is on 5 Dec (4 days). Today: Cambridge 18 Test 3 Reading mock (60 min). Nothing ticked done since 20 Oct, so one session today restarts your streak.",
+    "Padua Call Two is open now to 1 Mar 2027 (Accounting, Finance & Business Consulting, €60). Corvinus MSc Finance early-bird deadline is 20 Jan 2027.",
+    "Ask NSU for the English-medium (MOI) letter now: Bologna QF, Kiel QF, Ulm, Mannheim, Hohenheim, Debrecen, BME, Brescia LMINT and EMMIE accept it or a similar form.",
+    "Stipendium Hungaricum 2027/28 still says 'will open soon' (1 Dec); the deadline is usually mid-January, so get documents ready now."
    ]
   },
   "sch": {
@@ -241,7 +241,7 @@
     }
    ],
    "next": [
-    "Eiffel backups: Bourgogne Europe by 4 Dec, Montpellier by 11 Dec. Paris-Saclay results due by 7 Dec. Only one university can nominate you.",
+    "Eiffel: Bourgogne Europe internal deadline 4 Dec, Paris-Saclay results by 7 Dec, Montpellier by 11 Dec. Only one university can nominate you.",
     "Pick up to 3 Erasmus Mundus by 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "Études en France: Master's deadline 15 Jan 2027; Dauphine M1 Finance window 14 Jan – 24 Feb.",
     "If you win a German or EU award, add Ulm (1 Feb – 15 Mar) and Mannheim MMFACT (1 Apr – 15 May 2027)."
@@ -982,6 +982,30 @@
    "factor": "funding",
    "link": "https://www.master-egei.eu/how-to-apply/",
    "verified": true
+  },
+  {
+   "id": "it-padova-call2-open",
+   "date": "2026-12-01",
+   "added": "2026-12-01",
+   "country": "it",
+   "title": "Padua: Call Two for non-EU applicants is open until 1 Mar 2027",
+   "detail": "The official application page shows Call Two running 1 Dec 2026 to 1 Mar 2027 (23:59 CET) for the English-taught MSc Accounting, Finance & Business Consulting; fee €60, tuition €2,950/year, English B2. It is the last round for applicants abroad, and it closes after your IELTS result arrives.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://apply.unipd.it/courses/course/223-accounting-finance-business-consulting",
+   "verified": true
+  },
+  {
+   "id": "eu-emmie-moi-2027",
+   "date": "2026-12-01",
+   "added": "2026-12-01",
+   "country": "eu",
+   "title": "Erasmus Mundus EMMIE accepts an English-medium letter, but 2027 call isn't out",
+   "detail": "The impact-entrepreneurship EMJM (HEC Liège, Zagreb, Vilnius) takes any discipline and an MOI letter instead of an English test, with €1,400/month for 18 months. Its FAQ says the programme is being redesigned and the next recruitment 'should take place in 2027', so treat it as a backup.",
+   "impact": "watch",
+   "factor": "programmes",
+   "link": "https://www.emmie.uliege.be/cms/c_11384318/en/emmie-faq",
+   "verified": true
   }
  ],
  "picks": [
@@ -1581,6 +1605,19 @@
    "fit": "medium",
    "why": "An economics-based EMJM whose scholarship deadline falls after your IELTS result, so it is a realistic third Erasmus pick.",
    "link": "https://www.master-egei.eu/how-to-apply/",
+   "verified": true
+  },
+  {
+   "id": "emjm-emmie",
+   "name": "Erasmus Mundus EMMIE (Impact Entrepreneurship)",
+   "country": "eu",
+   "kind": "scholarship",
+   "funding": "€13,500 fee waived + €1,400/month for 18 months",
+   "deadline": null,
+   "added": "2026-12-01",
+   "fit": "medium",
+   "why": "Takes any bachelor's and your NSU English-medium letter instead of IELTS, but it's management rather than finance and its 2027 call isn't confirmed.",
+   "link": "https://www.emmie.uliege.be/cms/c_7951442/en/emmie-admission",
    "verified": true
   }
  ]

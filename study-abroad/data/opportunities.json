@@ -379,7 +379,7 @@
   "kind": "program",
   "link": "https://apply.unipd.it/courses/course/223-accounting-finance-business-consulting",
   "name": "University of Padua: MSc Accounting, Finance & Business Consulting",
-  "notes": "Read on the official apply.unipd.it page 2026-11-11. Same call dates and fee apply to Padua's MSc Computational Finance (needs maths, probability and statistics): https://apply.unipd.it/courses/course/219-computational-finance . The excellence scholarships go mainly to Call One applicants, so Call Two (after your 5 Dec IELTS) is the realistic route but with lower scholarship odds. Ask the admissions office whether a degree taught in English replaces the certificate.",
+  "notes": "Re-read on the official apply.unipd.it page 2026-12-01: Call Two runs 1 Dec 2026 – 1 Mar 2027, closing 23:59:59 CET; fee €60; tuition €2,950/year; English B2, C1 a plus. Read on the official apply.unipd.it page 2026-11-11. Same call dates and fee apply to Padua's MSc Computational Finance (needs maths, probability and statistics): https://apply.unipd.it/courses/course/219-computational-finance . The excellence scholarships go mainly to Call One applicants, so Call Two (after your 5 Dec IELTS) is the realistic route but with lower scholarship odds. Ask the admissions office whether a degree taught in English replaces the certificate.",
   "status": "to-check",
   "verified": true
  },
@@ -636,6 +636,22 @@
   "link": "https://bdma.ulb.ac.be/?p=45",
   "name": "Erasmus Mundus BDMA (Big Data Management and Analytics)",
   "notes": "Read the official programme page 2026-11-03: consortium ULB, UPC, CentraleSupélec, TU/e, Padova. Scholars cannot work while studying. Probably too technical for a BBA Finance profile unless you have programming and statistics coursework; check the application manual before spending a slot of your 3 Erasmus Mundus applications.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "emjm-emmie",
+  "country": "Erasmus Mundus (Belgium HEC Liège, Croatia ZSEM, Lithuania ISM)",
+  "deadline": null,
+  "deadlineNote": "No 2027 dates published. The official FAQ says the next recruitment 'should take place in 2027' and the programme is being redesigned, so a Sept 2027 start is not confirmed. Past cycles closed late Dec to early Jan.",
+  "eligibility": "Any discipline; undergraduate degree of at least 240 ECTS. No English test needed if your degree was taught in English: upload an MOI letter or a transcript stating English was the language of instruction.",
+  "field": "Management / entrepreneurship",
+  "fit": "medium",
+  "funding": "EMJM scholarship: €13,500 programme fee waived plus €1,400/month for up to 18 months; partial fee waivers for self-funded students",
+  "kind": "scholarship",
+  "link": "https://www.emmie.uliege.be/cms/c_7951442/en/emmie-admission",
+  "name": "Erasmus Mundus EMMIE – Master in Impact Entrepreneurship",
+  "notes": "Read the official admission, scholarships and FAQ pages on 1 Dec 2026. Accepts an NSU English-medium (MOI) letter instead of IELTS. 18 months, in person. Management rather than finance, so a backup Erasmus pick only if its 2027 call opens in time. FAQ: https://www.emmie.uliege.be/cms/c_11384318/en/emmie-faq",
   "status": "to-check",
   "verified": true
  },
