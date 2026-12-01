@@ -1,0 +1,10 @@
+{
+  "enabledPlugins": {
+    "hyperframes@hyperframes": true,
+    "video-shotcraft@motion-extras": true,
+    "motion-design-studio@frankx-motion": true,
+    "manim-skill@manim-skill": true,
+    "figma@claude-plugins-official": true,
+    "superpowers@claude-plugins-official": true
+  }
+}
