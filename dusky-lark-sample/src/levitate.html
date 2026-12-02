@@ -1,0 +1,88 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/local.css"><link rel="stylesheet" href="fonts/extra-local.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#777}
+.t{width:1080px;height:1350px;position:relative;overflow:hidden;margin-bottom:30px}
+.abs{position:absolute}
+.fl{position:absolute;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35)) drop-shadow(46px 72px 34px rgba(0,0,0,.48))}
+.fl2{position:absolute;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35)) drop-shadow(26px 40px 20px rgba(0,0,0,.45))}
+.box{position:absolute;filter:drop-shadow(0 4px 4px rgba(0,0,0,.5)) drop-shadow(14px 26px 30px rgba(0,0,0,.55))}
+.logo{position:absolute;left:0;right:0;top:58px;text-align:center}
+.logo img{width:64px;filter:brightness(0) invert(.93) sepia(.25)}
+.logo div{font-family:'Cormorant Garamond';font-weight:500;font-size:30px;letter-spacing:.42em;color:#efe7da;margin-top:6px;padding-left:.42em}
+.hl{position:absolute;left:40px;right:40px;bottom:62px;text-align:center;color:#f3ecdf}
+.hl .a{font-family:'Jost';font-size:25px;letter-spacing:.24em;text-transform:uppercase;opacity:.92}
+.hl .b{font-family:'Cormorant Garamond';font-weight:500;font-size:58px;letter-spacing:.06em;text-transform:uppercase;margin-top:8px;line-height:1}
+.hl .c{font-family:'Cormorant Garamond';font-style:italic;font-size:28px;color:#d9bd8a;margin-top:14px}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute">
+ <defs>
+  <radialGradient id="brass" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#fff6dc"/><stop offset=".18" stop-color="#e9c983"/><stop offset=".55" stop-color="#b48535"/><stop offset=".85" stop-color="#5b3c12"/><stop offset="1" stop-color="#3a260b"/></radialGradient>
+  <linearGradient id="cap" x1="0" x2="1"><stop offset="0" stop-color="#6e5a3a"/><stop offset=".4" stop-color="#e6d3a6"/><stop offset="1" stop-color="#5a4a30"/></linearGradient>
+  <linearGradient id="satin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfc4ae"/><stop offset=".25" stop-color="#fffaf0"/><stop offset=".45" stop-color="#d8ccb4"/><stop offset=".7" stop-color="#fbf5e8"/><stop offset="1" stop-color="#b9ab90"/></linearGradient>
+  <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="3"/><feColorMatrix type="matrix" values="0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .07 0"/></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="14"/></filter>
+  <symbol id="orn" viewBox="0 0 100 118">
+   <ellipse cx="62" cy="80" rx="40" ry="34" fill="#000" opacity=".35" filter="url(#soft)"/>
+   <circle cx="50" cy="68" r="46" fill="url(#brass)"/>
+   <ellipse cx="34" cy="48" rx="13" ry="8" fill="#fff" opacity=".55" transform="rotate(-35 34 48)"/>
+   <rect x="40" y="14" width="20" height="12" rx="3" fill="url(#cap)"/>
+   <path d="M44 14 C44 3, 56 3, 56 14" fill="none" stroke="#c9ab6e" stroke-width="3"/>
+  </symbol>
+ </defs>
+</svg>
+
+<!-- ================= A · HOLIDAY (evergreen) ================= -->
+<section class="t" id="LA" style="background:radial-gradient(ellipse 75% 60% at 50% 42%,#2f5545 0%,#1d3a2f 48%,#10241c 100%)">
+ <svg class="abs" width="1080" height="1350"><rect width="1080" height="1350" filter="url(#noise)"/>
+  <ellipse cx="540" cy="900" rx="460" ry="200" fill="#071510" opacity=".35" filter="url(#soft)"/></svg>
+ <div class="logo"><img src="img/logo.png"><div>DUSKY LARK</div></div>
+
+
+ <!-- sprigs & pinecone (low) -->
+ <img class="fl2" src="lev/sprig.png" style="left:40px;top:660px;width:300px;transform:rotate(18deg)">
+ <img class="fl2" src="lev/sprig.png" style="left:740px;top:680px;width:300px;transform:rotate(-24deg) scaleX(-1)">
+
+ <!-- open box -->
+ <img class="box" src="lev/box.png" style="left:250px;top:600px;width:580px;transform:rotate(-3deg)">
+
+ <!-- floating products -->
+ <img class="fl" src="lev/tumbler.png" style="left:205px;top:200px;height:470px;transform:rotate(-20deg)">
+ <img class="fl" src="lev/oil.png" style="left:748px;top:200px;height:280px;transform:rotate(15deg)">
+ <img class="fl" src="lev/cinnamon.png" style="left:520px;top:205px;height:215px;transform:rotate(62deg)">
+ <img class="fl" src="lev/pinecone.png" style="left:845px;top:560px;width:112px;transform:rotate(-15deg)">
+ <img class="fl" src="lev/pinecone.png" style="left:420px;top:470px;width:86px;transform:rotate(40deg)">
+
+ <!-- ornaments -->
+ <svg class="abs" style="left:610px;top:430px" width="74" height="88"><use href="#orn" width="74" height="88"/></svg>
+ <svg class="abs" style="left:960px;top:170px" width="54" height="64"><use href="#orn" width="54" height="64"/></svg>
+ <svg class="abs" style="left:70px;top:150px" width="62" height="74"><use href="#orn" width="62" height="74"/></svg>
+ <svg class="abs" style="left:120px;top:930px" width="92" height="109"><use href="#orn" width="92" height="109"/></svg>
+ <svg class="abs" style="left:890px;top:960px" width="66" height="78"><use href="#orn" width="66" height="78"/></svg>
+
+ <div class="abs" style="left:0;right:0;bottom:0;height:300px;background:linear-gradient(180deg,rgba(16,36,28,0),rgba(12,28,22,.92) 70%)"></div>
+ <div class="hl"><div class="a">This Christmas, give something they’ll keep</div><div class="b">Curated · Engraved · Kept</div><div class="c">Still shipping for Christmas · free U.S. shipping</div></div>
+</section>
+
+<!-- ================= B · CORPORATE (dusk navy) ================= -->
+<section class="t" id="LB" style="background:radial-gradient(ellipse 75% 60% at 50% 42%,#3b4e63 0%,#243344 48%,#121b26 100%)">
+ <svg class="abs" width="1080" height="1350"><rect width="1080" height="1350" filter="url(#noise)"/>
+  <ellipse cx="540" cy="930" rx="460" ry="200" fill="#060b12" opacity=".4" filter="url(#soft)"/></svg>
+ <div class="logo"><img src="img/logo.png"><div>DUSKY LARK</div></div>
+ <img class="fl2" src="lev/sprig.png" style="left:30px;top:720px;width:300px;transform:rotate(14deg)">
+ <img class="box" src="lev/box.png" style="left:210px;top:610px;width:580px;transform:rotate(3deg)">
+ <!-- the engraved logo box, lifted -->
+ <img class="fl" src="lev/lid.png" style="left:500px;top:200px;width:430px;transform:rotate(9deg)">
+ <img class="fl" src="lev/tumbler.png" style="left:230px;top:215px;height:440px;transform:rotate(-16deg)">
+ <img class="fl" src="lev/oil.png" style="left:70px;top:330px;height:230px;transform:rotate(-30deg)">
+ <img class="fl" src="lev/cinnamon.png" style="left:850px;top:640px;height:180px;transform:rotate(-40deg)">
+ <svg class="abs" style="left:450px;top:540px" width="62" height="74"><use href="#orn" width="66" height="78"/></svg>
+ <svg class="abs" style="left:955px;top:150px" width="52" height="62"><use href="#orn" width="52" height="62"/></svg>
+ <svg class="abs" style="left:110px;top:950px" width="84" height="100"><use href="#orn" width="84" height="100"/></svg>
+ <svg class="abs" style="left:880px;top:950px" width="60" height="71"><use href="#orn" width="60" height="71"/></svg>
+ <div class="abs" style="left:0;right:0;bottom:0;height:300px;background:linear-gradient(180deg,rgba(18,27,38,0),rgba(14,21,30,.93) 70%)"></div>
+ <div class="hl"><div class="a">The client gift they’ll actually keep</div><div class="b">Your logo, in solid wood</div><div class="c">Corporate holiday orders still open · DM “GIFTING”</div></div>
+</section>
+</body></html>
