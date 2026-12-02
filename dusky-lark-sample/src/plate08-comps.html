@@ -1,0 +1,92 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="fonts/local.css"><link rel="stylesheet" href="fonts/extra-local.css">
+<style>
+:root{--navy:#2E3949;--ink:#26303d;--paper:#efe6d6;--warm:#7a6a55;--terra:#A9583A;--grey:#F1F1F1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#888}
+.t{width:1080px;height:1350px;position:relative;overflow:hidden;margin-bottom:30px}
+.abs{position:absolute}
+.hand{font-family:'La Belle Aurore',cursive;color:var(--ink)}
+.cap{font-family:'Jost';letter-spacing:.32em;text-transform:uppercase}
+.cg{font-family:'Cormorant Garamond'}
+/* --- shared paper --- */
+.paper{background:#ece2d0}
+.paper .fib{position:absolute;inset:0}
+.cutshadow{filter:drop-shadow(0 2px 2px rgba(40,28,16,.45)) drop-shadow(0 18px 24px rgba(40,28,16,.30)) drop-shadow(0 50px 60px rgba(40,28,16,.22))}
+</style><style>
+.mount{position:absolute;background:#fbf8f1;padding:14px;box-shadow:0 2px 3px rgba(40,28,16,.25),0 14px 26px rgba(40,28,16,.22)}
+.mount img{display:block;width:100%;height:100%;object-fit:cover}
+.mount i{position:absolute;width:30px;height:30px;background:#2b2722}
+.mount i.a{left:4px;top:4px;clip-path:polygon(0 0,100% 0,0 100%)}.mount i.b{right:4px;top:4px;clip-path:polygon(0 0,100% 0,100% 100%)}
+.mount i.c{left:4px;bottom:4px;clip-path:polygon(0 0,0 100%,100% 100%)}.mount i.d{right:4px;bottom:4px;clip-path:polygon(100% 0,100% 100%,0 100%)}
+.tape{position:absolute;height:40px;background:rgba(222,208,178,.8);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.hd{position:absolute;left:96px;top:96px}
+.pg{position:absolute;right:96px;top:100px;font-family:'La Belle Aurore';font-size:30px;color:#7a6a55}
+.h2{font-family:'Cormorant Garamond';font-weight:400;color:#2E3949;line-height:1.02}
+.note{font-family:'Cormorant Garamond';font-style:italic;color:#7a6a55;line-height:1.3}
+.box{display:inline-block;width:34px;height:34px;border:2.5px solid #2E3949;border-radius:4px;margin-right:16px;vertical-align:-6px}
+</style></head><body>
+<section class="t paper" id="CA"><svg class="fib" width="1080" height="1350">
+  <defs>
+   <filter id="paperNA" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="3" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 .35  0 0 0 0 .27  0 0 0 0 .18  0 0 0 .10 0"/>
+   </filter>
+   <filter id="paperBA"><feTurbulence type="fractalNoise" baseFrequency=".006" numOctaves="3" seed="9"/><feColorMatrix type="matrix" values="0 0 0 0 .45  0 0 0 0 .33  0 0 0 0 .2  0 0 0 .22 0"/></filter>
+   <radialGradient id="vigA" cx="50%" cy="45%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#3a2a18" stop-opacity=".35"/></radialGradient>
+   <pattern id="gridA" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#8a7a60" stroke-opacity=".13" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1080" height="1350" fill="#ebe0cc"/>
+  <rect width="1080" height="1350" filter="url(#paperBA)"/>
+  <rect x="60" y="60" width="960" height="1230" fill="url(#gridA)"/>
+  <rect width="1080" height="1350" filter="url(#paperNA)"/>
+  <rect width="1080" height="1350" fill="url(#vigA)"/>
+  <!-- plate frame: double rule -->
+  <rect x="52" y="52" width="976" height="1246" fill="none" stroke="#2E3949" stroke-opacity=".75" stroke-width="2"/>
+  <rect x="62" y="62" width="956" height="1226" fill="none" stroke="#2E3949" stroke-opacity=".45" stroke-width="1"/>
+ </svg>
+ <div class="abs" style="left:96px;top:96px"><div class="cap" style="font-size:17px;color:var(--terra)">Plate Nº 08 · the first-night box</div>
+ <div class="cg" style="font-size:84px;line-height:1;color:var(--navy);margin-top:14px">Pizza Night</div>
+ <div class="cg" style="font-style:italic;font-size:32px;color:var(--warm);margin-top:8px">dinner, before the kitchen is unpacked</div></div>
+ <img class="abs cutshadow" src="cut/pizza.png" style="left:210px;top:330px;width:600px;transform:rotate(3deg)">
+ <svg class="abs" style="left:0;top:0" width="1080" height="1350"><g fill="none" stroke="#2E3949" stroke-width="1.6" stroke-dasharray="2 6" stroke-linecap="round">
+  <path d="M720 560 C 800 520, 860 480, 900 440"/><path d="M500 480 C 560 400, 700 330, 860 320"/><path d="M380 640 C 300 640, 200 640, 140 680"/><path d="M560 1060 C 640 1130, 760 1150, 880 1150"/><path d="M290 980 C 230 1050, 180 1100, 150 1130"/></g>
+  <g fill="#2E3949"><circle cx="720" cy="560" r="6"/><circle cx="500" cy="480" r="6"/><circle cx="380" cy="640" r="6"/><circle cx="560" cy="1060" r="6"/><circle cx="290" cy="980" r="6"/></g></svg>
+ <div class="abs hand" style="left:862px;top:280px;font-size:28px;line-height:1.05;width:200px">i. Tuscan herb<br>olive oil</div>
+ <div class="abs hand" style="left:900px;top:400px;font-size:28px;line-height:1.05;width:160px">ii. crust kit<br>&amp; sauce</div>
+ <div class="abs hand" style="left:80px;top:690px;font-size:28px;line-height:1.05;width:200px">iii. garlic-stuffed<br>olives</div>
+ <div class="abs hand" style="left:860px;top:1160px;font-size:28px;line-height:1.05;width:200px">iv. red wine<br>&amp; garlic salami</div>
+ <div class="abs hand" style="left:90px;top:1140px;font-size:28px;line-height:1.05;width:220px">v. a slicer, engraved<br>with their names</div>
+ <div class="abs cap" style="right:70px;bottom:28px;font-size:13px;color:#A9583A;opacity:.8">rough comp</div></section><section class="t" id="CB" style="background:#d9cdb8">
+ <svg class="abs" width="1080" height="1350"><defs><filter id="bn"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" seed="12"/><feColorMatrix type="matrix" values="0 0 0 0 .3 0 0 0 0 .25 0 0 0 0 .18 0 0 0 .12 0"/></filter>
+  <filter id="stain"><feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="4" seed="5"/><feColorMatrix type="matrix" values="0 0 0 0 .55 0 0 0 0 .4 0 0 0 0 .2 0 0 0 .25 -.05"/></filter></defs>
+  <rect width="1080" height="1350" fill="#cdbfa6"/><rect width="1080" height="1350" filter="url(#bn)"/></svg>
+ <div class="abs" style="left:70px;top:150px;width:940px;height:1060px;background:#f6efe2;box-shadow:0 3px 4px rgba(40,28,16,.25),0 24px 40px rgba(40,28,16,.28);transform:rotate(-1.2deg);overflow:hidden">
+  <svg class="abs" width="940" height="1060"><rect width="940" height="1060" filter="url(#stain)"/>
+   <g stroke="#9fb4c9" stroke-width="1.4" opacity=".7"><line x1="0" x2="940" y1="250" y2="250"/><line x1="0" x2="940" y1="312" y2="312"/><line x1="0" x2="940" y1="374" y2="374"/><line x1="0" x2="940" y1="436" y2="436"/><line x1="0" x2="940" y1="498" y2="498"/><line x1="0" x2="940" y1="560" y2="560"/><line x1="0" x2="940" y1="622" y2="622"/><line x1="0" x2="940" y1="684" y2="684"/><line x1="0" x2="940" y1="746" y2="746"/><line x1="0" x2="940" y1="808" y2="808"/><line x1="0" x2="940" y1="870" y2="870"/><line x1="0" x2="940" y1="932" y2="932"/><line x1="0" x2="940" y1="994" y2="994"/><line x1="0" x2="940" y1="1056" y2="1056"/></g><line x1="0" x2="940" y1="190" y2="190" stroke="#c96a5a" stroke-width="2.2"/></svg>
+  <div class="abs cap" style="left:50px;top:40px;font-size:16px;color:#A9583A">Plate Nº 08 · from the Dusky Lark kitchen</div>
+  <div class="abs hand" style="left:50px;top:80px;font-size:66px;color:#2E3949">First-Night Pizza</div>
+  <div class="abs hand" style="left:52px;top:200px;font-size:30px;color:#7a6a55">serves two, in a home still full of boxes</div>
+  <div class="abs hand" style="left:60px;top:262px;font-size:34px;line-height:62px;color:#2E3949;width:520px">
+   ☐ one crust kit &amp; sauce<br>☐ Tuscan herb olive oil<br>☐ garlic-stuffed olives<br>☐ red wine &amp; garlic salami<br>☐ one engraved slicer<br>&nbsp;&nbsp;<span style="color:#A9583A">method:</span><br>1. find the oven<br>2. unpack nothing else<br>3. eat on the floor, together</div>
+  <div class="abs" style="left:560px;top:250px;width:340px;height:440px;background:#fff;padding:12px;transform:rotate(4deg);box-shadow:0 8px 18px rgba(40,28,16,.25)"><div style="width:100%;height:100%;background:url(img/IMG_7255.jpg) 50% 45%/cover"></div></div>
+  <svg class="abs" style="left:640px;top:220px" width="60" height="110" viewBox="0 0 60 110"><path d="M20 100 V25 a12 12 0 0 1 24 0 V85 a8 8 0 0 1 -16 0 V35" fill="none" stroke="#8d8d8d" stroke-width="4" stroke-linecap="round"/></svg>
+ </div>
+ <div class="abs" style="left:0;right:0;bottom:60px;text-align:center"><span class="cap" style="font-size:16px;color:#2E3949">Dusky Lark · closing gifts, engraved to order</span></div>
+ <div class="abs cap" style="right:70px;bottom:28px;font-size:13px;color:#A9583A;opacity:.8">rough comp</div></section><section class="t" id="CC" style="background:#F1F1F1">
+ <svg class="abs" width="1080" height="1350"><defs><pattern id="bp" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#2E3949" stroke-opacity=".07"/></pattern></defs>
+  <rect width="1080" height="1350" fill="url(#bp)"/><g fill="none" stroke="#2E3949" stroke-width="7" stroke-linecap="square">
+ <path d="M110 300 H970 V1150 H110 Z"/><path d="M560 300 V640"/><path d="M560 760 V1150"/><path d="M110 720 H420"/><path d="M500 720 H560"/></g>
+ <g fill="none" stroke="#2E3949" stroke-width="2"><path d="M420 720 A80 80 0 0 1 500 640" /><path d="M560 640 A120 120 0 0 1 680 760" /></g>
+ <g stroke="#2E3949" stroke-width="1.4" fill="none" opacity=".6"><rect x="140" y="330" width="380" height="60"/><circle cx="200" cy="360" r="18"/><circle cx="270" cy="360" r="18"/><rect x="380" y="335" width="110" height="50"/></g>
+ <g stroke="#A9583A" stroke-width="1.5"><path d="M110 1200 H970"/><path d="M110 1188 V1212 M970 1188 V1212"/></g></svg>
+ <div class="abs" style="left:110px;top:90px"><div class="cap" style="font-size:17px;color:#A9583A">Plate Nº 08 · unit 2B, first night</div>
+  <div class="cg" style="font-size:80px;line-height:1;color:#2E3949;margin-top:12px">The keys are yours.<br><i>Dinner’s in the box.</i></div></div>
+ <div class="abs cap" style="left:150px;top:410px;font-size:15px;color:#2E3949;opacity:.7">Kitchen · still in boxes</div>
+ <div class="abs cap" style="left:610px;top:340px;font-size:15px;color:#2E3949;opacity:.7">Living room</div>
+ <div class="abs cap" style="left:150px;top:760px;font-size:15px;color:#2E3949;opacity:.7">Bedroom</div>
+ <img class="abs cutshadow" src="cut/pizza.png" style="left:600px;top:560px;width:330px;transform:rotate(-6deg)">
+ <div class="abs hand" style="left:600px;top:985px;font-size:30px;color:#A9583A;width:360px;transform:rotate(-3deg)">← the only thing<br>unpacked tonight</div>
+ <div class="abs cap" style="left:110px;top:1222px;font-size:15px;color:#A9583A">For the buyers who just got the keys · Dusky Lark closing gifts</div>
+ <div class="abs cap" style="right:70px;bottom:28px;font-size:13px;color:#A9583A;opacity:.8">rough comp</div></section>
+</body></html>
