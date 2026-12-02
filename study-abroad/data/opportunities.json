@@ -416,6 +416,22 @@
   "verified": true
  },
  {
+  "id": "emjm-qem",
+  "country": "France / Italy (also Belgium, Spain, Poland, USA)",
+  "deadline": "2027-05-10",
+  "deadlineNote": "The 2027/29 dates are not posted yet. The 2026-28 cohort's self-funding round ran 18 Nov 2025 – 30 Jun 2026, so expect a similar autumn-to-June window and an earlier scholarship date.",
+  "eligibility": "Official page does not state English-proof rules; check the admission page and ask if an NSU English-medium letter is accepted. Strong maths and economics background expected.",
+  "field": "Quantitative economics and econometrics (Paris 1 Panthéon-Sorbonne, Ca' Foscari Venice and partners)",
+  "fit": "medium",
+  "funding": "Erasmus Mundus scholarships exist for selected students; self-funded round also offered",
+  "kind": "program",
+  "link": "https://master-economics-qem.eu",
+  "name": "Erasmus Mundus QEM (Models and Methods of Quantitative Economics)",
+  "notes": "Read 2026-10-27 on the programme site. Re-checked 2026-12-02 on QEM's application page (https://sites.google.com/view/welcometoerasmus-qem/application-and-practical-information/when-to-apply, run by the consortium, Paris 1 contact): cohort 2027-2029 non-EU deadline is 10 May 2027, decisions by 20 May, and QEM is NOT offering Erasmus Mundus scholarships for 2027-2029, only 'other financial aids'. Low priority unless you can self-fund.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "de-hohenheim-eds",
   "country": "Germany",
   "deadline": "2027-05-15",
@@ -672,22 +688,6 @@
   "verified": true
  },
  {
-  "id": "emjm-qem",
-  "country": "France / Italy (also Belgium, Spain, Poland, USA)",
-  "deadline": null,
-  "deadlineNote": "The 2027/29 dates are not posted yet. The 2026-28 cohort's self-funding round ran 18 Nov 2025 – 30 Jun 2026, so expect a similar autumn-to-June window and an earlier scholarship date.",
-  "eligibility": "Official page does not state English-proof rules; check the admission page and ask if an NSU English-medium letter is accepted. Strong maths and economics background expected.",
-  "field": "Quantitative economics and econometrics (Paris 1 Panthéon-Sorbonne, Ca' Foscari Venice and partners)",
-  "fit": "medium",
-  "funding": "Erasmus Mundus scholarships exist for selected students; self-funded round also offered",
-  "kind": "program",
-  "link": "https://master-economics-qem.eu",
-  "name": "Erasmus Mundus QEM (Models and Methods of Quantitative Economics)",
-  "notes": "Read 2026-10-27 on the programme site: lists France, Italy, Belgium, Spain, Poland and the USA as study locations, and points to a Funding page for scholarships. Quantitative rather than pure finance, so check it fits your maths. Watch for the 2027/29 call.",
-  "status": "to-check",
-  "verified": true
- },
- {
   "id": "eu-findata",
   "country": "EU (Czech Republic / Cyprus / Italy / Lithuania)",
   "deadline": null,
@@ -844,6 +844,22 @@
   "link": "https://www.esteri.it/en/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/progetti-speciali/invest-your-talent-in-italy/",
   "name": "Invest Your Talent in Italy",
   "notes": "Checked 2026-10-26 via Politecnico di Torino and Salento pages; re-read the ministry page 2026-10-27: the 2026/27 call closed 11 May 2026 (6 pm Italian time), a nine-month scholarship, and no later call is listed yet. The page does not list eligible countries, so confirm Bangladesh in the next call. Application portal: investyourtalentapplication.esteri.it. You must first be accepted or pre-select a participating programme.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "it-maeci",
+  "country": "Italy",
+  "deadline": null,
+  "deadlineNote": "2027/28 call not out yet. The 2026/27 call was announced by the Dhaka embassy on 15 Mar 2026 and closed 26 Mar 2026 (2 pm Italian time), so expect a short March 2027 window on studyinitaly.esteri.it.",
+  "eligibility": "Foreign students residing abroad; apply online after registering on the Study in Italy portal. The Dhaka embassy page does not list age limits or the country list; check the call PDF when published. You need an admission/pre-enrolment for an Italian Master's.",
+  "field": "Any Master's (2nd cycle) at a state or recognised Italian university, incl. finance/economics",
+  "fit": "medium",
+  "funding": "€1,200 per month (2026/27 rate; was €1,000 in 2025/26)",
+  "kind": "scholarship",
+  "link": "https://ambdhaka.esteri.it/en/?p=5195",
+  "name": "Italian Government (MAECI) Study in Italy scholarship 2027/28",
+  "notes": "Read the Embassy of Italy Dhaka notice 2026-12-02. Separate from Invest Your Talent and from regional DSU. The window last year was only 11 days, so have your Italian programme chosen and documents scanned by early March 2027. Ca' Foscari notes the bachelor's degree must already be obtained before applying, so confirm your NSU graduation month.",
   "status": "to-check",
   "verified": true
  },

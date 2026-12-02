@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "IELTS is on 5 Dec (4 days). Today: Cambridge 18 Test 3 Reading mock (60 min). Nothing ticked done since 20 Oct, so one session today restarts your streak.",
-    "Padua Call Two is open now to 1 Mar 2027 (Accounting, Finance & Business Consulting, €60). Corvinus MSc Finance early-bird deadline is 20 Jan 2027.",
-    "Ask NSU for the English-medium (MOI) letter now: Bologna QF, Kiel QF, Ulm, Mannheim, Hohenheim, Debrecen, BME, Brescia LMINT and EMMIE accept it or a similar form.",
-    "Stipendium Hungaricum 2027/28 still says 'will open soon' (1 Dec); the deadline is usually mid-January, so get documents ready now."
+    "IELTS is on 5 Dec (3 days). Today: one Writing Task 2 essay in 40 min (45-min session). Nothing ticked done since 20 Oct, so one session today restarts your streak.",
+    "Ask NSU for the English-medium (MOI) letter now: EPOG, Bologna QF, Kiel QF, Ulm, Mannheim, Hohenheim, Debrecen, BME, Brescia LMINT and EMMIE accept it or a similar form.",
+    "Stipendium Hungaricum 2027/28 still says 'will open soon' (2 Dec); Bangladesh's ministry circular usually comes mid-December. Corvinus MSc Finance early-bird deadline is 20 Jan 2027.",
+    "Italy: Padua Call Two is open to 1 Mar 2027; the Italian Government (MAECI) €1,200/month scholarship should open around March 2027, so pick your Italian programme by then."
    ]
   },
   "sch": {
@@ -242,7 +242,7 @@
    ],
    "next": [
     "Eiffel: Bourgogne Europe internal deadline 4 Dec, Paris-Saclay results by 7 Dec, Montpellier by 11 Dec. Only one university can nominate you.",
-    "Pick up to 3 Erasmus Mundus by 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
+    "Pick up to 3 Erasmus Mundus by 15 Dec: EMLE 31 Dec (non-EU), GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb. Drop QEM: no EM scholarships for 2027–29.",
     "Études en France: Master's deadline 15 Jan 2027; Dauphine M1 Finance window 14 Jan – 24 Feb.",
     "If you win a German or EU award, add Ulm (1 Feb – 15 Mar) and Mannheim MMFACT (1 Apr – 15 May 2027)."
    ]
@@ -1006,6 +1006,42 @@
    "factor": "programmes",
    "link": "https://www.emmie.uliege.be/cms/c_11384318/en/emmie-faq",
    "verified": true
+  },
+  {
+   "id": "de-bafoeg-2027-funds",
+   "date": "2026-08-14",
+   "added": "2026-12-02",
+   "country": "de",
+   "title": "Germany: draft BAföG law raises student rates for 2027/28, blocked sum likely to follow",
+   "detail": "The government bill (Bundesrat 457/26) lifts the housing allowance from €380 to €440 from April 2027 and the base rate to €503 from winter 2027/28, still in parliament. The visa blocked account tracks BAföG, so expect more than today's €11,904 for a 2027 start; cost score unchanged until the embassy sets a figure.",
+   "impact": "watch",
+   "factor": "cost",
+   "link": "https://dserver.bundestag.de/brd/2026/0457-26.pdf",
+   "verified": true
+  },
+  {
+   "id": "it-maeci-1200",
+   "date": "2026-03-15",
+   "added": "2026-12-02",
+   "country": "it",
+   "title": "Italian Government (MAECI) scholarship: €1,200/month, short March window",
+   "detail": "The Dhaka embassy announced the 2026/27 grants on 15 Mar 2026 with a 26 Mar deadline, for Master's at Italian state or recognised universities. The 2027/28 call should come around March 2027.",
+   "impact": "up",
+   "factor": "funding",
+   "link": "https://ambdhaka.esteri.it/en/?p=5195",
+   "verified": true
+  },
+  {
+   "id": "eu-qem-no-emjm-2027",
+   "date": "2026-12-02",
+   "added": "2026-12-02",
+   "country": "eu",
+   "title": "Erasmus Mundus QEM offers no EM scholarships for 2027–2029",
+   "detail": "QEM's application page says the 2027–2029 cohort has no Erasmus Mundus scholarships; the non-EU deadline is 10 May 2027. It is a self-funded option only.",
+   "impact": "down",
+   "factor": "funding",
+   "link": "https://sites.google.com/view/welcometoerasmus-qem/application-and-practical-information/when-to-apply",
+   "verified": false
   }
  ],
  "picks": [
@@ -1618,6 +1654,19 @@
    "fit": "medium",
    "why": "Takes any bachelor's and your NSU English-medium letter instead of IELTS, but it's management rather than finance and its 2027 call isn't confirmed.",
    "link": "https://www.emmie.uliege.be/cms/c_7951442/en/emmie-admission",
+   "verified": true
+  },
+  {
+   "id": "it-maeci",
+   "name": "Italian Government (MAECI) Study in Italy scholarship 2027/28",
+   "country": "it",
+   "kind": "scholarship",
+   "funding": "€1,200/month",
+   "deadline": null,
+   "added": "2026-12-02",
+   "fit": "medium",
+   "why": "A national award open to any Master's in Italy that you can stack with an Italian admission; the window is short, so have your programme chosen by early March.",
+   "link": "https://ambdhaka.esteri.it/en/?p=5195",
    "verified": true
   }
  ]
