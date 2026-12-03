@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "IELTS is on 5 Dec (3 days). Today: one Writing Task 2 essay in 40 min (45-min session). Nothing ticked done since 20 Oct, so one session today restarts your streak.",
-    "Ask NSU for the English-medium (MOI) letter now: EPOG, Bologna QF, Kiel QF, Ulm, Mannheim, Hohenheim, Debrecen, BME, Brescia LMINT and EMMIE accept it or a similar form.",
-    "Stipendium Hungaricum 2027/28 still says 'will open soon' (2 Dec); Bangladesh's ministry circular usually comes mid-December. Corvinus MSc Finance early-bird deadline is 20 Jan 2027.",
-    "Italy: Padua Call Two is open to 1 Mar 2027; the Italian Government (MAECI) €1,200/month scholarship should open around March 2027, so pick your Italian programme by then."
+    "IELTS is on 5 Dec (2 days). Today: 30-minute light review of your error list and 2 model essays, nothing new. Nothing ticked done since 20 Oct, so tick this one.",
+    "Ask NSU for the English-medium (MOI) letter now: Milano-Bicocca International Economics (deadline 22 Dec), Bologna QF, Kiel QF, Ulm, Hohenheim, Debrecen, BME and EPOG accept an English-taught degree.",
+    "Stipendium Hungaricum 2027/28 still says 'will open soon' (3 Dec); Bangladesh's ministry circular usually comes mid-December. Corvinus MSc Finance early-bird deadline is 20 Jan 2027.",
+    "Italy: Bicocca 22 Dec (auto-considered for a €10,000 scholarship), Padua Call Two to 1 Mar 2027, MAECI €1,200/month scholarship expected in March."
    ]
   },
   "sch": {
@@ -241,8 +241,8 @@
     }
    ],
    "next": [
-    "Eiffel: Bourgogne Europe internal deadline 4 Dec, Paris-Saclay results by 7 Dec, Montpellier by 11 Dec. Only one university can nominate you.",
-    "Pick up to 3 Erasmus Mundus by 15 Dec: EMLE 31 Dec (non-EU), GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb. Drop QEM: no EM scholarships for 2027–29.",
+    "Eiffel: Bourgogne Europe internal deadline is tomorrow (4 Dec), Paris-Saclay results by 7 Dec, Montpellier by 11 Dec. Only one university can nominate you.",
+    "Pick up to 3 Erasmus Mundus by 15 Dec: EMLE 31 Dec (non-EU), GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "Études en France: Master's deadline 15 Jan 2027; Dauphine M1 Finance window 14 Jan – 24 Feb.",
     "If you win a German or EU award, add Ulm (1 Feb – 15 Mar) and Mannheim MMFACT (1 Apr – 15 May 2027)."
    ]
@@ -1042,6 +1042,18 @@
    "factor": "funding",
    "link": "https://sites.google.com/view/welcometoerasmus-qem/application-and-practical-information/when-to-apply",
    "verified": false
+  },
+  {
+   "id": "it-unimib-inteco-22dec",
+   "date": "2026-12-03",
+   "added": "2026-12-03",
+   "country": "it",
+   "title": "Milano-Bicocca English MSc International Economics: 2027/28 round closes 22 Dec",
+   "detail": "The official apply page lists a 22 Dec 2026 deadline and waives the English test for a degree taught fully in English. Every English-taught Bicocca Master's also competes automatically for one €10,000/year scholarship with a fee waiver.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://apply.unimib.it/courses/course/59-international-economics",
+   "verified": true
   }
  ],
  "picks": [
@@ -1667,6 +1679,32 @@
    "fit": "medium",
    "why": "A national award open to any Master's in Italy that you can stack with an Italian admission; the window is short, so have your programme chosen by early March.",
    "link": "https://ambdhaka.esteri.it/en/?p=5195",
+   "verified": true
+  },
+  {
+   "id": "it-unimib-inteco",
+   "name": "Milano-Bicocca MSc International Economics (English)",
+   "country": "it",
+   "kind": "program",
+   "funding": "€30 fee; income-based tuition; auto-considered for €10,000/yr Bicocca scholarship",
+   "deadline": "2026-12-22",
+   "added": "2026-12-03",
+   "fit": "high",
+   "why": "An English-taught economics Master's in Milan that accepts your NSU English-medium degree instead of IELTS and closes early, on 22 Dec.",
+   "link": "https://apply.unimib.it/courses/course/59-international-economics",
+   "verified": true
+  },
+  {
+   "id": "it-unimib-bisp",
+   "name": "Bicocca International Scholarship",
+   "country": "it",
+   "kind": "scholarship",
+   "funding": "€10,000/year + fee waiver",
+   "deadline": null,
+   "added": "2026-12-03",
+   "fit": "medium",
+   "why": "No extra form: applying to a Bicocca English-taught Master's in the first round puts you in the running for one award per programme.",
+   "link": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
    "verified": true
   }
  ]

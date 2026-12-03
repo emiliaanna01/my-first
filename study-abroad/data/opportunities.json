@@ -112,6 +112,22 @@
   "verified": true
  },
  {
+  "id": "it-unimib-inteco",
+  "country": "Italy",
+  "deadline": "2026-12-22",
+  "deadlineNote": "2027/28 round on the official apply page closes 22 Dec 2026, 23:59:59 CET. The page doesn't say whether later rounds follow for applicants who need a visa, so treat 22 Dec as the safe date.",
+  "eligibility": "Bachelor's degree; economics or a related degree preferred, academic background assessed, interview possible. English B2 for enrolment, but a degree taught entirely in English exempts you, so the NSU English-medium (MOI) letter should cover it. No GRE/GMAT listed.",
+  "field": "Economics",
+  "fit": "high",
+  "funding": "Tuition set by course and your country of income (see Bicocca's fees page); €30 application fee and €150 deposit. Every English-taught Bicocca Master's is automatically in the running for one Bicocca International Scholarship (€10,000/year + fee waiver) and Lombardy's DSU grant.",
+  "kind": "program",
+  "link": "https://apply.unimib.it/courses/course/59-international-economics",
+  "name": "University of Milano-Bicocca: MSc International Economics (English-taught)",
+  "notes": "MOI-friendly. Official apply.unimib.it page read 2026-12-03: intake 2027/28, deadline 22 Dec 2026. Bicocca's finance Master's (Economia e finanza) is taught in Italian, so this is its English economics option. Needs Universitaly pre-enrolment later for the visa.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "emjm-emle",
   "country": "EU (Germany / Italy / Netherlands and partners)",
   "deadline": "2026-12-31",
@@ -972,6 +988,22 @@
   "link": "https://mef.cdl.unimi.it/en/enrolment",
   "name": "University of Milan: MSc Finance and Economics (MEF)",
   "notes": "Read on 13 Nov 2026; the page still shows Admission 2026/2027. NSU English-medium letter will NOT work here: needs IELTS (or the SLAM test). Check again in January for the 2027/28 notice.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "it-unimib-bisp",
+  "country": "Italy",
+  "deadline": null,
+  "deadlineNote": "No separate form: you are considered when you apply to an English-taught programme. 2026/27 terms gave priority to first-call applicants; the 2027/28 call isn't published yet.",
+  "eligibility": "Non-Italian citizen, previous degree obtained abroad, not living in Italy; top-ranked admitted student per programme, and you must confirm enrolment by the stated date.",
+  "field": "Any English-taught Master's (e.g. International Economics)",
+  "fit": "medium",
+  "funding": "€10,000 per year (gross) plus tuition-fee exemption; one award per English-taught programme",
+  "kind": "scholarship",
+  "link": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
+  "name": "Bicocca International Scholarship (University of Milano-Bicocca)",
+  "notes": "Official page read 2026-12-03 (shows the 2026/27 call; open-access enrolment had to be confirmed by 15 Mar 2026). Only one award per programme, so it's competitive; apply in the first round (22 Dec for International Economics).",
   "status": "to-check",
   "verified": true
  },
