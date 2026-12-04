@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "IELTS is on 5 Dec (2 days). Today: 30-minute light review of your error list and 2 model essays, nothing new. Nothing ticked done since 20 Oct, so tick this one.",
-    "Ask NSU for the English-medium (MOI) letter now: Milano-Bicocca International Economics (deadline 22 Dec), Bologna QF, Kiel QF, Ulm, Hohenheim, Debrecen, BME and EPOG accept an English-taught degree.",
-    "Stipendium Hungaricum 2027/28 still says 'will open soon' (3 Dec); Bangladesh's ministry circular usually comes mid-December. Corvinus MSc Finance early-bird deadline is 20 Jan 2027.",
-    "Italy: Bicocca 22 Dec (auto-considered for a €10,000 scholarship), Padua Call Two to 1 Mar 2027, MAECI €1,200/month scholarship expected in March."
+    "IELTS is tomorrow (5 Dec). Today: 30-minute light review only, then rest; bring your passport and arrive 45 minutes early. Tick today's session done.",
+    "Ask NSU for the English-medium (MOI) letter: Milano-Bicocca International Economics (deadline 22 Dec), Bologna QF, Frankfurt MMF, Kiel QF, Ulm, Hohenheim, Debrecen, BME and EPOG accept it.",
+    "Stipendium Hungaricum 2027/28 still says 'will open soon'; pick up to 3 of Corvinus, BME, Debrecen and MATE now. Corvinus early-bird deadline is 20 Jan 2027.",
+    "Italy: Bicocca 22 Dec (auto-considered for a €10,000 scholarship); Padua Call Two to 1 Mar 2027 (excellence awards mostly went to Call One)."
    ]
   },
   "sch": {
@@ -241,10 +241,10 @@
     }
    ],
    "next": [
-    "Eiffel: Bourgogne Europe internal deadline is tomorrow (4 Dec), Paris-Saclay results by 7 Dec, Montpellier by 11 Dec. Only one university can nominate you.",
+    "Eiffel: Montpellier nominations close 11 Dec; Campus France closes 6 Jan 2027. Only one university can nominate you.",
     "Pick up to 3 Erasmus Mundus by 15 Dec: EMLE 31 Dec (non-EU), GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "Études en France: Master's deadline 15 Jan 2027; Dauphine M1 Finance window 14 Jan – 24 Feb.",
-    "If you win a German or EU award, add Ulm (1 Feb – 15 Mar) and Mannheim MMFACT (1 Apr – 15 May 2027)."
+    "If you win a German or EU award, add Frankfurt MMF (opens 2 Jan, 31 Jan first deadline), Ulm (1 Feb – 15 Mar) and Mannheim MMFACT (1 Apr – 15 May)."
    ]
   },
   "changedOn": "2026-11-24",
@@ -497,7 +497,7 @@
    "added": "2026-11-11",
    "country": "it",
    "title": "Padua excellence scholarship: €8,000/year plus fee exemption, automatic",
-   "detail": "Up to 76 awards for English-taught degrees with no separate form, mainly for first-call applicants. The page still shows the 2026/27 call; new calls are due in November 2026.",
+   "detail": "Awarded automatically for English-taught degrees with no separate form, mainly to first-call applicants. The 2027/28 call (published Dec 2026) offers up to 73 university awards plus department ones.",
    "impact": "up",
    "factor": "funding",
    "link": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
@@ -1054,6 +1054,42 @@
    "factor": "admission",
    "link": "https://apply.unimib.it/courses/course/59-international-economics",
    "verified": true
+  },
+  {
+   "id": "hu-mate-finance-sh",
+   "date": "2026-12-04",
+   "added": "2026-12-04",
+   "country": "hu",
+   "title": "MATE Gödöllő MSc in Finance: a fourth Stipendium Hungaricum finance option",
+   "detail": "The official programme page lists a 4-semester English MSc Finance that counts a finance or management bachelor's in full and charges €3,000 self-funded; SH is listed as a funding route. Admission is by online interview, but it asks for a B2 certificate, not an MOI letter.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://en.uni-mate.hu/e/study_programme/20132/17668726",
+   "verified": true
+  },
+  {
+   "id": "de-goethe-mmf-moi",
+   "date": "2026-12-04",
+   "added": "2026-12-04",
+   "country": "de",
+   "title": "Frankfurt Money, Macro and Finance: opens 2 Jan, English-medium degree counts",
+   "detail": "Goethe University's official page lists deadlines of 31 Jan, 31 Mar and 15 May 2027 via uni-assist and accepts a university letter confirming English-only instruction instead of IELTS 7.0. GRE/GMAT is optional; Germany stays blocked self-funded because of the Dhaka visa queue.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://www.wiwi.uni-frankfurt.de/en/study/study-programs/master/master-in-money-macro-and-finance/admission-and-requirements",
+   "verified": true
+  },
+  {
+   "id": "it-padova-excellence-2728-call",
+   "date": "2026-12-01",
+   "added": "2026-12-04",
+   "country": "it",
+   "title": "Padua 2027/28 excellence scholarships: 73 awards, mostly to Call One applicants",
+   "detail": "The new call keeps €8,000/year plus a fee waiver, with 2 extra awards each for Computational Finance and Data Science. Call Two applicants (to 1 Mar 2027) get one only where no award went in round one, so treat it as a long shot.",
+   "impact": "watch",
+   "factor": "funding",
+   "link": "https://wwwassets.unipd.it/sites/default/files/2026-12/Avviso-di-selezione_ENG_27-28.pdf",
+   "verified": true
   }
  ],
  "picks": [
@@ -1248,8 +1284,8 @@
    "deadline": "2027-05-15",
    "fit": "medium",
    "why": "Realistic for 2027 only with a funded scholarship because of the visa queue.",
-   "link": "https://www.wiwi.uni-frankfurt.de/",
-   "verified": false,
+   "link": "https://www.wiwi.uni-frankfurt.de/en/study/study-programs/master/master-in-money-macro-and-finance/admission-and-requirements",
+   "verified": true,
    "added": "2026-10-25"
   },
   {
@@ -1316,19 +1352,6 @@
    "link": "https://ambhelsinki.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/study-visa-visa-for-students-enrolling-in-full-italian-university-programs-bachelors-masters-phds/",
    "verified": true,
    "added": "2026-11-12"
-  },
-  {
-   "id": "fr-saclay-eiffel",
-   "name": "Eiffel via Université Paris-Saclay (internal call)",
-   "country": "fr",
-   "kind": "scholarship",
-   "funding": "Eiffel: monthly allowance + travel + insurance; no fees",
-   "deadline": "2026-11-26",
-   "added": "2026-11-13",
-   "fit": "medium",
-   "why": "Covers economics and management Master's and asks for no English test in the Eiffel file, but it is very competitive at CGPA 3.21.",
-   "link": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/france-excellence-eiffel-scholarship",
-   "verified": true
   },
   {
    "id": "it-unive-efs",
@@ -1705,6 +1728,19 @@
    "fit": "medium",
    "why": "No extra form: applying to a Bicocca English-taught Master's in the first round puts you in the running for one award per programme.",
    "link": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
+   "verified": true
+  },
+  {
+   "id": "hu-mate-finance",
+   "name": "MATE Gödöllő: MSc in Finance (English)",
+   "country": "hu",
+   "kind": "program",
+   "funding": "Stipendium Hungaricum eligible; €3,000 self-funded",
+   "deadline": null,
+   "added": "2026-12-04",
+   "fit": "medium",
+   "why": "Your BBA Finance counts in full and admission is by interview, so it is a safer fourth SH choice after Corvinus, BME and Debrecen.",
+   "link": "https://en.uni-mate.hu/e/study_programme/20132/17668726",
    "verified": true
   }
  ]
