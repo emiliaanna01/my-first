@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "IELTS is tomorrow (5 Dec). Today: 30-minute light review only, then rest; bring your passport and arrive 45 minutes early. Tick today's session done.",
-    "Ask NSU for the English-medium (MOI) letter: Milano-Bicocca International Economics (deadline 22 Dec), Bologna QF, Frankfurt MMF, Kiel QF, Ulm, Hohenheim, Debrecen, BME and EPOG accept it.",
-    "Stipendium Hungaricum 2027/28 still says 'will open soon'; pick up to 3 of Corvinus, BME, Debrecen and MATE now. Corvinus early-bird deadline is 20 Jan 2027.",
-    "Italy: Bicocca 22 Dec (auto-considered for a €10,000 scholarship); Padua Call Two to 1 Mar 2027 (excellence awards mostly went to Call One)."
+    "Today is the IELTS test: passport, arrive 45 minutes early, nothing else. Tick the session done tonight.",
+    "Ask NSU this week for the English-medium (MOI) letter: Milano-Bicocca International Economics closes 22 Dec, and Bologna QF, Frankfurt MMF, Kiel, Ulm, Hohenheim, Debrecen and BME accept it.",
+    "Stipendium Hungaricum 2027/28 still says 'will open soon' (expected 15 Jan): pick up to 3 of Corvinus (early-bird 20 Jan), BME, Debrecen and MATE.",
+    "Italy: Bicocca 22 Dec (auto-considered for a €10,000 scholarship); Padua Call Two to 1 Mar 2027."
    ]
   },
   "sch": {
@@ -241,10 +241,10 @@
     }
    ],
    "next": [
-    "Eiffel: Montpellier nominations close 11 Dec; Campus France closes 6 Jan 2027. Only one university can nominate you.",
-    "Pick up to 3 Erasmus Mundus by 15 Dec: EMLE 31 Dec (non-EU), GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
-    "Études en France: Master's deadline 15 Jan 2027; Dauphine M1 Finance window 14 Jan – 24 Feb.",
-    "If you win a German or EU award, add Frankfurt MMF (opens 2 Jan, 31 Jan first deadline), Ulm (1 Feb – 15 Mar) and Mannheim MMFACT (1 Apr – 15 May)."
+    "Eiffel: Montpellier nominations close 11 Dec (contact a programme coordinator now); Campus France closes 6 Jan 2027.",
+    "Pick up to 3 Erasmus Mundus by 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
+    "Études en France Master's file by 15 Jan 2027: add Aix-Marseille Master Finance and its AMSE excellence scholarship form (up to €10,000); Dauphine M1 Finance 14 Jan – 24 Feb.",
+    "If you win a German or EU award, add Frankfurt MMF (opens 2 Jan, first deadline 31 Jan), Ulm (1 Feb – 15 Mar) and Mannheim MMFACT (1 Apr – 15 May)."
    ]
   },
   "changedOn": "2026-11-24",
@@ -1090,6 +1090,30 @@
    "factor": "funding",
    "link": "https://wwwassets.unipd.it/sites/default/files/2026-12/Avviso-di-selezione_ENG_27-28.pdf",
    "verified": true
+  },
+  {
+   "id": "fr-amse-tiger-10k",
+   "date": "2026-12-05",
+   "added": "2026-12-05",
+   "country": "fr",
+   "title": "Aix-Marseille economics school offers up to €10,000 to new Master Finance students",
+   "detail": "AMSE's TIGER Master's Excellence Scholarship (plus a residence room) covers its Master Finance, whose M2 tracks are fully in English; you apply via Études en France and an interest form. Selection is on grades alone, so it is a stretch at 3.21 but free to try; no score change.",
+   "impact": "up",
+   "factor": "funding",
+   "link": "https://feg.univ-amu.fr/en/scholarships-excellence-amse",
+   "verified": true
+  },
+  {
+   "id": "de-csp-3dec",
+   "date": "2026-12-03",
+   "added": "2026-12-05",
+   "country": "de",
+   "title": "German embassy 3 Dec update: portal registration needs an admission letter",
+   "detail": "The page now says only applicants with a valid admission letter can register, and it expects the portal pre-check to shorten processing; waits are still 'difficult to predict'. Self-funded Germany stays blocked; no score change.",
+   "impact": "watch",
+   "factor": "visa",
+   "link": "https://dhaka.diplo.de/bd-en/service/2685884-2685884",
+   "verified": true
   }
  ],
  "picks": [
@@ -1741,6 +1765,19 @@
    "fit": "medium",
    "why": "Your BBA Finance counts in full and admission is by interview, so it is a safer fourth SH choice after Corvinus, BME and Debrecen.",
    "link": "https://en.uni-mate.hu/e/study_programme/20132/17668726",
+   "verified": true
+  },
+  {
+   "id": "fr-amse-tiger",
+   "name": "AMSE TIGER Master's Excellence Scholarship (Aix-Marseille, Master Finance)",
+   "country": "fr",
+   "kind": "scholarship",
+   "funding": "Up to €10,000 for one year + CROUS room",
+   "deadline": "2027-01-15",
+   "added": "2026-12-05",
+   "fit": "medium",
+   "why": "A free extra French funding shot alongside Eiffel: same Études en France file by 15 Jan, finance tracks taught in English, though selection is on grades only.",
+   "link": "https://feg.univ-amu.fr/en/scholarships-excellence-amse",
    "verified": true
   }
  ]

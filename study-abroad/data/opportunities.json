@@ -224,6 +224,22 @@
   "verified": true
  },
  {
+  "id": "fr-amse-tiger",
+  "country": "France",
+  "deadline": "2027-01-15",
+  "deadlineNote": "No separate 2027 date on the page; you apply to the Master through Études en France (Bangladesh's Master's deadline is 15 Jan 2027) AND fill in AMSE's scholarship interest form. Decisions from early June.",
+  "eligibility": "New to French higher education, non-French nationals; selection on academic excellence only. Eligible: Master Finance (Financial Risks & Sustainable Finance, Financial Modelling, Wealth Management, Research), Econometrics Statistics (Econometrics Data Science), Economics.",
+  "field": "Finance / Econometrics & Data Science / Economics",
+  "fit": "medium",
+  "funding": "Up to €10,000 for one academic year + reserved CROUS residence room",
+  "kind": "scholarship",
+  "link": "https://feg.univ-amu.fr/en/scholarships-excellence-amse",
+  "name": "AMSE TIGER Master's Excellence Scholarship (Aix-Marseille School of Economics, Master Finance)",
+  "notes": "Read the official AMU/AMSE page on 2026-12-05. M2 Finance tracks R2FD and Financial Modelling are taught entirely in English; M1 is bilingual (part French), so confirm M1 language or apply directly to M2 if allowed. No IELTS threshold found for the standard Master; check whether an English-medium letter is accepted. Excellence-only selection makes a 3.21 CGPA a stretch, but the form is free. Programme page: https://www.amse-aixmarseille.fr/en/study/master-finance",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "fr-etudes-en-france",
   "country": "France",
   "deadline": "2027-01-15",
@@ -635,7 +651,7 @@
   "kind": "visa",
   "link": "https://dhaka.diplo.de/bd-en/service/2685884-2685884",
   "name": "German Embassy Dhaka: student visa waiting list",
-  "notes": "Re-read the official embassy page 2026-11-24 (dated 22.11.2026). It now says: register in the Consular Services Portal and upload all documents; after a preliminary review you book a VFS appointment for documents and biometrics; some applicants get a follow-up interview. The old waiting list is closed and no more appointments come from it; people on it who have no appointment yet must register in the portal and upload documents (this settles the conflict noted on 19 Nov in favour of re-registering). On waiting time the page now says 'It is difficult to make a prediction' and no longer prints the 27-month figure; processing after the appointment takes about 4 weeks. PhD students and German/EU-funded scholars are still processed right after portal registration. Blocked account €11,904 (€992/month). Visa is issued no earlier than 3 months before arrival. Earlier news: https://www.thedailystar.net/news/bangladesh/education/news/german-embassy-introduce-digital-student-visa-process-january-4324251",
+  "notes": "Re-read the official embassy page 2026-12-05 (now dated 03.12.2026). Same process: only applicants with a valid admission letter can register in the Consular Services Portal; upload all documents; preliminary review; VFS appointment for documents and biometrics; possible follow-up interview. Old waiting list closed, last appointments in December 2026; people on it without an appointment must register in the portal and 'keep an advantage' if their documents are ready. Waiting time 'difficult to predict'; the embassy expects the portal pre-check to shorten processing per application; processing at least about 4 weeks. German/EU-funded scholars and PhD students are processed right after registration. Blocked account €11,904 (€992/month). Visa issued no earlier than 3 months before arrival. Earlier news: https://www.thedailystar.net/news/bangladesh/education/news/german-embassy-introduce-digital-student-visa-process-january-4324251",
   "status": "to-check",
   "verified": true
  },
