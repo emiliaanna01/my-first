@@ -288,6 +288,22 @@
   "verified": true
  },
  {
+  "id": "it-ucsc-banking-finance",
+  "country": "Italy",
+  "deadline": "2027-01-20",
+  "deadlineNote": "2027/28 Round 1: 18 Nov 2026 – 20 Jan 2027 (feedback 4–6 weeks). Round 2: 21 Jan – 10 Mar 2027. Round 3: 11 Mar – 5 May 2027, opens only if places remain. The university recommends Round 1, which also leaves time for the visa.",
+  "eligibility": "Bachelor's in banking/finance or related with strong maths and economics (BBA Finance fits); degree by 31 Jul 2027. A valid English certificate must be uploaded with the application; the page does not say whether an English-medium (MOI) letter counts, so plan on the IELTS result. No GRE/GMAT mentioned.",
+  "field": "Finance",
+  "fit": "medium",
+  "funding": "Tuition €9,370/yr for non-EU family income; UCSC International Scholarship (request in the application) lowers it to €6,700/yr. EDUCatt (DSU-type) grant possible, applied for separately by end of September; MAECI holders get full fee exemption.",
+  "kind": "program",
+  "link": "https://international.unicatt.it/ucscinternational-graduate-programs-banking-and-finance",
+  "name": "Università Cattolica (Milan): MSc Banking and Finance (English-taught)",
+  "notes": "Official Cattolica pages read 2026-12-06 (programme page, application timeline, entry requirements, tuition and scholarships). Private university, so dearer than public options (~BDT 9.4 lakh/yr after the UCSC scholarship), but a strong finance name in Milan. First instalment €1,500 on admission. Sister English programmes: Data Analytics for Business (Milan) and AI for Banking and Finance (Brescia).",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "it-bocconi-msc-finance",
   "country": "Italy",
   "deadline": "2027-01-26",
@@ -1068,6 +1084,22 @@
   "link": "https://apply.unive.it/courses/course/262",
   "name": "Ca' Foscari Venice – MA Economics, Finance and Sustainability",
   "notes": "Official apply.unive.it page read 2026-11-14. English-taught, open admission (no fixed cap). Your 3.21/4 is about 80%, so you pass the 70% bar but likely miss the 85% needed for the €10,000 Honours Scholarship; rely on the Veneto ESU/DSU grant instead. Visa route needs Universitaly pre-enrolment (2026/27 cut-off was 30 Sep).",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "it-univr-intl-scholarship",
+  "country": "Italy",
+  "deadline": null,
+  "deadlineNote": "Verona runs this call every year. The 2026/27 call closed 31 Mar 2026, 15:00 CEST; the 2027/28 call is not published yet, expect it in early 2027.",
+  "eligibility": "Degree obtained abroad, not an Italian citizen, not living in Italy. English-taught options: MSc Economics and Data Analysis (Verona, double degree with Würzburg), Data Science, International Economics and Business (Vicenza). English requirements are set per programme.",
+  "field": "Economics / Business Analytics / Data",
+  "fit": "medium",
+  "funding": "Last call (2026/27): 15 scholarships and 48 reduced flat-rate fees for international Master's students; an Italian embassy notice gives the scholarship as €8,000 gross plus fee exemption (amount not on the university page).",
+  "kind": "scholarship",
+  "link": "https://www.univr.it/en/international-programmes",
+  "name": "University of Verona: international Master's pre-admission + scholarship call (Economics and Data Analysis, Data Science, International Economics and Business)",
+  "notes": "Read univr.it international programmes page 2026-12-06: only the 2026/27 call is listed (call page https://www.univr.it/en/job-vacancies/studenti-e-laureati/international-degree-seeking-students/0/15723). No finance-titled Master's in English, but Economics and Data Analysis fits his Business Analytics goal. Check again in January.",
   "status": "to-check",
   "verified": true
  }
