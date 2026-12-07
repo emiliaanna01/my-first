@@ -256,6 +256,22 @@
   "verified": true
  },
  {
+  "id": "it-unibg-econ-finance",
+  "country": "Italy",
+  "deadline": "2027-01-15",
+  "deadlineNote": "2027/28 non-EU pre-evaluation: first window 26 Nov 2026 – 15 Jan 2027 (23:59 GMT), online interviews late Feb–Mar, ranking by 31 Mar. Second window 1–31 Jan 2027, ranking by 30 Apr. Then Universitaly pre-enrolment for the visa.",
+  "eligibility": "Bachelor's degree; documents: degree + transcript in English, course descriptions, English proof, passport, one reference. English B2: IELTS 5.5–6.5 accepted, OR an official Medium of Instruction certificate if your degree was taught entirely in English.",
+  "field": "Economics, Finance",
+  "fit": "high",
+  "funding": "Income-based fees: €0–200 + €0–2,600 per year, plus €30 application and €52 pre-enrolment fees; Lombardy DSU grant possible. Bergamo's €8,000/yr Top International Student Grant needs a GRE score, so it does not fit you for now.",
+  "kind": "program",
+  "link": "https://apply.unibg.it/courses/course/42-ma-economics-finance",
+  "name": "University of Bergamo: MA/MSc Economics & Finance (English-taught)",
+  "notes": "MOI-friendly: the NSU English-medium letter works, so you can apply before your IELTS result. Official apply.unibg.it page and the pre-evaluation page (https://en.unibg.it/node/7136) read 2026-12-07. Up to 2 Bergamo programmes per cycle (Economics and Data Analysis is the other English option).",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "stipendium-hungaricum",
   "country": "Hungary",
   "deadline": "2027-01-15",
