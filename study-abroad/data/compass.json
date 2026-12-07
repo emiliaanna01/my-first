@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "IELTS is done: enter your band in the tracker as soon as results arrive. GrEnFIn (7 Jan), GLOCAL (14 Jan) and Cattolica (20 Jan) need the certificate.",
-    "Ask NSU this week for the English-medium (MOI) letter: Milano-Bicocca International Economics closes 22 Dec, and Bologna QF, Frankfurt MMF, Kiel, Ulm, Hohenheim, Debrecen and BME accept it.",
-    "Italy: Bicocca 22 Dec (auto-considered for a €10,000 scholarship); Cattolica Banking and Finance Round 1 20 Jan; Padua Call Two to 1 Mar.",
-    "Stipendium Hungaricum 2027/28 is still not published (checked 6 Dec; expected 15 Jan): pick up to 3 of Corvinus (early-bird 20 Jan), BME, Debrecen and MATE."
+    "Enter your IELTS band in the tracker when it arrives: GrEnFIn (7 Jan), GLOCAL (14 Jan) and Cattolica (20 Jan) need the certificate.",
+    "Get NSU's English-medium (MOI) letter this week: Milano-Bicocca closes 22 Dec, and Bergamo Economics & Finance (to 15 Jan), Bologna QF, Frankfurt MMF, Debrecen and BME accept it.",
+    "Italy: Bicocca 22 Dec; Bergamo first window 15 Jan; Cattolica Banking and Finance Round 1 20 Jan; Padua Call Two to 1 Mar.",
+    "Stipendium Hungaricum 2027/28 still not published (checked 7 Dec; expected 15 Jan): pick up to 3 of Corvinus (early-bird 20 Jan), BME, Debrecen and MATE."
    ]
   },
   "sch": {
@@ -241,7 +241,7 @@
     }
    ],
    "next": [
-    "Eiffel: Montpellier nominations close 11 Dec, so email a Montpellier Master's director now if you want that route; Campus France closes 6 Jan 2027.",
+    "Eiffel via Montpellier: nominations close 11 Dec, so a Montpellier Master's director must endorse you this week; Campus France closes 6 Jan 2027.",
     "Fix your 3 Erasmus Mundus choices by 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "Études en France Master's file by 15 Jan 2027: add Aix-Marseille Master Finance and its AMSE excellence form (up to €10,000); Dauphine M1 Finance 14 Jan – 24 Feb.",
     "If you win a German or EU award, add Frankfurt MMF (opens 2 Jan, first deadline 31 Jan), Ulm (1 Feb – 15 Mar) and Mannheim MMFACT (1 Apr – 15 May)."
@@ -1138,6 +1138,18 @@
    "factor": "funding",
    "link": "https://www.univr.it/en/international-programmes",
    "verified": true
+  },
+  {
+   "id": "it-unibg-ef-moi",
+   "date": "2026-12-07",
+   "added": "2026-12-07",
+   "country": "it",
+   "title": "Bergamo Economics & Finance: English-taught, MOI letter accepted, window to 15 Jan",
+   "detail": "Bergamo's 2027/28 non-EU pre-evaluation runs 26 Nov 2026 – 15 Jan 2027 (second window to 31 Jan); fees are €0–2,800 a year by family income and an official English-medium certificate replaces IELTS. Adds a cheap, MOI-friendly Italian option; scores unchanged.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://apply.unibg.it/courses/course/42-ma-economics-finance",
+   "verified": true
   }
  ],
  "picks": [
@@ -1828,6 +1840,19 @@
    "fit": "medium",
    "why": "An English economics-and-data Master's with its own scholarship call, matching your Business Analytics interest; watch for the 2027/28 call.",
    "link": "https://www.univr.it/en/international-programmes",
+   "verified": true
+  },
+  {
+   "id": "it-unibg-econ-finance",
+   "name": "University of Bergamo: Economics & Finance (English)",
+   "country": "it",
+   "kind": "program",
+   "funding": "Fees €0–2,800/yr by income; Lombardy DSU possible",
+   "deadline": "2027-01-15",
+   "added": "2026-12-07",
+   "fit": "high",
+   "why": "A finance-economics MSc that takes your NSU English-medium letter, costs little and fits the self-funded Italy route.",
+   "link": "https://apply.unibg.it/courses/course/42-ma-economics-finance",
    "verified": true
   }
  ]
