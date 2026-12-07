@@ -12,3 +12,4 @@ edit/*/sets/
 study-abroad/bot/.env
 internship/HANDOFF_Internship_Report_Context.md
 internship/*.docx
+internship/chat-context.md
