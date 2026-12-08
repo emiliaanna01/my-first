@@ -480,6 +480,22 @@
   "verified": true
  },
  {
+  "id": "it-unipi-economics",
+  "country": "Italy",
+  "deadline": "2027-04-30",
+  "deadlineNote": "2027/28 applications opened 9 Nov 2026; non-EU deadline 30 Apr 2027, 23:59. Then Universitaly pre-enrolment for the visa.",
+  "eligibility": "Bachelor's in economics or equivalent with enough economics and maths/statistics credits (panel checks curriculum and personal preparation); B2 English in all four skills for visa applicants (IELTS/TOEFL; no MOI mentioned); application fee.",
+  "field": "Economics / finance",
+  "fit": "medium",
+  "funding": "Income-based Italian fees; Tuscany DSU (DSU Toscana) regional grant possible",
+  "kind": "program",
+  "link": "https://www.unipi.it/en/education/courses/master-degree/economics-wesr-lm-en/",
+  "name": "University of Pisa: MSc Economics (English, with Sant'Anna)",
+  "notes": "Added 2026-12-08. Dates read on Pisa's official 'Master's Degree held in English' page (a.y. 2027-2028 table): https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/masters-degree-held-in-english/ . Pisa's Banking, Corporate Finance and Financial Markets master is taught in Italian, so it is not an option. The deadline is late and there's a DSU route, so it works as a back-up for the self-funded Italy plan.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "emjm-qem",
   "country": "France / Italy (also Belgium, Spain, Poland, USA)",
   "deadline": "2027-05-10",
@@ -508,6 +524,22 @@
   "link": "https://dein-studium.uni-hohenheim.de/en/applying-and-enrollment/applying/applying-for-the-masters-in-economics-with-data-science",
   "name": "University of Hohenheim: MSc Economics with Data Science",
   "notes": "MOI-friendly: an English-taught bachelor's counts as English proof. Data/analytics angle fits your target. Self-funded German visa queue from Dhaka is still unpredictable, so treat as a backup or an option if you win an award. Non-EU fee figure is from Baden-Württemberg rules, not this page; confirm.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "de-hwr-intl-finance",
+  "country": "Germany",
+  "deadline": "2027-05-15",
+  "deadlineNote": "Non-German bachelor's: apply via uni-assist 15 Mar – 15 May (year not printed on the page; uni-assist advises applying 6 weeks early). Starts 1 Oct.",
+  "eligibility": "Business bachelor's with modules in capital market finance, corporate finance and statistics; 210 ECTS (180 ECTS → extra placement semester); 6 months finance internship (or done in semester 3). IELTS 6.5 / TOEFL, but one year of study in English waives the test.",
+  "field": "Finance",
+  "fit": "medium",
+  "funding": "Public university (Berlin): no tuition, semester contribution only; self-funded needs €11,904 blocked account",
+  "kind": "program",
+  "link": "https://www.hwr-berlin.de/en/study/degree-programmes/application-detail/detail/24-international-finance/",
+  "name": "HWR Berlin: MSc International Finance (English)",
+  "notes": "Added 2026-12-08. MOI-friendly: the official page says proof of one year studied in English replaces the English test (check that an NSU letter counts). No minimum grade listed. 3 semesters, 90 ECTS. Self-funded Germany is still held back by the Dhaka visa queue, so this matters most if you win an award or the queue clears.",
   "status": "to-check",
   "verified": true
  },
