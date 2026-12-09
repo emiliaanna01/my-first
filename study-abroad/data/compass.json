@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-09",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "IELTS is on 5 Dec (6 days). Today: update the Funds tab; tomorrow Cambridge 18 Test 2 Listening. Nothing ticked done since 20 Oct — one session restarts your streak.",
-    "Ask NSU for the English-medium letter now: Bologna QF, Kiel QF, Ulm, Mannheim, Hohenheim, Debrecen, BME and Brescia LMINT accept it or a similar form.",
-    "Padua's Call Two for non-EU applicants opens 1 Dec (to 1 Mar); Corvinus MSc Finance early-bird deadline 20 Jan 2027.",
-    "Stipendium Hungaricum 2027/28 still says 'opening soon' (29 Nov); deadline is usually mid-January, so prepare documents now."
+    "Ask NSU for the English-medium (MOI) letter today: Milano-Bicocca closes 22 Dec, and Bergamo (15 Jan), Bologna QF, Frankfurt MMF, HWR Berlin, Debrecen and BME accept it.",
+    "Enter your IELTS band in the tracker when it arrives: GrEnFIn (7 Jan), GLOCAL (14 Jan) and Cattolica (20 Jan) need the certificate.",
+    "Italy: Bicocca 22 Dec; Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar. Watch Ca' Foscari (finance MA and the new Data Analytics MA) for its 2027/28 opening.",
+    "Stipendium Hungaricum 2027/28 still not published (checked 9 Dec; expected 15 Jan): pick up to 3 of Corvinus (early-bird 20 Jan), BME, Debrecen and MATE."
    ]
   },
   "sch": {
@@ -241,10 +241,10 @@
     }
    ],
    "next": [
-    "Eiffel backups: Bourgogne Europe by 4 Dec, Montpellier by 11 Dec. Paris-Saclay results due by 7 Dec. Only one university can nominate you.",
-    "Pick up to 3 Erasmus Mundus by 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan.",
-    "Études en France: Master's deadline 15 Jan 2027; Dauphine M1 Finance window 14 Jan – 24 Feb.",
-    "If you win a German or EU award, add Ulm (1 Feb – 15 Mar) and Mannheim MMFACT (1 Apr – 15 May 2027)."
+    "Eiffel via Montpellier: nominations close 11 Dec (2 days), so email a Montpellier Master's director today; Campus France closes 6 Jan 2027.",
+    "Fix your 3 Erasmus Mundus choices by 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
+    "Études en France Master's file by 15 Jan 2027, with Aix-Marseille Master Finance and its AMSE excellence form; Dauphine M1 Finance 14 Jan – 24 Feb.",
+    "If you win a German or EU award: Frankfurt MMF (opens 2 Jan, first deadline 31 Jan), Ulm (to 15 Mar), HWR Berlin (15 Mar – 15 May), Mannheim MMFACT (to 15 May)."
    ]
   },
   "changedOn": "2026-11-24",
@@ -497,7 +497,7 @@
    "added": "2026-11-11",
    "country": "it",
    "title": "Padua excellence scholarship: €8,000/year plus fee exemption, automatic",
-   "detail": "Up to 76 awards for English-taught degrees with no separate form, mainly for first-call applicants. The page still shows the 2026/27 call; new calls are due in November 2026.",
+   "detail": "Awarded automatically for English-taught degrees with no separate form, mainly to first-call applicants. The 2027/28 call (published Dec 2026) offers up to 73 university awards plus department ones.",
    "impact": "up",
    "factor": "funding",
    "link": "https://www.unipd.it/en/padua-international-excellence-scholarship-programme",
@@ -970,6 +970,222 @@
    "factor": "programmes",
    "link": "https://dauphine.psl.eu/en/training/masters-degrees/finance/finance-masters-year-1/admissions",
    "verified": true
+  },
+  {
+   "id": "eu-egei-28feb",
+   "date": "2026-11-30",
+   "added": "2026-11-30",
+   "country": "eu",
+   "title": "Erasmus Mundus EGEI: economics master with a later 28 Feb 2027 deadline",
+   "detail": "About 10 full scholarships for 2027-28 through Bari, Lille, Ghent and others. It asks for IELTS 6.5 or proof of credits from an English-taught programme, and no GRE.",
+   "impact": "up",
+   "factor": "funding",
+   "link": "https://www.master-egei.eu/how-to-apply/",
+   "verified": true
+  },
+  {
+   "id": "it-padova-call2-open",
+   "date": "2026-12-01",
+   "added": "2026-12-01",
+   "country": "it",
+   "title": "Padua: Call Two for non-EU applicants is open until 1 Mar 2027",
+   "detail": "The official application page shows Call Two running 1 Dec 2026 to 1 Mar 2027 (23:59 CET) for the English-taught MSc Accounting, Finance & Business Consulting; fee €60, tuition €2,950/year, English B2. It is the last round for applicants abroad, and it closes after your IELTS result arrives.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://apply.unipd.it/courses/course/223-accounting-finance-business-consulting",
+   "verified": true
+  },
+  {
+   "id": "eu-emmie-moi-2027",
+   "date": "2026-12-01",
+   "added": "2026-12-01",
+   "country": "eu",
+   "title": "Erasmus Mundus EMMIE accepts an English-medium letter, but 2027 call isn't out",
+   "detail": "The impact-entrepreneurship EMJM (HEC Liège, Zagreb, Vilnius) takes any discipline and an MOI letter instead of an English test, with €1,400/month for 18 months. Its FAQ says the programme is being redesigned and the next recruitment 'should take place in 2027', so treat it as a backup.",
+   "impact": "watch",
+   "factor": "programmes",
+   "link": "https://www.emmie.uliege.be/cms/c_11384318/en/emmie-faq",
+   "verified": true
+  },
+  {
+   "id": "de-bafoeg-2027-funds",
+   "date": "2026-08-14",
+   "added": "2026-12-02",
+   "country": "de",
+   "title": "Germany: draft BAföG law raises student rates for 2027/28, blocked sum likely to follow",
+   "detail": "The government bill (Bundesrat 457/26) lifts the housing allowance from €380 to €440 from April 2027 and the base rate to €503 from winter 2027/28, still in parliament. The visa blocked account tracks BAföG, so expect more than today's €11,904 for a 2027 start; cost score unchanged until the embassy sets a figure.",
+   "impact": "watch",
+   "factor": "cost",
+   "link": "https://dserver.bundestag.de/brd/2026/0457-26.pdf",
+   "verified": true
+  },
+  {
+   "id": "it-maeci-1200",
+   "date": "2026-03-15",
+   "added": "2026-12-02",
+   "country": "it",
+   "title": "Italian Government (MAECI) scholarship: €1,200/month, short March window",
+   "detail": "The Dhaka embassy announced the 2026/27 grants on 15 Mar 2026 with a 26 Mar deadline, for Master's at Italian state or recognised universities. The 2027/28 call should come around March 2027.",
+   "impact": "up",
+   "factor": "funding",
+   "link": "https://ambdhaka.esteri.it/en/?p=5195",
+   "verified": true
+  },
+  {
+   "id": "eu-qem-no-emjm-2027",
+   "date": "2026-12-02",
+   "added": "2026-12-02",
+   "country": "eu",
+   "title": "Erasmus Mundus QEM offers no EM scholarships for 2027–2029",
+   "detail": "QEM's application page says the 2027–2029 cohort has no Erasmus Mundus scholarships; the non-EU deadline is 10 May 2027. It is a self-funded option only.",
+   "impact": "down",
+   "factor": "funding",
+   "link": "https://sites.google.com/view/welcometoerasmus-qem/application-and-practical-information/when-to-apply",
+   "verified": false
+  },
+  {
+   "id": "it-unimib-inteco-22dec",
+   "date": "2026-12-03",
+   "added": "2026-12-03",
+   "country": "it",
+   "title": "Milano-Bicocca English MSc International Economics: 2027/28 round closes 22 Dec",
+   "detail": "The official apply page lists a 22 Dec 2026 deadline and waives the English test for a degree taught fully in English. Every English-taught Bicocca Master's also competes automatically for one €10,000/year scholarship with a fee waiver.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://apply.unimib.it/courses/course/59-international-economics",
+   "verified": true
+  },
+  {
+   "id": "hu-mate-finance-sh",
+   "date": "2026-12-04",
+   "added": "2026-12-04",
+   "country": "hu",
+   "title": "MATE Gödöllő MSc in Finance: a fourth Stipendium Hungaricum finance option",
+   "detail": "The official programme page lists a 4-semester English MSc Finance that counts a finance or management bachelor's in full and charges €3,000 self-funded; SH is listed as a funding route. Admission is by online interview, but it asks for a B2 certificate, not an MOI letter.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://en.uni-mate.hu/e/study_programme/20132/17668726",
+   "verified": true
+  },
+  {
+   "id": "de-goethe-mmf-moi",
+   "date": "2026-12-04",
+   "added": "2026-12-04",
+   "country": "de",
+   "title": "Frankfurt Money, Macro and Finance: opens 2 Jan, English-medium degree counts",
+   "detail": "Goethe University's official page lists deadlines of 31 Jan, 31 Mar and 15 May 2027 via uni-assist and accepts a university letter confirming English-only instruction instead of IELTS 7.0. GRE/GMAT is optional; Germany stays blocked self-funded because of the Dhaka visa queue.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://www.wiwi.uni-frankfurt.de/en/study/study-programs/master/master-in-money-macro-and-finance/admission-and-requirements",
+   "verified": true
+  },
+  {
+   "id": "it-padova-excellence-2728-call",
+   "date": "2026-12-01",
+   "added": "2026-12-04",
+   "country": "it",
+   "title": "Padua 2027/28 excellence scholarships: 73 awards, mostly to Call One applicants",
+   "detail": "The new call keeps €8,000/year plus a fee waiver, with 2 extra awards each for Computational Finance and Data Science. Call Two applicants (to 1 Mar 2027) get one only where no award went in round one, so treat it as a long shot.",
+   "impact": "watch",
+   "factor": "funding",
+   "link": "https://wwwassets.unipd.it/sites/default/files/2026-12/Avviso-di-selezione_ENG_27-28.pdf",
+   "verified": true
+  },
+  {
+   "id": "fr-amse-tiger-10k",
+   "date": "2026-12-05",
+   "added": "2026-12-05",
+   "country": "fr",
+   "title": "Aix-Marseille economics school offers up to €10,000 to new Master Finance students",
+   "detail": "AMSE's TIGER Master's Excellence Scholarship (plus a residence room) covers its Master Finance, whose M2 tracks are fully in English; you apply via Études en France and an interest form. Selection is on grades alone, so it is a stretch at 3.21 but free to try; no score change.",
+   "impact": "up",
+   "factor": "funding",
+   "link": "https://feg.univ-amu.fr/en/scholarships-excellence-amse",
+   "verified": true
+  },
+  {
+   "id": "de-csp-3dec",
+   "date": "2026-12-03",
+   "added": "2026-12-05",
+   "country": "de",
+   "title": "German embassy 3 Dec update: portal registration needs an admission letter",
+   "detail": "The page now says only applicants with a valid admission letter can register, and it expects the portal pre-check to shorten processing; waits are still 'difficult to predict'. Self-funded Germany stays blocked; no score change.",
+   "impact": "watch",
+   "factor": "visa",
+   "link": "https://dhaka.diplo.de/bd-en/service/2685884-2685884",
+   "verified": true
+  },
+  {
+   "id": "it-ucsc-bf-round1",
+   "date": "2026-12-06",
+   "added": "2026-12-06",
+   "country": "it",
+   "title": "Cattolica MSc Banking and Finance: Round 1 closes 20 Jan 2027, €6,700/yr with scholarship",
+   "detail": "Cattolica's official pages list 2027/28 rounds of 20 Jan, 10 Mar and 5 May (the last only if places remain) and non-EU tuition of €9,370, cut to €6,700 by the UCSC International Scholarship. It needs an English certificate at application, so the IELTS result matters; no score change.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://international.unicatt.it/ucscinternational-admission-and-tuition-application-timeline-5514",
+   "verified": true
+  },
+  {
+   "id": "it-univr-yearly-call",
+   "date": "2026-12-06",
+   "added": "2026-12-06",
+   "country": "it",
+   "title": "Verona runs a yearly scholarship call for international Master's students",
+   "detail": "The 2026/27 call (15 scholarships, 48 reduced fees) closed 31 Mar 2026 and covered English-taught options like Economics and Data Analysis. The 2027/28 call isn't out yet; expect a similar early-spring deadline.",
+   "impact": "watch",
+   "factor": "funding",
+   "link": "https://www.univr.it/en/international-programmes",
+   "verified": true
+  },
+  {
+   "id": "it-unibg-ef-moi",
+   "date": "2026-12-07",
+   "added": "2026-12-07",
+   "country": "it",
+   "title": "Bergamo Economics & Finance: English-taught, MOI letter accepted, window to 15 Jan",
+   "detail": "Bergamo's 2027/28 non-EU pre-evaluation runs 26 Nov 2026 – 15 Jan 2027 (second window to 31 Jan); fees are €0–2,800 a year by family income and an official English-medium certificate replaces IELTS. Adds a cheap, MOI-friendly Italian option; scores unchanged.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://apply.unibg.it/courses/course/42-ma-economics-finance",
+   "verified": true
+  },
+  {
+   "id": "de-hwr-intl-finance-moi",
+   "date": "2026-12-08",
+   "added": "2026-12-08",
+   "country": "de",
+   "title": "HWR Berlin International Finance: tuition-free, a year studied in English waives IELTS",
+   "detail": "HWR Berlin's official page lists a 3-semester English MSc for business graduates, applied for via uni-assist from 15 Mar to 15 May, and says one year of study in English replaces the test. It needs a 6-month finance internship (or one done in semester 3). Germany stays blocked self-funded; no score change.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://www.hwr-berlin.de/en/study/degree-programmes/application-detail/detail/24-international-finance/",
+   "verified": true
+  },
+  {
+   "id": "it-unipi-economics-30apr",
+   "date": "2026-12-08",
+   "added": "2026-12-08",
+   "country": "it",
+   "title": "Pisa MSc Economics (English) open for 2027/28, non-EU deadline 30 Apr",
+   "detail": "Pisa's official page lists the English Economics master as open since 9 Nov 2026, with a non-EU deadline of 30 Apr 2027; visa applicants need a B2 certificate. Pisa's banking and finance master is taught in Italian. No score change.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/masters-degree-held-in-english/",
+   "verified": true
+  },
+  {
+   "id": "it-unive-dabs-2300",
+   "date": "2026-12-09",
+   "added": "2026-12-09",
+   "country": "it",
+   "title": "Ca' Foscari business-analytics MA: €2,300/yr, 70% CGPA, no GMAT",
+   "detail": "The official page for the English MA Data Analytics for Business and Society asks for 70% CGPA, 12 ECTS each in economics/business and maths/statistics, and an online test for visa applicants. Applications for visa applicants aren't open yet; no score change.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://apply.unive.it/courses/course/622",
+   "verified": true
   }
  ],
  "picks": [
@@ -1164,8 +1380,8 @@
    "deadline": "2027-05-15",
    "fit": "medium",
    "why": "Realistic for 2027 only with a funded scholarship because of the visa queue.",
-   "link": "https://www.wiwi.uni-frankfurt.de/",
-   "verified": false,
+   "link": "https://www.wiwi.uni-frankfurt.de/en/study/study-programs/master/master-in-money-macro-and-finance/admission-and-requirements",
+   "verified": true,
    "added": "2026-10-25"
   },
   {
@@ -1232,19 +1448,6 @@
    "link": "https://ambhelsinki.esteri.it/it/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/study-visa-visa-for-students-enrolling-in-full-italian-university-programs-bachelors-masters-phds/",
    "verified": true,
    "added": "2026-11-12"
-  },
-  {
-   "id": "fr-saclay-eiffel",
-   "name": "Eiffel via Université Paris-Saclay (internal call)",
-   "country": "fr",
-   "kind": "scholarship",
-   "funding": "Eiffel: monthly allowance + travel + insurance; no fees",
-   "deadline": "2026-11-26",
-   "added": "2026-11-13",
-   "fit": "medium",
-   "why": "Covers economics and management Master's and asks for no English test in the Eiffel file, but it is very competitive at CGPA 3.21.",
-   "link": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/france-excellence-eiffel-scholarship",
-   "verified": true
   },
   {
    "id": "it-unive-efs",
@@ -1556,6 +1759,175 @@
    "fit": "medium",
    "why": "A BBA Finance meets its management-bachelor rule, and the window (14 Jan – 24 Feb) falls after your IELTS result.",
    "link": "https://dauphine.psl.eu/en/training/masters-degrees/finance/finance-masters-year-1/admissions",
+   "verified": true
+  },
+  {
+   "id": "emjm-egei",
+   "name": "Erasmus Mundus EGEI (Economics of Globalisation and European Integration)",
+   "country": "eu",
+   "kind": "scholarship",
+   "funding": "Full EMJM scholarship: fees + about €1,400/month",
+   "deadline": "2027-02-28",
+   "added": "2026-11-30",
+   "fit": "medium",
+   "why": "An economics-based EMJM whose scholarship deadline falls after your IELTS result, so it is a realistic third Erasmus pick.",
+   "link": "https://www.master-egei.eu/how-to-apply/",
+   "verified": true
+  },
+  {
+   "id": "emjm-emmie",
+   "name": "Erasmus Mundus EMMIE (Impact Entrepreneurship)",
+   "country": "eu",
+   "kind": "scholarship",
+   "funding": "€13,500 fee waived + €1,400/month for 18 months",
+   "deadline": null,
+   "added": "2026-12-01",
+   "fit": "medium",
+   "why": "Takes any bachelor's and your NSU English-medium letter instead of IELTS, but it's management rather than finance and its 2027 call isn't confirmed.",
+   "link": "https://www.emmie.uliege.be/cms/c_7951442/en/emmie-admission",
+   "verified": true
+  },
+  {
+   "id": "it-maeci",
+   "name": "Italian Government (MAECI) Study in Italy scholarship 2027/28",
+   "country": "it",
+   "kind": "scholarship",
+   "funding": "€1,200/month",
+   "deadline": null,
+   "added": "2026-12-02",
+   "fit": "medium",
+   "why": "A national award open to any Master's in Italy that you can stack with an Italian admission; the window is short, so have your programme chosen by early March.",
+   "link": "https://ambdhaka.esteri.it/en/?p=5195",
+   "verified": true
+  },
+  {
+   "id": "it-unimib-inteco",
+   "name": "Milano-Bicocca MSc International Economics (English)",
+   "country": "it",
+   "kind": "program",
+   "funding": "€30 fee; income-based tuition; auto-considered for €10,000/yr Bicocca scholarship",
+   "deadline": "2026-12-22",
+   "added": "2026-12-03",
+   "fit": "high",
+   "why": "An English-taught economics Master's in Milan that accepts your NSU English-medium degree instead of IELTS and closes early, on 22 Dec.",
+   "link": "https://apply.unimib.it/courses/course/59-international-economics",
+   "verified": true
+  },
+  {
+   "id": "it-unimib-bisp",
+   "name": "Bicocca International Scholarship",
+   "country": "it",
+   "kind": "scholarship",
+   "funding": "€10,000/year + fee waiver",
+   "deadline": null,
+   "added": "2026-12-03",
+   "fit": "medium",
+   "why": "No extra form: applying to a Bicocca English-taught Master's in the first round puts you in the running for one award per programme.",
+   "link": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
+   "verified": true
+  },
+  {
+   "id": "hu-mate-finance",
+   "name": "MATE Gödöllő: MSc in Finance (English)",
+   "country": "hu",
+   "kind": "program",
+   "funding": "Stipendium Hungaricum eligible; €3,000 self-funded",
+   "deadline": null,
+   "added": "2026-12-04",
+   "fit": "medium",
+   "why": "Your BBA Finance counts in full and admission is by interview, so it is a safer fourth SH choice after Corvinus, BME and Debrecen.",
+   "link": "https://en.uni-mate.hu/e/study_programme/20132/17668726",
+   "verified": true
+  },
+  {
+   "id": "fr-amse-tiger",
+   "name": "AMSE TIGER Master's Excellence Scholarship (Aix-Marseille, Master Finance)",
+   "country": "fr",
+   "kind": "scholarship",
+   "funding": "Up to €10,000 for one year + CROUS room",
+   "deadline": "2027-01-15",
+   "added": "2026-12-05",
+   "fit": "medium",
+   "why": "A free extra French funding shot alongside Eiffel: same Études en France file by 15 Jan, finance tracks taught in English, though selection is on grades only.",
+   "link": "https://feg.univ-amu.fr/en/scholarships-excellence-amse",
+   "verified": true
+  },
+  {
+   "id": "it-ucsc-banking-finance",
+   "name": "Università Cattolica: MSc Banking and Finance (Milan, English)",
+   "country": "it",
+   "kind": "program",
+   "funding": "€9,370/yr; €6,700/yr with UCSC International Scholarship",
+   "deadline": "2027-01-20",
+   "added": "2026-12-06",
+   "fit": "medium",
+   "why": "A banking-and-finance MSc that takes a BBA Finance directly, with an early January round that leaves plenty of time for the Italian visa.",
+   "link": "https://international.unicatt.it/ucscinternational-graduate-programs-banking-and-finance",
+   "verified": true
+  },
+  {
+   "id": "it-univr-intl-scholarship",
+   "name": "University of Verona: international Master's scholarship call (Economics and Data Analysis)",
+   "country": "it",
+   "kind": "scholarship",
+   "funding": "Scholarships + reduced fees (last call: 15 awards, 48 fee reductions)",
+   "deadline": null,
+   "added": "2026-12-06",
+   "fit": "medium",
+   "why": "An English economics-and-data Master's with its own scholarship call, matching your Business Analytics interest; watch for the 2027/28 call.",
+   "link": "https://www.univr.it/en/international-programmes",
+   "verified": true
+  },
+  {
+   "id": "it-unibg-econ-finance",
+   "name": "University of Bergamo: Economics & Finance (English)",
+   "country": "it",
+   "kind": "program",
+   "funding": "Fees €0–2,800/yr by income; Lombardy DSU possible",
+   "deadline": "2027-01-15",
+   "added": "2026-12-07",
+   "fit": "high",
+   "why": "A finance-economics MSc that takes your NSU English-medium letter, costs little and fits the self-funded Italy route.",
+   "link": "https://apply.unibg.it/courses/course/42-ma-economics-finance",
+   "verified": true
+  },
+  {
+   "id": "de-hwr-intl-finance",
+   "name": "HWR Berlin: MSc International Finance (English)",
+   "country": "de",
+   "kind": "program",
+   "funding": "No tuition (Berlin public); €11,904 blocked account if self-funded",
+   "deadline": "2027-05-15",
+   "added": "2026-12-08",
+   "fit": "medium",
+   "why": "A tuition-free finance MSc for business graduates that waives IELTS after a year studied in English; strongest if an award clears the visa queue.",
+   "link": "https://www.hwr-berlin.de/en/study/degree-programmes/application-detail/detail/24-international-finance/",
+   "verified": true
+  },
+  {
+   "id": "it-unipi-economics",
+   "name": "University of Pisa: MSc Economics (English)",
+   "country": "it",
+   "kind": "program",
+   "funding": "Income-based fees; Tuscany DSU grant possible",
+   "deadline": "2027-04-30",
+   "added": "2026-12-08",
+   "fit": "medium",
+   "why": "A late-deadline English economics MSc with a regional DSU route, a back-up for the self-funded Italy plan.",
+   "link": "https://www.unipi.it/en/education/courses/master-degree/economics-wesr-lm-en/",
+   "verified": true
+  },
+  {
+   "id": "it-unive-dabs",
+   "name": "Ca' Foscari Venice: MA Data Analytics for Business and Society",
+   "country": "it",
+   "kind": "program",
+   "funding": "€2,300/yr tuition; Veneto DSU grant possible",
+   "deadline": null,
+   "added": "2026-12-09",
+   "fit": "high",
+   "why": "A low-cost English business-analytics Master's whose 70% CGPA bar you clear, and one €30 fee also covers the Ca' Foscari finance MA.",
+   "link": "https://apply.unive.it/courses/course/622",
    "verified": true
   }
  ]
