@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "Ask NSU for the English-medium (MOI) letter today: Milano-Bicocca closes 22 Dec, and Bergamo (to 15 Jan), Bologna QF, Frankfurt MMF, HWR Berlin, Debrecen and BME accept it.",
+    "Ask NSU for the English-medium (MOI) letter today: Milano-Bicocca closes 22 Dec, and Bergamo (15 Jan), Bologna QF, Frankfurt MMF, HWR Berlin, Debrecen and BME accept it.",
     "Enter your IELTS band in the tracker when it arrives: GrEnFIn (7 Jan), GLOCAL (14 Jan) and Cattolica (20 Jan) need the certificate.",
-    "Italy: Bicocca 22 Dec; Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar; Pisa Economics 30 Apr.",
-    "Stipendium Hungaricum 2027/28 still not published (checked 8 Dec; expected 15 Jan): pick up to 3 of Corvinus (early-bird 20 Jan), BME, Debrecen and MATE."
+    "Italy: Bicocca 22 Dec; Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar. Watch Ca' Foscari (finance MA and the new Data Analytics MA) for its 2027/28 opening.",
+    "Stipendium Hungaricum 2027/28 still not published (checked 9 Dec; expected 15 Jan): pick up to 3 of Corvinus (early-bird 20 Jan), BME, Debrecen and MATE."
    ]
   },
   "sch": {
@@ -241,7 +241,7 @@
     }
    ],
    "next": [
-    "Eiffel via Montpellier: nominations close 11 Dec (3 days), so email a Montpellier Master's director today; Campus France closes 6 Jan 2027.",
+    "Eiffel via Montpellier: nominations close 11 Dec (2 days), so email a Montpellier Master's director today; Campus France closes 6 Jan 2027.",
     "Fix your 3 Erasmus Mundus choices by 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "Études en France Master's file by 15 Jan 2027, with Aix-Marseille Master Finance and its AMSE excellence form; Dauphine M1 Finance 14 Jan – 24 Feb.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan, first deadline 31 Jan), Ulm (to 15 Mar), HWR Berlin (15 Mar – 15 May), Mannheim MMFACT (to 15 May)."
@@ -1174,6 +1174,18 @@
    "factor": "admission",
    "link": "https://www.unipi.it/en/education/registration/enrolment-and-registration/enrolment-for-international-students/masters-degree-held-in-english/",
    "verified": true
+  },
+  {
+   "id": "it-unive-dabs-2300",
+   "date": "2026-12-09",
+   "added": "2026-12-09",
+   "country": "it",
+   "title": "Ca' Foscari business-analytics MA: €2,300/yr, 70% CGPA, no GMAT",
+   "detail": "The official page for the English MA Data Analytics for Business and Society asks for 70% CGPA, 12 ECTS each in economics/business and maths/statistics, and an online test for visa applicants. Applications for visa applicants aren't open yet; no score change.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://apply.unive.it/courses/course/622",
+   "verified": true
   }
  ],
  "picks": [
@@ -1903,6 +1915,19 @@
    "fit": "medium",
    "why": "A late-deadline English economics MSc with a regional DSU route, a back-up for the self-funded Italy plan.",
    "link": "https://www.unipi.it/en/education/courses/master-degree/economics-wesr-lm-en/",
+   "verified": true
+  },
+  {
+   "id": "it-unive-dabs",
+   "name": "Ca' Foscari Venice: MA Data Analytics for Business and Society",
+   "country": "it",
+   "kind": "program",
+   "funding": "€2,300/yr tuition; Veneto DSU grant possible",
+   "deadline": null,
+   "added": "2026-12-09",
+   "fit": "high",
+   "why": "A low-cost English business-analytics Master's whose 70% CGPA bar you clear, and one €30 fee also covers the Ca' Foscari finance MA.",
+   "link": "https://apply.unive.it/courses/course/622",
    "verified": true
   }
  ]

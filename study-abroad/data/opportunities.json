@@ -1120,6 +1120,22 @@
   "verified": true
  },
  {
+  "id": "it-unive-dabs",
+  "country": "Italy",
+  "deadline": null,
+  "deadlineNote": "Not open yet for visa applicants: the page says 'Not available for applying at the moment'. Ca' Foscari opens 2027/28 rounds from December 2026; Universitaly pre-enrolment cut-off last cycle was 30 Sep.",
+  "eligibility": "3-year bachelor's, CGPA at least 70% (your 3.21/4 is about 80%), at least 60 ECTS in relevant fields incl. 12 in economics/business and 12 in maths/statistics, programme-specific motivation letter. Non-EU visa applicants sit an online written entry test. B2 English needed only at enrolment; the page doesn't say whether an MOI letter counts. No GMAT/GRE.",
+  "field": "Business analytics / data (English-taught, Department of Economics)",
+  "fit": "high",
+  "funding": "Tuition €2,300/year (before income-based reductions); €30 application fee covers up to two Ca' Foscari programmes. Veneto ESU/DSU regional grant possible.",
+  "kind": "program",
+  "link": "https://apply.unive.it/courses/course/622",
+  "name": "Ca' Foscari Venice: MA Data Analytics for Business and Society",
+  "notes": "Official apply.unive.it page read 2026-12-09. Fits your business-analytics option and costs the same as the Ca' Foscari finance MA (it-unive-efs); the one €30 fee lets you apply to both. Check your NSU transcript has 12 ECTS-equivalent in statistics/maths (BUS/STA courses).",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "it-unive-efs",
   "country": "Italy",
   "deadline": null,
