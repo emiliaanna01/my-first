@@ -96,6 +96,70 @@ class HomeFragment : LiveFragment(R.layout.fragment_home) {
                 .putExtra(Intent.EXTRA_TEXT, Repo.exportJson()), "Share rules"))
         }
         view.findViewById<MaterialButton>(R.id.btn_import).setOnClickListener { showImport() }
+        view.findViewById<MaterialButton>(R.id.btn_fix).setOnClickListener {
+            FilterService.forceRebind(ctx)
+            ctx.toast("Reconnecting…")
+            view.postDelayed({ render() }, 2500)
+        }
+        view.findViewById<MaterialButton>(R.id.btn_check).setOnClickListener { checkNow() }
+        view.findViewById<MaterialButton>(R.id.btn_autostart).setOnClickListener { openAutostart() }
+    }
+
+    private var autoFixTried = false
+
+    private fun checkNow() {
+        val ctx = requireContext()
+        val svc = FilterService.instance
+        if (!FilterService.isEnabled(ctx)) { ctx.toast("Grant notification access first"); return }
+        if (svc == null) {
+            MaterialAlertDialogBuilder(ctx)
+                .setTitle("Not connected")
+                .setMessage("Android has access switched on, but hasn't started NotiFilter's listener, so nothing can be filtered.\n\n" +
+                    "1. Tap Fix connection.\n2. If that doesn't help: Grant access → turn NotiFilter OFF and ON again.\n" +
+                    "3. Xiaomi/Oppo/Vivo/Realme: allow Autostart and set Battery to “No restrictions”.\n4. Restart the phone.")
+                .setPositiveButton("Fix connection") { _, _ -> FilterService.forceRebind(ctx); view?.postDelayed({ render() }, 2500) }
+                .setNegativeButton("Close", null).show()
+            return
+        }
+        val results = svc.scanNow()
+        val text = if (results.isEmpty()) "No notifications in your notification shade right now."
+        else results.joinToString("\n\n") { (info, d) ->
+            val status = when {
+                d == null -> "SKIPPED (ongoing / group header)"
+                d.block -> "BLOCKED"
+                else -> "SHOWN"
+            }
+            "$status · ${AppsCache.label(ctx, info.pkg)}\n${info.title} — ${info.body.replace('\n', ' ').take(90)}" +
+                (d?.let { "\n→ ${it.reason}" } ?: "")
+        }
+        val blocked = results.count { it.second?.block == true }
+        MaterialAlertDialogBuilder(ctx)
+            .setTitle("Connected ✓ · removed $blocked now")
+            .setMessage(text)
+            .setPositiveButton("Close", null)
+            .setNeutralButton("Copy") { _, _ ->
+                ctx.getSystemService(ClipboardManager::class.java)
+                    .setPrimaryClip(android.content.ClipData.newPlainText("NotiFilter check", text))
+                ctx.toast("Copied — paste it to Claude if something looks wrong")
+            }
+            .show()
+        render()
+    }
+
+    private fun openAutostart() {
+        val ctx = requireContext()
+        val intents = listOf(
+            ComponentName("com.miui.securitycenter", "com.miui.permcenter.autostart.AutoStartManagementActivity"),
+            ComponentName("com.coloros.safecenter", "com.coloros.safecenter.permission.startup.StartupAppListActivity"),
+            ComponentName("com.coloros.safecenter", "com.coloros.safecenter.startupapp.StartupAppListActivity"),
+            ComponentName("com.oplus.safecenter", "com.oplus.safecenter.permission.startup.StartupAppListActivity"),
+            ComponentName("com.vivo.permissionmanager", "com.vivo.permissionmanager.activity.BgStartUpManagerActivity"),
+            ComponentName("com.iqoo.secure", "com.iqoo.secure.ui.phoneoptimize.AddWhiteListActivity"),
+            ComponentName("com.huawei.systemmanager", "com.huawei.systemmanager.startupmgr.ui.StartupNormalAppListActivity"),
+            ComponentName("com.transsion.phonemaster", "com.cyin.himgr.autostart.AutoStartActivity"),
+        ).map { Intent().setComponent(it) }
+        val ok = intents.any { runCatching { startActivity(it) }.isSuccess }
+        if (!ok) startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:${ctx.packageName}")))
     }
 
     private fun showImport() {
@@ -131,9 +195,11 @@ class HomeFragment : LiveFragment(R.layout.fragment_home) {
                 grant.text = "Access settings"
             }
             granted -> {
-                title.text = "⏳ Access granted — connecting…"
-                body.text = "If this doesn't change in a few seconds, turn NotiFilter's access off and on again."
+                title.text = "⚠️ Access is on, but not connected"
+                body.text = "Android hasn't started the filter yet, so nothing is being blocked. Tap Fix connection. " +
+                    "If it stays like this: Access settings → switch NotiFilter off and on, allow Autostart, or restart the phone."
                 grant.text = "Access settings"
+                if (!autoFixTried) { autoFixTried = true; FilterService.forceRebind(ctx); v.postDelayed({ if (isAdded) render() }, 2500) }
             }
             else -> {
                 title.text = "Step 1 · Allow notification access"
@@ -141,6 +207,13 @@ class HomeFragment : LiveFragment(R.layout.fragment_home) {
                 grant.text = "Grant access"
             }
         }
+        v.findViewById<TextView>(R.id.diag).text = when {
+            !granted -> ""
+            !Repo.serviceConnected -> "Status: not connected"
+            Repo.lastEventAt == 0L -> "Status: connected · waiting for the next notification"
+            else -> "Status: connected · last notification received ${relTime(Repo.lastEventAt)}"
+        }
+        v.findViewById<MaterialButton>(R.id.btn_fix).visibility = if (granted && !Repo.serviceConnected) View.VISIBLE else View.GONE
         v.findViewById<MaterialSwitch>(R.id.sw_enabled).isChecked = Repo.enabled
         v.findViewById<MaterialSwitch>(R.id.sw_online).isChecked = Repo.manualOnline
         v.findViewById<MaterialSwitch>(R.id.sw_skip_ongoing).isChecked = Repo.skipOngoing

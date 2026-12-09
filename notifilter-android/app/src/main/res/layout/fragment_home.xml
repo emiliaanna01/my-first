@@ -50,6 +50,36 @@
                         android:layout_marginStart="8dp"
                         android:text="App info" />
                 </LinearLayout>
+                <TextView
+                    android:id="@+id/diag"
+                    style="@style/Hint"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_check"
+                        style="?attr/materialButtonOutlinedStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Check &amp; clean now" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_fix"
+                        style="?attr/materialButtonOutlinedStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:text="Fix connection" />
+                </LinearLayout>
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_autostart"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Autostart settings (Xiaomi, Oppo, Vivo, Realme…)" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
