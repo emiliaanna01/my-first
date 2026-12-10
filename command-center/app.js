@@ -31,7 +31,7 @@ function localStore() {
   for (const c of [...COLLS, 'meta']) data[c] = data[c] || {};
   let cb = () => {};
   const snap = () => {
-    const out = { settings: data.meta.settings || null };
+    const out = { settings: data.meta.settings || null, settingsReady: true };
     for (const c of COLLS) out[c] = Object.entries(data[c]).map(([id, v]) => ({ ...v, id }));
     return out;
   };
@@ -46,7 +46,7 @@ function localStore() {
 }
 
 function dbStore(db) {
-  const cur = { settings: null };
+  const cur = { settings: null, settingsReady: false };
   return {
     mode: 'db',
     watch(f, onError, onConfirmed) {
@@ -59,7 +59,7 @@ function dbStore(db) {
           fire();
         }, onError);
       }
-      db.doc('meta/settings').onSnapshot(s => { cur.settings = s.exists ? s.data() : null; fire(); }, onError);
+      db.doc('meta/settings').onSnapshot(s => { cur.settings = s.exists ? s.data() : null; cur.settingsReady = true; fire(); }, onError);
     },
     put: (c, id, v) => db.collection(c).doc(id).set(v),
     del: (c, id) => db.collection(c).doc(id).delete(),
@@ -68,6 +68,7 @@ function dbStore(db) {
 }
 
 async function write(fn) {
+  if (!store) { toast('Still loading. Try again in a moment.'); return; }
   try { await fn(); } catch (e) { toast('Could not save: ' + (e?.message || e?.code || 'unknown error')); }
 }
 
@@ -104,7 +105,8 @@ function render() {
     const k = S.tasks.find(x => x.id === id);
     if (!k) return '';
     const p = proj(k.projectId);
-    return `<label class="item${k.done ? ' done' : ''}"><input type="checkbox" data-tick="${esc(k.id)}"${k.done ? ' checked' : ''}><span><span class="t">${esc(k.title)}</span><br><span class="lane-dot">${esc(p?.name || '')}</span></span></label>`;
+    const parent = S.tasks.some(c => c.parentId === k.id);
+    return `<label class="item${k.done ? ' done' : ''}"><input type="checkbox" data-tick="${esc(k.id)}"${k.done ? ' checked' : ''}${parent ? ' disabled' : ''}><span><span class="t">${esc(k.title)}</span><br><span class="lane-dot">${esc(p?.name || '')}</span></span></label>`;
   };
   $('must').innerHTML = plan && plan.must.length ? plan.must.map(item).join('') : '<p class="small muted">No plan yet for today. Tap Plan my day, or pick from your projects.</p>';
   $('maybe').innerHTML = plan && plan.maybe.length ? plan.maybe.map(item).join('') : '<p class="small muted">Nothing extra.</p>';
@@ -242,6 +244,7 @@ async function breakDown(id) {
 
 async function planDay() {
   if (!sample) return;
+  if (!S.settingsReady || !store) { toast('Still loading your settings. Try again in a moment.'); return; }
   const btn = $('plan-btn');
   btn.disabled = true; btn.textContent = 'Planning…';
   const open = S.tasks.filter(k => !k.done && !S.tasks.some(c => c.parentId === k.id))
@@ -255,7 +258,7 @@ async function planDay() {
       'Use only ids from the list. Reply as JSON: {"must": [ids], "maybe": [ids], "note": "one short sentence on why"}.\n\n' +
       JSON.stringify({ today: today(), weekday: new Date().toLocaleDateString('en-GB', { weekday: 'long' }), tasks: open }),
       { modelTier: 'default' });
-    const plan = { ...cleanPlan(raw, S.tasks), date: today() };
+    const plan = { ...cleanPlan(raw, open), date: today() };
     await write(() => store.setSettings({ ...settings(), plan }));
   } catch (e) {
     toast(e?.code === 'rate_limited' ? 'Claude is busy. Try again in a minute.' : 'Could not plan right now.');
@@ -364,6 +367,11 @@ $('plan-btn').onclick = planDay;
       store.watch(apply,
         err => { clearTimeout(timer); $('sync').textContent = 'Sync problem: ' + (err?.code || 'unknown'); },
         () => { clearTimeout(timer); $('sync').textContent = 'Synced'; });
+    }).catch(err => {
+      clearTimeout(timer);
+      store = localStore();
+      $('sync').textContent = 'Could not reach sync (' + (err?.code || 'error') + '). Saved in this browser only for now.';
+      store.watch(apply);
     });
     window.claude.use('sample').then(s => { sample = s; $('plan-btn').hidden = !s; renderPanel(); });
   }
