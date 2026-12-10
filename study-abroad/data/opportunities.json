@@ -283,9 +283,9 @@
   "kind": "scholarship",
   "link": "https://stipendiumhungaricum.hu/",
   "name": "Stipendium Hungaricum (Hungary government)",
-  "notes": "Strong backup with full funding. EU degree; you can move to Germany later for a job or PhD. Re-checked 2026-11-09 on stipendiumhungaricum.hu: still says only 'Application is closed for the 2026/27 academic year'; 2027/28 call not published. Expect about mid-Nov 2026 and ~15 Jan 2027 (last cycle ran 17 Nov 2025 – 15 Jan 2026, 14:00 CET; unconfirmed). Ask the Ministry of Education in Dhaka about the nomination step. Watch https://stipendiumhungaricum.hu/news",
+  "notes": "Strong backup with full funding. EU degree; you can move to Germany later for a job or PhD. Re-checked 2026-12-10 on stipendiumhungaricum.hu (official): 'Application for the 2027/28 academic year will open soon'; no opening date or deadline published yet. Last cycle ran 17 Nov 2025 – 15 Jan 2026, 14:00 CET, so the 15 Jan 2027 date is still an estimate. Ask the Ministry of Education in Dhaka about the nomination step. Watch https://stipendiumhungaricum.hu/news",
   "status": "to-check",
-  "verified": false
+  "verified": true
  },
  {
   "id": "hu-corvinus-finance",
@@ -1068,6 +1068,22 @@
   "link": "https://www.unifi.it/en/study-us/degree-programs/second-cycle-degree/finance-and-risk-management",
   "name": "University of Florence: Master's in Finance and Risk Management (FIRM)",
   "notes": "Official pages read 27 Nov 2026: 2-year, 120 ECTS, English-taught, class LM-16. Ask the school (scuola@economia.unifi.it) whether an NSU English-medium letter counts as B2 and what CGPA counts as 'High Second Class'.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "it-unige-eds",
+  "country": "Italy",
+  "deadline": null,
+  "deadlineNote": "2027/28 pre-assessment dates not published yet. The 2026/27 cycle ran a fall and a spring session on UniGeApply; results take a few weeks to two months. Bachelor's had to be finished by 15 Aug of the intake year.",
+  "eligibility": "Bachelor's (3- or 4-year) with at least 75% of the maximum grade, mandatory for foreign degrees (your 3.21/4 is about 80%). Remote interview/test at pre-selection. B2 English OR a certificate that your bachelor's was taught in English (MOI). Apply only through UniGeApply; up to two courses. No GRE/GMAT.",
+  "field": "Economics / data science (English-taught, Department of Economics)",
+  "fit": "high",
+  "funding": "Public university: pre-assessment is free; enrolment fee and regional tax paid only when you confirm. Income-based fees; Liguria regional DSU grant possible (check).",
+  "kind": "program",
+  "link": "https://unige.it/en/internazionale/pre-assessment-procedure-master-degrees-taught-english-only-non-eu-students-living",
+  "name": "University of Genoa: MSc Economics and Data Science (English-taught)",
+  "notes": "Official pages read 2026-12-10: UniGe pre-assessment page for English-taught Master's (A.Y. 2026/27) accepts an English-medium certificate instead of IELTS; course page https://corsi.unige.it/en/corsi/11937/prospective-students-admission-criteria-procedure says open access, interview for foreign graduates. Italian degrees need 40 ECTS in economics/statistics/maths/CS, so have your NSU course list ready. Watch for the 2027/28 fall session.",
   "status": "to-check",
   "verified": true
  },
