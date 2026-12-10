@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Command Center</title>
+<meta name="claude:search" content="A personal command center for running several small businesses alongside a job. Each project is a lane with a progress bar that fills as tasks are ticked; big tasks can be broken into small steps, ideas wait in a parking lot, and an income meter tracks monthly earnings against targets. A Plan my day button picks the three things that matter today. Also called a progress tracker, planner or personal dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* VOICE: calm, steady, encouraging; a work tool that shows momentum, not noise.
+   IDEA: a progress ledger: every project a lane, every ticked line moves its bar.
+   PICTURE: the green income band and the lane bars are the picture; the board is the page.
+   COLOUR and TYPE: white, ink #0b0b10, signal green #00a862, mist #eafaf2; night #07130d. Space Grotesk + Inter.
+   LAYOUT: meter band on top, Today beside lanes on wide screens, stacked on phones; task panel slides in. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#e9f4ee);--soft:light-dark(#5a6470,#9fb3a8);
+  --line:light-dark(#e4e8ec,#1d3127);--mist:light-dark(#eafaf2,#0d2218);--card:light-dark(#ffffff,#0b1c14);
+  --green:#00a862;--green-ink:light-dark(#007a47,#3fd394);--warn:light-dark(#b4573a,#f08c6a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:22px}h3{font-size:18px}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.muted{color:var(--soft)}.small{font-size:14px}
+.btn{min-height:44px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 14px;font-weight:600}
+.btn.primary{background:var(--green);border-color:var(--green);color:#fff}
+.btn.ghost{border-color:transparent;background:transparent;padding:8px 10px}
+input[type=text],input[type=number],input[type=date],select{min-height:44px;font-size:16px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 10px;width:100%}
+/* Meter band */
+.band{background:var(--green);color:#fff;padding:22px 0 26px}
+.band .wrap{display:grid;gap:14px;grid-template-columns:minmax(0,1fr) auto;align-items:end}
+.band h1{font-size:clamp(30px,5vw,44px)}
+.band .date{opacity:.85;font-size:15px}
+.meter{grid-column:1/-1;display:grid;gap:8px}
+.meter-top{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+#meter-new{font-family:"Space Grotesk";font-size:clamp(28px,4.5vw,40px);font-weight:600;white-space:nowrap}
+.track{height:12px;border-radius:99px;background:rgba(255,255,255,.28);overflow:hidden}
+.track>i{display:block;height:100%;background:#fff;border-radius:99px;transition:width .5s}
+.status{font-size:14px;opacity:.9}
+/* Main grid */
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);grid-template-areas:'today proj' 'side proj';grid-template-rows:auto 1fr;gap:28px;padding:28px 0 60px}
+.a-today{grid-area:today}.a-side{grid-area:side;gap:28px}.a-proj{grid-area:proj}
+section{display:grid;gap:14px;align-content:start}
+.sec-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.today{background:var(--mist);border-radius:16px;padding:18px;display:grid;gap:12px}
+.today h3{font-size:15px;color:var(--soft);font-family:Inter;font-weight:600}
+.item{display:flex;gap:10px;align-items:flex-start;padding:6px 0}
+.item input{width:22px;height:22px;margin-top:2px;accent-color:var(--green);flex:none}
+.item .lane-dot{font-size:13px;color:var(--soft)}
+.item.done span.t{text-decoration:line-through;color:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:grid;gap:10px;border-top:5px solid var(--c,var(--green));transition:transform .15s}
+.card:hover{transform:translateY(-2px)}
+.card .row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.pct{font-family:"Space Grotesk";font-size:28px;font-weight:600}
+.bar{height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--c,var(--green));border-radius:99px;transition:width .4s}
+.tag{font-size:13px;color:var(--soft)}
+.next{font-size:14px;color:var(--soft)}
+.next b{color:var(--ink);font-weight:500}
+details.shelf summary{cursor:pointer;color:var(--soft);font-size:14px;padding:6px 0}
+.idea{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)}
+.idea span{flex:1}
+.form-row{display:flex;gap:8px;flex-wrap:wrap}
+.form-row>*{flex:1 1 120px}
+.log{font-size:14px;display:grid;gap:4px}
+.log div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:4px 0}
+.log .amt{white-space:nowrap;font-variant-numeric:tabular-nums}
+/* Panel */
+#scrim{position:fixed;inset:0;background:rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .2s;z-index:5}
+#panel{position:fixed;top:0;right:0;bottom:0;width:min(520px,100%);background:var(--bg);border-left:1px solid var(--line);z-index:6;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column}
+body.open #panel{transform:none}body.open #scrim{opacity:1;pointer-events:auto}
+.p-head{padding:18px;border-top:6px solid var(--c,var(--green));display:grid;gap:10px}
+.p-body{padding:0 18px 24px;overflow:auto;display:grid;gap:12px;align-content:start}
+.task{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+.task.sub{padding-left:28px}
+.task input[type=checkbox]{width:22px;height:22px;margin-top:2px;accent-color:var(--green);flex:none}
+.task .t{flex:1}
+.task .due{font-size:13px;color:var(--soft);white-space:nowrap}
+.task .due.late{color:var(--warn)}
+.task.done .t{text-decoration:line-through;color:var(--soft)}
+.task button{min-height:36px;font-size:13px}
+/* Modal + toast */
+.modal{position:fixed;inset:0;display:none;place-items:center;background:rgba(0,0,0,.35);z-index:8;padding:16px}
+.modal.on{display:grid}
+.modal .box{background:var(--bg);border-radius:16px;padding:20px;width:min(420px,100%);display:grid;gap:12px}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:15px;max-width:min(92vw,520px);z-index:9;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr);grid-template-areas:'today' 'proj' 'side';grid-template-rows:auto}}
+@media(max-width:600px){.band .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <div><h1>Command Center</h1><div class="date" id="today-label"></div></div>
+    <div class="status" id="sync"></div>
+    <div class="meter">
+      <div class="meter-top"><span id="meter-new">Tk 0</span><span id="meter-goal"></span></div>
+      <div class="track"><i id="meter-bar" style="width:0%"></i></div>
+      <div class="status" id="meter-total"></div>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+<main>
+  <section aria-label="Today" class="a-today">
+    <div class="today">
+      <div class="sec-head"><h2>Today</h2><button class="btn primary" id="plan-btn" hidden>Plan my day</button></div>
+      <div id="plan-note" class="small muted"></div>
+      <h3>Must do</h3><div id="must"></div>
+      <h3>If there's time</h3><div id="maybe"></div>
+    </div>
+  </section>
+  <section aria-label="Ideas and income" class="a-side">
+    <div>
+      <div class="sec-head"><h2>Idea parking lot</h2></div>
+      <p class="small muted">New ideas wait here. One becomes a project only when a slot is free.</p>
+      <div class="form-row"><input type="text" id="idea-text" placeholder="An idea, in a line" aria-label="New idea"><button class="btn" id="idea-add" style="flex:0 0 auto">Park it</button></div>
+      <div id="ideas"></div>
+    </div>
+    <div>
+      <div class="sec-head"><h2>Log income</h2></div>
+      <div class="form-row">
+        <input type="number" id="in-amount" inputmode="numeric" min="0" placeholder="Amount (Tk)" aria-label="Amount in taka">
+        <select id="in-source" aria-label="Source"></select>
+      </div>
+      <div class="form-row"><input type="date" id="in-date" aria-label="Date"><input type="text" id="in-note" placeholder="Note (optional)" aria-label="Note"><button class="btn primary" id="in-save" style="flex:0 0 auto">Add</button></div>
+      <div class="log" id="income-log"></div>
+    </div>
+  </section>
+  <section aria-label="Projects" class="a-proj">
+    <div class="sec-head"><h2>Projects</h2><button class="btn" id="add-project">+ New project</button></div>
+    <p class="small muted" id="slots"></p>
+    <div class="cards" id="cards"></div>
+    <details class="shelf"><summary id="shelf-sum">Finished and parked</summary><div class="cards" id="shelf"></div></details>
+    <div><h2 style="margin-bottom:8px">What Claude changed</h2><div class="log" id="changes"></div></div>
+  </section>
+</main>
+</div>
+
+<div id="scrim"></div>
+<aside id="panel" aria-label="Project tasks" aria-hidden="true">
+  <div class="p-head">
+    <div class="sec-head"><h2 id="p-name"></h2><button class="btn ghost" id="panel-close" aria-label="Close">✕</button></div>
+    <div class="row" style="display:flex;justify-content:space-between;gap:8px"><span id="p-count" class="muted small"></span><span class="pct" id="p-pct"></span></div>
+    <div class="bar"><i id="p-bar"></i></div>
+    <select id="p-status" aria-label="Project status"><option value="active">Active</option><option value="parked">Parked</option><option value="done">Finished</option><option value="dropped">Dropped</option></select>
+  </div>
+  <div class="p-body">
+    <div class="form-row"><input type="text" id="nt-title" placeholder="Add a task, press Enter" aria-label="New task"><input type="date" id="nt-due" aria-label="Due date" style="flex:0 1 160px"></div>
+    <div id="p-tasks"></div>
+  </div>
+</aside>
+
+<div class="modal" id="np" role="dialog" aria-modal="true" aria-labelledby="np-h">
+  <div class="box">
+    <h2 id="np-h">New project</h2>
+    <input type="text" id="np-name" placeholder="Name" aria-label="Project name">
+    <select id="np-kind" aria-label="Kind"><option value="business">Business (counts toward 3 active)</option><option value="floor">Floor: job, internship, study</option></select>
+    <div class="form-row"><button class="btn" id="np-cancel">Cancel</button><button class="btn primary" id="np-save">Create</button></div>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
