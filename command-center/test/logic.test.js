@@ -72,3 +72,60 @@ test('cleanSteps returns 1 to 8 trimmed non-empty titles', () => {
 test('localDate uses local calendar date', () => {
   assert.equal(localDate(new Date(2026, 11, 10, 23, 30)), '2026-12-10');
 });
+
+import { addDays, stripDays, onDay, missedCount, dayDone, carryOver, unscheduled, weekDone } from '../logic.js';
+
+const T = '2026-12-10';
+const D = [
+  { id: 'big', projectId: 'p', done: false, day: '2026-12-08' },
+  { id: 's1', projectId: 'p', parentId: 'big', done: false, day: '2026-12-08' },
+  { id: 's2', projectId: 'p', parentId: 'big', done: true, day: '2026-12-09' },
+  { id: 'y', projectId: 'p', done: false, day: '2026-12-08' },
+  { id: 't1', projectId: 'p', done: false, day: T },
+  { id: 'n', projectId: 'p', done: false },
+  { id: 'nd', projectId: 'p', done: true },
+  { id: 'f', projectId: 'p', done: false, day: '2026-12-12', due: '2026-12-20' },
+];
+
+test('addDays crosses month and year', () => {
+  assert.equal(addDays('2026-12-31', 1), '2027-01-01');
+  assert.equal(addDays('2027-03-01', -1), '2027-02-28');
+});
+
+test('stripDays lists dates around today in order', () => {
+  assert.deepEqual(stripDays(T, 1, 1), ['2026-12-09', T, '2026-12-11']);
+});
+
+test('onDay shows steps on their own day and never the parent', () => {
+  assert.deepEqual(onDay(D, '2026-12-08').map(t => t.id), ['s1', 'y']);
+  assert.deepEqual(onDay(D, '2026-12-09').map(t => t.id), ['s2']);
+});
+
+test('missedCount counts undone past tasks only', () => {
+  assert.equal(missedCount(D, '2026-12-08', T), 2);
+  assert.equal(missedCount(D, T, T), 0);
+  assert.equal(missedCount(D, '2026-12-12', T), 0);
+});
+
+test('dayDone needs tasks, all done, not in the future', () => {
+  assert.equal(dayDone(D, '2026-12-09', T), true);
+  assert.equal(dayDone(D, '2026-12-08', T), false);
+  assert.equal(dayDone(D, '2026-12-07', T), false);
+  assert.equal(dayDone([{ id: 'a', day: '2026-12-12', done: true }], '2026-12-12', T), false);
+});
+
+test('carryOver is undone leaves from past days', () => {
+  assert.deepEqual(carryOver(D, T).map(t => t.id), ['s1', 'y']);
+});
+
+test('unscheduled is undone leaves with no day', () => {
+  assert.deepEqual(unscheduled(D).map(t => t.id), ['n']);
+});
+
+test('weekDone counts fully done days in the last 7', () => {
+  const tasks = [
+    { id: 'a', day: '2026-12-04', done: true }, { id: 'b', day: '2026-12-09', done: true },
+    { id: 'c', day: '2026-12-03', done: true }, { id: 'd', day: '2026-12-08', done: false },
+  ];
+  assert.equal(weekDone(tasks, T), 2);
+});

@@ -61,3 +61,40 @@ export function cleanSteps(raw) {
     .filter(Boolean)
     .slice(0, 8);
 }
+
+/* ---------- days ---------- */
+export function addDays(ymd, n) {
+  const [y, m, d] = ymd.split('-').map(Number);
+  return localDate(new Date(y, m - 1, d + n));
+}
+
+export function stripDays(today, back, fwd) {
+  const out = [];
+  for (let i = -back; i <= fwd; i++) out.push(addDays(today, i));
+  return out;
+}
+
+export function leaves(tasks) {
+  const parents = new Set(tasks.map(t => t.parentId).filter(Boolean));
+  return tasks.filter(t => !parents.has(t.id));
+}
+
+export const onDay = (tasks, day) => leaves(tasks).filter(t => t.day === day);
+
+export const missedCount = (tasks, day, today) => (day < today ? onDay(tasks, day).filter(t => !t.done).length : 0);
+
+export function dayDone(tasks, day, today) {
+  if (day > today) return false;
+  const list = onDay(tasks, day);
+  return list.length > 0 && list.every(t => t.done);
+}
+
+export const carryOver = (tasks, today) => leaves(tasks).filter(t => !t.done && t.day && t.day < today);
+
+export const unscheduled = tasks => leaves(tasks).filter(t => !t.done && !t.day);
+
+export function weekDone(tasks, today) {
+  let n = 0;
+  for (let i = 0; i < 7; i++) if (dayDone(tasks, addDays(today, -i), today)) n++;
+  return n;
+}
