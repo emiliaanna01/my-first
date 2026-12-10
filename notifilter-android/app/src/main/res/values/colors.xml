@@ -1,8 +1,0 @@
-<resources>
-    <color name="brand">#0F6E64</color>
-    <color name="blocked">#B3261E</color>
-    <color name="blocked_bg">#FCE8E6</color>
-    <color name="allowed">#1B6E3C</color>
-    <color name="allowed_bg">#E3F3E8</color>
-    <color name="muted">#5F6B69</color>
-</resources>

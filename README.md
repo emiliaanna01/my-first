@@ -1,40 +1,38 @@
 # my-first: project index
 
-This repository holds many separate projects, one per folder. This index says what each one is.
+This repository is the workspace: Claude setup, video and design toolkits, and projects that run
+automations from here. Each folder is one project. This index says what each one is.
 Detailed notes are in each folder's own `README.md` where one exists.
 
 **Where the latest work is:** the working branch is `claude/friendly-cerf-x5ro5z`. The daily
 Path Abroad update commits there, and `main` is brought up to date from it with a pull request.
 
-## Business and client work
-| Folder | What it is |
+## Moved to their own private repositories
+On 10 December 2026 these projects moved out of `my-first`, each with its full history.
+Work on them in the new repository. Older commits here still contain them.
+
+| Repository | Folders |
 |---|---|
-| `round-house/` | Round House agency website (Next.js), revision D |
-| `roundhouse-sites/` | Eleven static website concepts for Round House |
-| `launch/` | Round House launch film and "how it works" video (HyperFrames) |
-| `marginbird/` | MarginBird design work: brand, hero layout options, previews. The live site is in the separate `MarginBird-Site` repository |
-| `dusky-lark-sample/` | Dusky Lark sample social posts, photoshoots, carousel concepts, pilot proposal and emails |
-| `play-and-grow/` | Play & Grow single-page site |
+| [`roundhouse`](https://github.com/emiliaanna01/roundhouse) | `round-house/`, `roundhouse-sites/`, `launch/` |
+| [`client-work`](https://github.com/emiliaanna01/client-work) | `dusky-lark-sample/`, `marginbird/`, `play-and-grow/` |
+| [`apps`](https://github.com/emiliaanna01/apps) | `notifilter-android/`, `chess-2p/`, `opencode-bot/`, `control-room/` |
+| [`research`](https://github.com/emiliaanna01/research) | `bd-land-atlas/`, `loopwise/` |
+| [`trading-backtests`](https://github.com/emiliaanna01/trading-backtests) | `backtests/` |
+
+The MarginBird live website is in [`MarginBird-Site`](https://github.com/emiliaanna01/MarginBird-Site).
 
 ## Apps and tools
 | Folder | What it is |
 |---|---|
-| `notifilter-android/` | NotiFilter: Android app that removes unwanted notifications |
-| `chess-2p/` | Pass & Play Chess: offline two-player Android chess (APK built by GitHub Actions) |
-| `opencode-bot/` | Telegram bot that drives opencode on your PC |
 | `deck/` | TweetDeck-style dashboard: calendar, tasks with timers, X profile (static site) |
-| `control-room/` | Daily dashboard: Google Calendar, Notion tasks, feeds and systems (Vercel) |
 | `command-center/` | Command Center: plan-my-day task app with a day view (in progress) |
 | `ceo/` | CEO bridge: Claude writes tasks, a runner on your PC has opencode do them |
-| `loopwise/` | Loopwise: AI copilot for industrial process control, with a business plan |
 
 ## Research and planning
 | Folder | What it is |
 |---|---|
 | `study-abroad/` | Path Abroad: Master's scholarship and admissions tracker with a daily Telegram update |
-| `bd-land-atlas/` | Bangladesh land verification research, upazila map and buyer's checklist |
-| `backtests/` | Forex and gold strategy backtests (not financial advice) |
-| `trader/` | Rules for the day-trader skill (working state is not stored) |
+| `trader/` | Working folder for the trader skills (only the rules are stored) |
 
 ## Video and design toolkits
 | Folder | What it is |
@@ -50,7 +48,7 @@ Path Abroad update commits there, and `main` is brought up to date from it with 
 |---|---|
 | `CLAUDE.md` | Notes Claude reads at the start of every chat in this repository |
 | `.claude/` | Claude skills, settings and the start-of-session setup hook |
-| `.github/workflows/` | Automations: chess APK build, Path Abroad morning update and menu replies |
+| `.github/workflows/` | Automations: Path Abroad morning update and menu replies |
 | `setup.sh`, `requirements.txt` | Installs the video-editing tools |
 | `.mcp.json`, `it-reelsmaker.json` | Connector and plugin settings |
 
@@ -106,23 +104,6 @@ with timers and an optional X profile embed. It uses no paid APIs. See `deck/REA
 `web-design/` holds the website-building setup: 25 design, UI/UX, animation (GSAP) and quality skills
 in `.claude/skills/`, MCP servers in `.mcp.json`, inspiration and component guides, a screenshot
 tool and a starter page. Start with `web-design/README.md`.
-
-## Loopwise: AI control-room copilot
-`loopwise/` is a free, browser-only AI agent for industrial automation. It watches a simulated wastewater
-pumping station, diagnoses faults (cavitation, sensor drift, stuck valve, hunting PID loop, bearing wear,
-storm inflow), tests fixes on a digital twin and proposes actions for operator approval. It runs with a
-built-in reasoner or any free OpenAI-compatible LLM (Groq, OpenRouter, Gemini, Ollama).
-See `loopwise/README.md`, and `loopwise/BUSINESS.md` for how to sell it.
-
-## Pass & Play Chess
-`chess-2p/` is an offline two-player chess app for Android (chess.com-style board, clocks with
-increment, all draw rules). Build the APK with `chess-2p/build-apk.sh`; see `chess-2p/README.md`.
-
-## Control room dashboard
-`control-room/` is a personal start page for the working day: Google Calendar, Notion tasks, X and industry
-feeds (with CISA ICS advisories for the vendors you use), reachability checks for gateways and PLCs, and grouped
-work tabs, laid out like an ISA-101 HMI with an alarm banner. `cd control-room && npm install && npm start`,
-then open http://127.0.0.1:4300. See `control-room/README.md` to connect your accounts.
 
 ## CEO bridge: Claude runs opencode on your PC
 `ceo/` lets Claude in the browser act as the lead: it writes tasks to `ceo/tasks/todo/`, a runner on

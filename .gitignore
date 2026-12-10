@@ -11,34 +11,12 @@ edit/*/sets/
 # Path Abroad bot keys
 study-abroad/bot/.env
 
-# Pass & Play Chess: build output, and the player photo stays out of the public repo
-chess-2p/build/
-chess-2p/dist/
-chess-2p/www/img/ayman.jpg
 motion/node_modules/
 motion/vendor/
-launch/spheres/
-launch/spheresA/
-launch/shots/
-launch/film/.hyperframes/
-launch/film/renders/work-*/
-launch/film/renders/.*
-launch/film/node_modules/
-launch/review/.hyperframes/
-launch/review/renders/work-*/
-launch/review/renders/.*
-launch/reel/film/.hyperframes/
-launch/reel/film/renders/work-*/
-launch/reel/film/renders/.*
-launch/reel/audition/seg*.mp4
-launch/reel/audition/list.txt
 
 # day-trader skill working state (portfolio, orders, prices); only the rules are kept
 trader/*
 !trader/config.json
-
-# backtest price data (re-download with the fetch scripts)
-backtests/*/data/
 
 # CEO bridge: PC-only settings and scratch files
 ceo/.env
