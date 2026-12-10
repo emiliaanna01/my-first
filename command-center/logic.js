@@ -56,10 +56,10 @@ export function cleanPlan(raw, tasks) {
 export function cleanSteps(raw) {
   if (!Array.isArray(raw?.steps)) return [];
   return raw.steps
-    .filter(s => typeof s === 'string')
-    .map(s => s.trim())
-    .filter(Boolean)
-    .slice(0, 8);
+    .map(s => (typeof s === 'string' ? { title: s } : s && typeof s === 'object' ? s : null))
+    .filter(s => s && typeof s.title === 'string' && s.title.trim())
+    .map(s => ({ title: s.title.trim(), minutes: Number.isFinite(s.minutes) && s.minutes > 0 ? Math.round(s.minutes) : null }))
+    .slice(0, 6);
 }
 
 /* ---------- days ---------- */
@@ -79,7 +79,11 @@ export function leaves(tasks) {
   return tasks.filter(t => !parents.has(t.id));
 }
 
-export const onDay = (tasks, day) => leaves(tasks).filter(t => t.day === day);
+// Day views work on items: top-level tasks. A broken-down task is one item; its steps follow it.
+export const items = tasks => tasks.filter(t => !t.parentId);
+export const stepsOf = (tasks, id) => tasks.filter(t => t.parentId === id).sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
+
+export const onDay = (tasks, day) => items(tasks).filter(t => t.day === day);
 
 export const missedCount = (tasks, day, today) => (day < today ? onDay(tasks, day).filter(t => !t.done).length : 0);
 
@@ -89,9 +93,21 @@ export function dayDone(tasks, day, today) {
   return list.length > 0 && list.every(t => t.done);
 }
 
-export const carryOver = (tasks, today) => leaves(tasks).filter(t => !t.done && t.day && t.day < today);
+export function dayProgress(tasks, day) {
+  const list = onDay(tasks, day);
+  let credit = 0, done = 0;
+  for (const t of list) {
+    const st = stepsOf(tasks, t.id);
+    const f = t.done ? 1 : st.length ? st.filter(s => s.done).length / st.length : 0;
+    credit += f;
+    if (f === 1) done++;
+  }
+  return { done, total: list.length, pct: list.length ? Math.round((credit / list.length) * 100) : 0 };
+}
 
-export const unscheduled = tasks => leaves(tasks).filter(t => !t.done && !t.day);
+export const carryOver = (tasks, today) => items(tasks).filter(t => !t.done && t.day && t.day < today);
+
+export const unscheduled = tasks => items(tasks).filter(t => !t.done && !t.day);
 
 export function weekDone(tasks, today) {
   let n = 0;

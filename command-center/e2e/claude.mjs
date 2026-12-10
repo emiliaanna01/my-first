@@ -14,7 +14,7 @@ try {
   await page.addInitScript(() => {
     const fake = async prompt => {
       const data = JSON.parse(prompt.slice(prompt.indexOf('\n\n') + 2));
-      if (prompt.startsWith('Break this task')) return { steps: [' Call 3 workshops ', '', 7, 'Compare quotes'] };
+      if (prompt.startsWith('Break this task')) return { steps: [{ title: ' Call 3 workshops ', minutes: 30 }, '', 7, 'Compare quotes'] };
       window.__offered = data.tasks.map(t => t.id); window.__today = data.today;
       const ids = data.tasks.map(t => t.id);
       return { must: ['bogus', ids[0], ids[0]], maybe: [ids[0], ids[1], 'nope', ids[2]], note: 'Start small.' };
@@ -33,10 +33,14 @@ try {
   await page.waitForSelector('#plan-btn:not([hidden])');
   await page.locator('.card', { hasText: 'Uthon' }).click();
   // Break it down (from Not scheduled): 2 clean steps appear; progress counts steps.
-  await page.locator('#p-unsched .task', { hasText: 'Source starter products' }).locator('[data-break]').click();
+  const big = page.locator('#p-unsched .item', { hasText: 'Source starter products' });
+  await big.locator('.more summary').click();
+  await big.locator('[data-break]').click();
   await page.waitForSelector('#p-unsched .task.sub');
   assert.equal(await page.locator('#p-unsched .task.sub').count(), 2);
   assert.match(await page.textContent('#p-count'), /0 of 5 steps/);
+  // Steps sit inside the big task, with minutes.
+  assert.match(await big.locator('.step', { hasText: 'Call 3 workshops' }).textContent(), /30m/);
   await page.click('#panel-close');
   // Plan my day: junk ids dropped, duplicates removed, maybe excludes must; must lands on today.
   await page.click('#plan-btn');

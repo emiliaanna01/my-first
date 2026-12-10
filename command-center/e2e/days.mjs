@@ -14,6 +14,9 @@ const seed = {
     c: { projectId: 'u', title: 'Today two', done: false, day: T, due: addDays(T, 5), createdAt: 3 },
     d: { projectId: 'u', title: 'Someday task', done: false, createdAt: 4 },
     e: { projectId: 'u', title: 'Quick win', done: false, createdAt: 5 },
+    g: { projectId: 'u', title: 'Big flyer', done: false, day: T, createdAt: 6 },
+    g1: { projectId: 'u', title: 'First part', done: true, parentId: 'g', day: Y, createdAt: 7 },
+    g2: { projectId: 'u', title: 'Second part', done: false, parentId: 'g', day: Y, minutes: 45, createdAt: 8 },
   },
   income: {}, ideas: {}, changes: {}, meta: {},
 };
@@ -30,16 +33,31 @@ try {
   await day(T).waitFor();
   assert.equal((await day(Y).locator('.miss').textContent()).trim(), '1');
   assert.equal(await day(T).locator('.miss').count(), 0);
-  assert.deepEqual((await page.locator('#day-list .t').allTextContents()).sort(), ['Today one', 'Today two']);
-  assert.match(await page.textContent('#ring-label'), /0 of 2/);
+  assert.deepEqual((await page.locator('#day-list .item > .row .t').allTextContents()).sort(), ['Big flyer', 'Today one', 'Today two']);
+  assert.match(await page.textContent('#ring-label'), /0 of 3/);
+  // Steps sit inside their big task, smaller, with minutes; grouped under a project heading.
+  const grp = page.locator('#day-list .item', { hasText: 'Big flyer' });
+  assert.deepEqual(await grp.locator('.step .t').allTextContents(), ['First part', 'Second part']);
+  assert.match(await grp.locator('.step', { hasText: 'Second part' }).textContent(), /45m/);
+  assert.match(await page.textContent('#day-list .grp-h'), /Uthon/);
+  assert.equal(await grp.locator('.step-count').textContent(), '1/2');
+  // Fold: steps hide, the next step shows on one line.
+  await grp.locator('[data-fold]').click();
+  assert.equal(await page.locator('#day-list .item', { hasText: 'Big flyer' }).locator('.step').count(), 0);
+  assert.match(await page.locator('#day-list .item', { hasText: 'Big flyer' }).locator('.next-step').textContent(), /Second part/);
+  await page.locator('#day-list .item', { hasText: 'Big flyer' }).locator('[data-fold]').click();
+  // Row actions live behind one button.
+  assert.ok(await page.locator('#day-list .item', { hasText: 'Today one' }).locator('[data-deltask]').isHidden());
   assert.deepEqual(await page.locator('#earlier .t').allTextContents(), ['Missed thing']);
   await page.click('#move-all');
-  await page.waitForFunction(() => document.querySelectorAll('#day-list .t').length === 3);
+  await page.waitForFunction(() => document.querySelectorAll('#day-list .item').length === 4);
   assert.equal(await day(Y).locator('.miss').count(), 0);
   assert.ok(!(await page.isVisible('#day-done')));
   for (const t of ['Missed thing', 'Today one', 'Today two']) await page.locator('#day-list .item', { hasText: t }).locator('input').check();
+  assert.ok(!(await page.isVisible('#day-done')));
+  await page.locator('#day-list .step', { hasText: 'Second part' }).locator('input').check();
   await page.waitForSelector('#day-done', { state: 'visible' });
-  assert.match(await page.textContent('#ring-label'), /3 of 3/);
+  assert.match(await page.textContent('#ring-label'), /4 of 4/);
   // Future day: empty, no From earlier.
   await day(TM).click();
   assert.equal(await page.locator('#day-list .t').count(), 0);
@@ -57,7 +75,7 @@ try {
   await page.fill('#nt-title', 'Tomorrow new'); await page.press('#nt-title', 'Enter');
   await page.waitForFunction(() => [...document.querySelectorAll('#p-tasks .t')].some(e => e.textContent === 'Tomorrow new'));
   await page.click('#panel-close');
-  assert.deepEqual(await page.locator('#day-list .t').allTextContents(), ['Someday task', 'Tomorrow new']);
+  assert.deepEqual(await page.locator('#day-list .item .t').allTextContents(), ['Someday task', 'Tomorrow new']);
   // Past day: scheduling and new tasks go to today, never into the past.
   await day(Y).click();
   await page.locator('.card', { hasText: 'Uthon' }).click();
@@ -65,6 +83,8 @@ try {
   await page.click('#panel-close');
   await day(T).click();
   await page.waitForFunction(() => [...document.querySelectorAll('#day-list .t')].some(e => e.textContent === 'Added on a past day'));
+  // Ticked steps never count as missed on their old day.
+  assert.equal(await day(Y).locator('.miss').count(), 0);
   assert.ok((await page.locator('#day-list .done .t').allTextContents()).includes('Quick win'));
   // Phone: no sideways scroll.
   await page.setViewportSize({ width: 360, height: 800 });

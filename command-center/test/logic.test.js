@@ -63,9 +63,9 @@ test('cleanPlan survives junk from Claude', () => {
   assert.deepEqual(cleanPlan({ must: 'a', maybe: [1, null] }, [{ id: 'a', done: false }]), { must: [], maybe: [], note: '' });
 });
 
-test('cleanSteps returns 1 to 8 trimmed non-empty titles', () => {
-  assert.deepEqual(cleanSteps({ steps: [' Call workshop ', '', 42, 'Get quote'] }), ['Call workshop', 'Get quote']);
-  assert.equal(cleanSteps({ steps: Array(12).fill('x') }).length, 8);
+test('cleanSteps returns at most 6 trimmed non-empty steps', () => {
+  assert.deepEqual(cleanSteps({ steps: [' Call workshop ', '', 42, 'Get quote'] }), [{ title: 'Call workshop', minutes: null }, { title: 'Get quote', minutes: null }]);
+  assert.equal(cleanSteps({ steps: Array(12).fill('x') }).length, 6);
   assert.deepEqual(cleanSteps('nope'), []);
 });
 
@@ -73,7 +73,7 @@ test('localDate uses local calendar date', () => {
   assert.equal(localDate(new Date(2026, 11, 10, 23, 30)), '2026-12-10');
 });
 
-import { addDays, stripDays, onDay, missedCount, dayDone, carryOver, unscheduled, weekDone } from '../logic.js';
+import { addDays, stripDays, onDay, missedCount, dayDone, carryOver, unscheduled, weekDone, stepsOf, dayProgress } from '../logic.js';
 
 const T = '2026-12-10';
 const D = [
@@ -96,9 +96,16 @@ test('stripDays lists dates around today in order', () => {
   assert.deepEqual(stripDays(T, 1, 1), ['2026-12-09', T, '2026-12-11']);
 });
 
-test('onDay shows steps on their own day and never the parent', () => {
-  assert.deepEqual(onDay(D, '2026-12-08').map(t => t.id), ['s1', 'y']);
-  assert.deepEqual(onDay(D, '2026-12-09').map(t => t.id), ['s2']);
+test('onDay lists a broken-down task once, as one item; steps follow it', () => {
+  assert.deepEqual(onDay(D, '2026-12-08').map(t => t.id), ['big', 'y']);
+  assert.deepEqual(onDay(D, '2026-12-09').map(t => t.id), []);
+  assert.deepEqual(stepsOf(D, 'big').map(t => t.id), ['s1', 's2']);
+});
+
+test('dayProgress gives partial credit for steps done', () => {
+  // big: 1 of 2 steps (0.5), y: 0 -> 0.5 of 2 items, 0 fully done
+  assert.deepEqual(dayProgress(D, '2026-12-08'), { done: 0, total: 2, pct: 25 });
+  assert.deepEqual(dayProgress([], '2026-12-08'), { done: 0, total: 0, pct: 0 });
 });
 
 test('missedCount counts undone past tasks only', () => {
@@ -108,17 +115,18 @@ test('missedCount counts undone past tasks only', () => {
 });
 
 test('dayDone needs tasks, all done, not in the future', () => {
-  assert.equal(dayDone(D, '2026-12-09', T), true);
+  assert.equal(dayDone([{ id: 'a', day: '2026-12-09', done: true }], '2026-12-09', T), true);
+  assert.equal(dayDone(D, '2026-12-09', T), false);
   assert.equal(dayDone(D, '2026-12-08', T), false);
   assert.equal(dayDone(D, '2026-12-07', T), false);
   assert.equal(dayDone([{ id: 'a', day: '2026-12-12', done: true }], '2026-12-12', T), false);
 });
 
 test('carryOver is undone leaves from past days', () => {
-  assert.deepEqual(carryOver(D, T).map(t => t.id), ['s1', 'y']);
+  assert.deepEqual(carryOver(D, T).map(t => t.id), ['big', 'y']);
 });
 
-test('unscheduled is undone leaves with no day', () => {
+test('unscheduled is undone items with no day', () => {
   assert.deepEqual(unscheduled(D).map(t => t.id), ['n']);
 });
 
@@ -128,4 +136,9 @@ test('weekDone counts fully done days in the last 7', () => {
     { id: 'c', day: '2026-12-03', done: true }, { id: 'd', day: '2026-12-08', done: false },
   ];
   assert.equal(weekDone(tasks, T), 2);
+});
+
+test('cleanSteps accepts short step objects with minutes', () => {
+  assert.deepEqual(cleanSteps({ steps: [{ title: ' Draft flyer text ', minutes: 60 }, { title: '' }, 'Call Rafi', { title: 'Pin flyers', minutes: 'x' }, 5] }),
+    [{ title: 'Draft flyer text', minutes: 60 }, { title: 'Call Rafi', minutes: null }, { title: 'Pin flyers', minutes: null }]);
 });

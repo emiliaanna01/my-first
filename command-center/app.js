@@ -1,5 +1,5 @@
 import { progress, leafTasks, newIncomeForMonth, currentRung, canActivate, cleanPlan, cleanSteps, localDate,
-  addDays, stripDays, leaves, onDay, missedCount, dayDone, carryOver, unscheduled, weekDone } from './logic.js';
+  addDays, stripDays, items, stepsOf, onDay, missedCount, dayDone, dayProgress, carryOver, unscheduled, weekDone } from './logic.js';
 
 const COLLS = ['projects', 'tasks', 'income', 'ideas', 'changes'];
 const DEFAULT_SETTINGS = {
@@ -122,27 +122,70 @@ function paintStrip(el, tasks) {
   else el.scrollLeft = keep;
 }
 
+let folded = new Set();
+try { folded = new Set(JSON.parse(localStorage.getItem('cc-folded') || '[]')); } catch {}
+const saveFolded = () => { try { localStorage.setItem('cc-folded', JSON.stringify([...folded])); } catch {} };
+
+function miniRing(f) {
+  const C = 2 * Math.PI * 9;
+  return `<svg class="mring" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle class="bg" cx="12" cy="12" r="9"/><circle class="fg" cx="12" cy="12" r="9" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - f)}"/></svg>`;
+}
+
+function menu(btns) {
+  return `<details class="more"><summary aria-label="More actions">⋯</summary><div class="menu">${btns.join('')}</div></details>`;
+}
+
+function stepRow(k) {
+  return `<div class="task sub step${k.done ? ' done' : ''}">
+    <input type="checkbox" class="chk sm" data-tick="${esc(k.id)}"${k.done ? ' checked' : ''} aria-label="Done: ${esc(k.title)}">
+    <span class="t">${esc(k.title)}</span>${k.minutes ? `<span class="min">${esc(k.minutes)}m</span>` : ''}
+    ${menu([`<button class="btn ghost" data-deltask="${esc(k.id)}">Delete step</button>`])}</div>`;
+}
+
 function row(k, { showProject = false, actions = '' } = {}) {
   const t = today();
   const p = proj(k.projectId);
-  const parent = k.parentId && S.tasks.find(x => x.id === k.parentId);
+  const steps = stepsOf(S.tasks, k.id);
   const meta = [];
   if (showProject && p) meta.push(`<span class="lane" style="--c:${laneColor(p)}">${esc(p.name)}</span>`);
-  if (parent) meta.push(`<span>↳ ${esc(parent.title)}</span>`);
-  if (k.day && k.day !== selDay) meta.push(`<span>${esc(dayName(k.day) === 'Yesterday' || k.day < t ? 'was ' + fmtShort(k.day) : fmtShort(k.day))}</span>`);
+  if (k.day && k.day !== selDay) meta.push(`<span>${esc(k.day < t ? 'was ' + fmtShort(k.day) : fmtShort(k.day))}</span>`);
   if (k.due) meta.push(`<span class="${!k.done && k.due < t ? 'late' : ''}">due ${esc(fmtShort(k.due))}</span>`);
-  const canBreak = !k.parentId && !k.done && sample;
-  return `<div class="task item${k.parentId ? ' sub' : ''}${k.done ? ' done' : ''}">
-    <input type="checkbox" class="chk" data-tick="${esc(k.id)}"${k.done ? ' checked' : ''} aria-label="Done: ${esc(k.title)}">
-    <div class="tx"><span class="t">${esc(k.title)}</span>${meta.length ? `<span class="meta">${meta.join('<span>·</span>')}</span>` : ''}</div>
-    <div class="acts">${actions}${canBreak ? `<button class="btn ghost" data-break="${esc(k.id)}">Break down</button>` : ''}<button class="btn ghost" data-deltask="${esc(k.id)}" aria-label="Delete task">✕</button></div></div>`;
+  const btns = [];
+  if (!steps.length && !k.done && sample) btns.push(`<button class="btn ghost" data-break="${esc(k.id)}">Break down</button>`);
+  if (!k.done) btns.push(`<button class="btn ghost" data-tomorrow="${esc(k.id)}">Move to tomorrow</button>`);
+  btns.push(`<button class="btn ghost danger" data-deltask="${esc(k.id)}">Delete${steps.length ? ' with steps' : ''}</button>`);
+  let lead, below = '', side = '';
+  if (steps.length) {
+    const d = steps.filter(x => x.done).length;
+    const isFolded = folded.has(k.id);
+    lead = `<span class="lead">${miniRing(k.done ? 1 : d / steps.length)}</span>`;
+    side = `<span class="step-count">${d}/${steps.length}</span><button class="btn ghost fold${isFolded ? ' shut' : ''}" data-fold="${esc(k.id)}" aria-label="${isFolded ? 'Show steps' : 'Hide steps'}" aria-expanded="${!isFolded}">⌄</button>`;
+    const nxt = steps.find(x => !x.done);
+    below = isFolded ? (nxt ? `<div class="next-step">Next: ${esc(nxt.title)}</div>` : '') : `<div class="steps">${steps.map(stepRow).join('')}</div>`;
+  } else {
+    lead = `<input type="checkbox" class="chk" data-tick="${esc(k.id)}"${k.done ? ' checked' : ''} aria-label="Done: ${esc(k.title)}">`;
+  }
+  return `<div class="task item${k.done ? ' done' : ''}${steps.length ? ' grp' : ''}">
+    <div class="row">${lead}
+      <div class="tx"><span class="t">${esc(k.title)}</span>${meta.length ? `<span class="meta">${meta.join('<span>·</span>')}</span>` : ''}</div>
+      <div class="acts">${actions}${side}${menu(btns)}</div>
+    </div>${below}</div>`;
+}
+
+function listHTML(list, groupByProject) {
+  if (!groupByProject) return list.map(k => row(k, { showProject: true })).join('');
+  const rank = p => live().sort((a, b) => (a.lane === 'floor') - (b.lane === 'floor') || (a.order || 0) - (b.order || 0)).indexOf(p);
+  const groups = new Map();
+  for (const k of list) { if (!groups.has(k.projectId)) groups.set(k.projectId, []); groups.get(k.projectId).push(k); }
+  return [...groups.entries()].sort((a, b) => rank(proj(a[0])) - rank(proj(b[0])))
+    .map(([pid, ks]) => { const p = proj(pid); return `<div class="grp-h" style="--c:${laneColor(p)}">${esc(p?.name || '')}</div>` + ks.map(k => row(k)).join(''); }).join('');
 }
 const fmtShort = s => { const [y, m, d] = String(s).split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); };
 const targetDay = () => (selDay < today() ? today() : selDay);
 const schedBtn = k => `<button class="btn mini" data-sched="${esc(k.id)}">+ ${esc(targetDay() === today() ? 'Today' : fmtShort(targetDay()))}</button>`;
 
-function ringHTML(done, total) {
-  const C = 2 * Math.PI * 26, f = total ? done / total : 0;
+function ringHTML(pct, total) {
+  const C = 2 * Math.PI * 26, f = total ? pct / 100 : 0;
   return `<svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle class="bg" cx="32" cy="32" r="26"/><circle class="fg" cx="32" cy="32" r="26" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - f)}"/></svg><b>${total ? Math.round(f * 100) + '%' : '–'}</b>`;
 }
 
@@ -158,10 +201,10 @@ function render() {
   $('day-title').textContent = dayName(selDay);
   $('day-sub').textContent = fmtDate(selDay);
   const list = onDay(at, selDay).sort(byOrder);
-  const done = list.filter(k => k.done).length;
-  $('ring').innerHTML = ringHTML(done, list.length);
-  $('ring-label').textContent = list.length ? `${done} of ${list.length} done` : '';
-  $('day-list').innerHTML = list.map(k => row(k, { showProject: true })).join('') ||
+  const dp = dayProgress(at, selDay);
+  $('ring').innerHTML = ringHTML(dp.pct, dp.total);
+  $('ring-label').textContent = dp.total ? `${dp.done} of ${dp.total} done` : '';
+  $('day-list').innerHTML = listHTML(list, true) ||
     `<p class="empty">${selDay < t ? 'Nothing was planned for this day.' : 'Nothing planned yet. Tap Plan my day, or add tasks from a project.'}</p>`;
   $('day-done').classList.toggle('on', selDay <= t && dayDone(at, selDay, t));
   const plan = st.plan && st.plan.date === selDay ? st.plan : null;
@@ -284,9 +327,10 @@ async function setDay(ids, day) {
   }
 }
 
-async function addTask(projectId, title, due, parentId, day) {
+async function addTask(projectId, title, due, parentId, day, minutes) {
   const id = newId();
   const t = { projectId, title, done: false, due: due || null, createdAt: Date.now() };
+  if (minutes) t.minutes = minutes;
   if (parentId) t.parentId = parentId;
   if (day) t.day = day;
   await write(() => store.put('tasks', id, t));
@@ -310,14 +354,14 @@ async function breakDown(id) {
   if (btn) { btn.disabled = true; btn.textContent = 'Thinking…'; }
   try {
     const raw = await sample.json(
-      'Break this task into 3 to 6 small, concrete steps. Each step should take 60 minutes or less and start with a verb. ' +
-      'The person works an internship 8am to 7pm Sunday to Thursday in Dhaka, so steps should fit an evening or a weekend block. ' +
-      'Reply as JSON: {"steps": ["..."]}.\n\n' +
+      'Break this task into 3 to 6 small, concrete steps, in the order they should be done. Each step takes 60 minutes or less. ' +
+      'Each title is at most 8 words, starts with a verb, and contains no times, days or durations; put the estimated minutes in "minutes". ' +
+      'Reply as JSON: {"steps": [{"title": "...", "minutes": 30}]}.\n\n' +
       JSON.stringify({ project: p?.name, task: k.title, due: k.due || null }),
       { modelTier: 'quick' });
     const steps = cleanSteps(raw);
     if (!steps.length) { toast('Claude did not return usable steps. Try again.'); return; }
-    for (const s of steps) await addTask(k.projectId, s, null, k.id, k.day || null);
+    for (const s of steps) await addTask(k.projectId, s.title, null, k.id, null, s.minutes);
     toast(`Split into ${steps.length} steps.`);
   } catch (e) {
     toast(e?.code === 'rate_limited' ? 'Claude is busy. Try again in a minute.' : 'Could not break it down right now.');
@@ -335,7 +379,7 @@ async function planDay() {
   const at = activeTasks();
   const already = onDay(at, day).map(k => k.title);
   const t0 = today();
-  const open = leaves(at).filter(k => !k.done && (!k.day || k.day < t0))
+  const open = items(at).filter(k => !k.done && (!k.day || k.day < t0))
     .map(k => ({ id: k.id, title: k.title, project: proj(k.projectId)?.name, lane: proj(k.projectId)?.lane, due: k.due || null, day: k.day || null }));
   const [y, m, d] = day.split('-').map(Number);
   try {
@@ -360,6 +404,10 @@ document.addEventListener('change', e => {
   if (t.dataset.tick) tick(t.dataset.tick, t.checked);
 });
 
+document.addEventListener('click', e => {
+  for (const m of document.querySelectorAll('details.more[open]')) if (!m.contains(e.target) || e.target.closest('.menu .btn')) m.open = false;
+}, true);
+
 document.addEventListener('click', async e => {
   const b = e.target.closest('button,[data-open]');
   if (!b) return;
@@ -367,6 +415,8 @@ document.addEventListener('click', async e => {
   if (d.day) { selDay = d.day; render(); }
   else if (d.open) { openId = d.open; centerStrips = true; renderPanel(); centerStrips = false; }
   else if (d.sched) await setDay([d.sched], targetDay());
+  else if (d.fold) { folded.has(d.fold) ? folded.delete(d.fold) : folded.add(d.fold); saveFolded(); render(); }
+  else if (d.tomorrow) await setDay([d.tomorrow], addDays(today(), 1));
   else if (d.moveall) {
     const t = today();
     const pool = d.moveall === '*' ? activeTasks() : projTasks(d.moveall);

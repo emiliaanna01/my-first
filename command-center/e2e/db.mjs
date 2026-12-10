@@ -58,7 +58,8 @@ try {
   // Now plan: only ids that were offered (open leaf tasks of active projects) survive.
   await page.click('#plan-btn');
   await page.waitForSelector('#day-list .item');
-  assert.deepEqual((await page.locator('#day-list .t').allTextContents()).sort(), ['Child step', 'Leaf task']);
+  assert.deepEqual((await page.locator('#day-list .item > .row .t').allTextContents()).sort(), ['Leaf task', 'Parent task']);
+  assert.deepEqual(await page.locator('#day-list .step .t').allTextContents(), ['Child step']);
   const w = await page.evaluate(() => window.__settingsWrites);
   assert.equal(w.length, 1);
   assert.equal(w[0].plan.date, await page.evaluate(() => document.querySelector('#strip .day.today').dataset.day));
