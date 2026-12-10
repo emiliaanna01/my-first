@@ -57,14 +57,15 @@ try {
   await page.waitForFunction(() => document.getElementById('meter-total').textContent.includes('12,000'));
   // Now plan: only ids that were offered (open leaf tasks of active projects) survive.
   await page.click('#plan-btn');
-  await page.waitForSelector('#must .item');
-  assert.deepEqual(await page.locator('#must .t').allTextContents(), ['Leaf task', 'Child step']);
+  await page.waitForSelector('#day-list .item');
+  assert.deepEqual((await page.locator('#day-list .t').allTextContents()).sort(), ['Child step', 'Leaf task']);
   const w = await page.evaluate(() => window.__settingsWrites);
   assert.equal(w.length, 1);
+  assert.equal(w[0].plan.date, await page.evaluate(() => document.querySelector('#strip .day.today').dataset.day));
   assert.equal(w[0].baseIncome, 12000);
   assert.equal(w[0].ladder[0].newIncome, 50000);
   // Ticking through the db path updates progress (1 of 3 leaves... P is a parent, so leaves are C1, L).
-  await page.locator('#must .item', { hasText: 'Leaf task' }).locator('input').check();
+  await page.locator('#day-list .item', { hasText: 'Leaf task' }).locator('input').check();
   await page.waitForFunction(() => document.querySelector('.card[data-open="A"] .pct').textContent === '50%');
 
   // --- 2. use('db') rejects: falls back to this browser, saving still works ---

@@ -40,6 +40,7 @@ try {
   assert.match(await page.textContent('#toast'), /3 projects are already active/);
 
   // Income meter counts new income only.
+  await page.click('summary:has-text("Log income")');
   await page.fill('#in-amount', '4000');
   await page.selectOption('#in-source', { index: 1 });
   await page.click('#in-save');

@@ -1,4 +1,5 @@
-import { progress, leafTasks, newIncomeForMonth, currentRung, canActivate, cleanPlan, cleanSteps, localDate } from './logic.js';
+import { progress, leafTasks, newIncomeForMonth, currentRung, canActivate, cleanPlan, cleanSteps, localDate,
+  addDays, stripDays, leaves, onDay, missedCount, dayDone, carryOver, unscheduled, weekDone } from './logic.js';
 
 const COLLS = ['projects', 'tasks', 'income', 'ideas', 'changes'];
 const DEFAULT_SETTINGS = {
@@ -9,7 +10,7 @@ const DEFAULT_SETTINGS = {
     { by: '2027-09-30', newIncome: 100000 },
   ],
 };
-const LANE_COLORS = { uthon: '#B4573A', academy: '#3B8EE0', marginbird: '#2E46E6', floor: '#6b7a86' };
+const LANE_COLORS = { uthon: '#c8743f', academy: '#2f80ed', marginbird: '#5856d6', floor: '#8e8e93' };
 
 const $ = id => document.getElementById(id);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -75,55 +76,128 @@ async function write(fn) {
 /* ---------- derived ---------- */
 const settings = () => ({ ...DEFAULT_SETTINGS, ...(S.settings || {}) });
 const proj = id => S.projects.find(p => p.id === id);
-const laneColor = p => LANE_COLORS[p?.lane] || '#00a862';
+const laneColor = p => LANE_COLORS[p?.lane] || '#34c759';
 const today = () => localDate();
 const live = () => S.projects.filter(p => p.status === 'active');
+const activeTasks = () => { const ids = new Set(live().map(p => p.id)); return S.tasks.filter(k => ids.has(k.projectId)); };
+const projTasks = pid => S.tasks.filter(k => k.projectId === pid);
+let selDay = localDate();
+let centerStrips = true;
+const byOrder = (a, b) => Number(!!a.done) - Number(!!b.done) || (a.due || '9999').localeCompare(b.due || '9999') || (a.createdAt || 0) - (b.createdAt || 0);
 
 function nextTask(pid) {
-  return leafTasks(S.tasks, pid).filter(t => !t.done)
-    .sort((a, b) => (a.due || '9999').localeCompare(b.due || '9999') || (a.createdAt || 0) - (b.createdAt || 0))[0];
+  const t = today();
+  return leafTasks(S.tasks, pid).filter(k => !k.done)
+    .sort((a, b) => Number(a.day !== t) - Number(b.day !== t) || (a.day || '9999').localeCompare(b.day || '9999') || byOrder(a, b))[0];
+}
+
+function dayName(d) {
+  const t = today();
+  if (d === t) return 'Today';
+  if (d === addDays(t, -1)) return 'Yesterday';
+  if (d === addDays(t, 1)) return 'Tomorrow';
+  const [y, m, n] = d.split('-').map(Number);
+  return new Date(y, m - 1, n).toLocaleDateString('en-GB', { weekday: 'long' });
+}
+
+/* ---------- render pieces ---------- */
+function stripHTML(tasks) {
+  const t = today();
+  return stripDays(t, 21, 21).map(d => {
+    const [y, m, n] = d.split('-').map(Number);
+    const wd = new Date(y, m - 1, n).toLocaleDateString('en-GB', { weekday: 'short' });
+    const miss = missedCount(tasks, d, t);
+    const mk = miss ? `<span class="miss" aria-label="${miss} missed">${miss}</span>`
+      : dayDone(tasks, d, t) ? '<span class="ok" aria-label="all done">✓</span>'
+      : d >= t && onDay(tasks, d).some(k => !k.done) ? '<span class="dot"></span>' : '';
+    return `<button class="day${d === t ? ' today' : ''}${d === selDay ? ' sel' : ''}" data-day="${d}" role="tab" aria-selected="${d === selDay}"><span class="wd">${esc(wd)}</span><span class="dn">${n}</span><span class="mk">${mk}</span></button>`;
+  }).join('');
+}
+
+function paintStrip(el, tasks) {
+  const keep = el.scrollLeft;
+  el.innerHTML = stripHTML(tasks);
+  const sel = el.querySelector('.day.sel');
+  if (centerStrips && sel && el.clientWidth) el.scrollLeft = sel.offsetLeft - el.offsetLeft - el.clientWidth / 2 + sel.offsetWidth / 2;
+  else el.scrollLeft = keep;
+}
+
+function row(k, { showProject = false, actions = '' } = {}) {
+  const t = today();
+  const p = proj(k.projectId);
+  const parent = k.parentId && S.tasks.find(x => x.id === k.parentId);
+  const meta = [];
+  if (showProject && p) meta.push(`<span class="lane" style="--c:${laneColor(p)}">${esc(p.name)}</span>`);
+  if (parent) meta.push(`<span>↳ ${esc(parent.title)}</span>`);
+  if (k.day && k.day !== selDay) meta.push(`<span>${esc(dayName(k.day) === 'Yesterday' || k.day < t ? 'was ' + fmtShort(k.day) : fmtShort(k.day))}</span>`);
+  if (k.due) meta.push(`<span class="${!k.done && k.due < t ? 'late' : ''}">due ${esc(fmtShort(k.due))}</span>`);
+  const canBreak = !k.parentId && !k.done && sample;
+  return `<div class="task item${k.parentId ? ' sub' : ''}${k.done ? ' done' : ''}">
+    <input type="checkbox" class="chk" data-tick="${esc(k.id)}"${k.done ? ' checked' : ''} aria-label="Done: ${esc(k.title)}">
+    <div class="tx"><span class="t">${esc(k.title)}</span>${meta.length ? `<span class="meta">${meta.join('<span>·</span>')}</span>` : ''}</div>
+    <div class="acts">${actions}${canBreak ? `<button class="btn ghost" data-break="${esc(k.id)}">Break down</button>` : ''}<button class="btn ghost" data-deltask="${esc(k.id)}" aria-label="Delete task">✕</button></div></div>`;
+}
+const fmtShort = s => { const [y, m, d] = String(s).split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); };
+const schedBtn = k => `<button class="btn mini" data-sched="${esc(k.id)}">+ ${esc(selDay === today() ? 'Today' : fmtShort(selDay))}</button>`;
+
+function ringHTML(done, total) {
+  const C = 2 * Math.PI * 26, f = total ? done / total : 0;
+  return `<svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle class="bg" cx="32" cy="32" r="26"/><circle class="fg" cx="32" cy="32" r="26" stroke-dasharray="${C}" stroke-dashoffset="${C * (1 - f)}"/></svg><b>${total ? Math.round(f * 100) + '%' : '–'}</b>`;
 }
 
 /* ---------- render ---------- */
 function render() {
   const t = today();
+  const st = settings();
   $('today-label').textContent = new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 
+  // Day card
+  const at = activeTasks();
+  paintStrip($('strip'), at);
+  $('day-title').textContent = dayName(selDay);
+  $('day-sub').textContent = fmtDate(selDay);
+  const list = onDay(at, selDay).sort(byOrder);
+  const done = list.filter(k => k.done).length;
+  $('ring').innerHTML = ringHTML(done, list.length);
+  $('ring-label').textContent = list.length ? `${done} of ${list.length} done` : '';
+  $('day-list').innerHTML = list.map(k => row(k, { showProject: true })).join('') ||
+    `<p class="empty">${selDay < t ? 'Nothing was planned for this day.' : 'Nothing planned yet. Tap Plan my day, or add tasks from a project.'}</p>`;
+  $('day-done').classList.toggle('on', selDay <= t && dayDone(at, selDay, t));
+  const plan = st.plan && st.plan.date === selDay ? st.plan : null;
+  $('plan-note').textContent = plan?.note || '';
+  const sug = (plan?.maybe || []).map(id => S.tasks.find(k => k.id === id)).filter(k => k && !k.done && k.day !== selDay);
+  $('suggest-sec').hidden = !sug.length;
+  $('suggest').innerHTML = sug.map(k => row(k, { showProject: true, actions: schedBtn(k) })).join('');
+  const early = selDay === t ? carryOver(at, t).sort(byOrder) : [];
+  $('earlier').hidden = !early.length;
+  $('earlier-h').textContent = `From earlier (${early.length})`;
+  $('earlier-list').innerHTML = early.map(k => row(k, { showProject: true })).join('');
+  const wk = [...Array(7)].map((_, i) => addDays(t, i - 6));
+  $('week').innerHTML = wk.map(d => `<i class="${dayDone(at, d, t) ? 'on' : ''}" title="${esc(fmtShort(d))}"></i>`).join('') + `<span>${weekDone(at, t)} of 7 days done</span>`;
+  $('plan-btn').textContent = selDay === t ? 'Plan my day' : `Plan ${dayName(selDay) === 'Tomorrow' ? 'tomorrow' : fmtShort(selDay)}`;
+
   // Income meter
-  const st = settings();
   const ym = t.slice(0, 7);
   const fresh = newIncomeForMonth(S.income, ym);
   const rung = currentRung(st.ladder, t);
-  $('meter-new').textContent = tk(fresh) + ' new this month';
-  $('meter-goal').textContent = `target ${tk(rung.newIncome)} a month by ${fmtDate(rung.by)}`;
+  $('meter-new').textContent = tk(fresh);
+  $('meter-goal').textContent = `Target ${tk(rung.newIncome)} a month by ${fmtDate(rung.by)}`;
   $('meter-bar').style.width = Math.min(100, (fresh / rung.newIncome) * 100) + '%';
   $('meter-total').textContent = `With your ${tk(st.baseIncome)} base: ${tk(st.baseIncome + fresh)} this month. Family floor Tk 35,000–40,000.`;
-
-  // Today
-  const plan = st.plan && st.plan.date === t ? st.plan : null;
-  const item = id => {
-    const k = S.tasks.find(x => x.id === id);
-    if (!k) return '';
-    const p = proj(k.projectId);
-    const parent = S.tasks.some(c => c.parentId === k.id);
-    return `<label class="item${k.done ? ' done' : ''}"><input type="checkbox" data-tick="${esc(k.id)}"${k.done ? ' checked' : ''}${parent ? ' disabled' : ''}><span><span class="t">${esc(k.title)}</span><br><span class="lane-dot">${esc(p?.name || '')}</span></span></label>`;
-  };
-  $('must').innerHTML = plan && plan.must.length ? plan.must.map(item).join('') : '<p class="small muted">No plan yet for today. Tap Plan my day, or pick from your projects.</p>';
-  $('maybe').innerHTML = plan && plan.maybe.length ? plan.maybe.map(item).join('') : '<p class="small muted">Nothing extra.</p>';
-  $('plan-note').textContent = plan?.note || '';
 
   // Cards
   const order = p => (p.lane === 'floor' ? 1 : 0);
   const card = p => {
     const pr = progress(S.tasks, p.id);
     const n = nextTask(p.id);
+    const left = onDay(projTasks(p.id), t).filter(k => !k.done).length;
     return `<button class="card" data-open="${esc(p.id)}" style="--c:${laneColor(p)}">
       <div class="row"><h3>${esc(p.name)}</h3><span class="pct">${pr.pct}%</span></div>
       <div class="bar"><i style="width:${pr.pct}%"></i></div>
-      <div class="row"><span class="tag">${p.lane === 'floor' ? 'Floor' : 'Business'} · ${esc(p.status)}</span><span class="tag">${pr.done}/${pr.total} done</span></div>
+      <div class="row"><span class="tag">${left ? left + ' for today' : p.status === 'active' ? 'Nothing for today' : esc(p.status)}</span><span class="tag">${pr.done}/${pr.total}</span></div>
       <div class="next">${n ? 'Next: <b>' + esc(n.title) + '</b>' : 'No open tasks'}</div></button>`;
   };
-  const shown = S.projects.filter(p => p.status === 'active').sort((a, b) => order(a) - order(b) || (a.order || 0) - (b.order || 0));
+  const shown = live().sort((a, b) => order(a) - order(b) || (a.order || 0) - (b.order || 0));
   const shelf = S.projects.filter(p => p.status !== 'active');
   $('cards').innerHTML = shown.length ? shown.map(card).join('') : '<p class="muted">No projects yet. Add one, or ask Claude to set them up from your plans.</p>';
   $('shelf').innerHTML = shelf.map(card).join('');
@@ -133,7 +207,7 @@ function render() {
 
   // Ideas
   const ideas = S.ideas.filter(i => i.status === 'parked').sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
-  $('ideas').innerHTML = ideas.map(i => `<div class="idea"><span>${esc(i.text)}</span><button class="btn ghost promote" data-promote="${esc(i.id)}">Start</button><button class="btn ghost" data-drop="${esc(i.id)}" aria-label="Drop idea">✕</button></div>`).join('') || '<p class="small muted">Empty. Good.</p>';
+  $('ideas').innerHTML = ideas.map(i => `<div class="idea"><span>${esc(i.text)}</span><button class="btn mini promote" data-promote="${esc(i.id)}">Start</button><button class="btn ghost" data-drop="${esc(i.id)}" aria-label="Drop idea">✕</button></div>`).join('') || '<p class="small muted">Empty. Good.</p>';
 
   // Income source + log
   const src = $('in-source');
@@ -150,6 +224,7 @@ function render() {
     .map(c => `<div><span>${esc(c.text)}</span><span class="muted amt">${esc(String(c.at || '').slice(0, 10))}</span></div>`).join('') || '<p class="small muted">Nothing yet.</p>';
 
   renderPanel();
+  centerStrips = false;
 }
 
 function renderPanel() {
@@ -157,6 +232,7 @@ function renderPanel() {
   document.body.classList.toggle('open', !!p);
   $('panel').setAttribute('aria-hidden', p ? 'false' : 'true');
   if (!p) return;
+  const t = today();
   $('panel').style.setProperty('--c', laneColor(p));
   $('p-name').textContent = p.name;
   const pr = progress(S.tasks, p.id);
@@ -164,21 +240,17 @@ function renderPanel() {
   $('p-bar').style.width = pr.pct + '%';
   $('p-count').textContent = `${pr.done} of ${pr.total} steps done`;
   $('p-status').value = p.status;
-  const mine = S.tasks.filter(x => x.projectId === p.id);
-  const byOrder = (a, b) => Number(a.done) - Number(b.done) || (a.due || '9999').localeCompare(b.due || '9999') || (a.createdAt || 0) - (b.createdAt || 0);
-  const kids = id => mine.filter(x => x.parentId === id).sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0));
-  const t = today();
-  const row = (k, sub) => {
-    const ch = kids(k.id);
-    const late = k.due && !k.done && k.due < t;
-    const extra = ch.length ? ` <span class="due">${ch.filter(c => c.done).length}/${ch.length}</span>` : '';
-    return `<div class="task${sub ? ' sub' : ''}${k.done ? ' done' : ''}">
-      <input type="checkbox" data-tick="${esc(k.id)}"${k.done ? ' checked' : ''}${ch.length ? ' disabled title="Ticks itself when its steps are done"' : ''} aria-label="Done">
-      <span class="t">${esc(k.title)}${extra}${k.due ? ` <span class="due${late ? ' late' : ''}">${esc(fmtDate(k.due))}</span>` : ''}</span>
-      ${!sub && !ch.length && !k.done && sample ? `<button class="btn ghost" data-break="${esc(k.id)}">Break down</button>` : ''}
-      <button class="btn ghost" data-deltask="${esc(k.id)}" aria-label="Delete task">✕</button></div>` + ch.map(c => row(c, true)).join('');
-  };
-  $('p-tasks').innerHTML = mine.filter(x => !x.parentId).sort(byOrder).map(k => row(k, false)).join('') || '<p class="small muted">No tasks yet. Add the first step above.</p>';
+  const mine = projTasks(p.id);
+  paintStrip($('p-strip'), mine);
+  $('p-day-title').textContent = `${dayName(selDay)} · ${fmtShort(selDay)}`;
+  $('p-tasks').innerHTML = onDay(mine, selDay).sort(byOrder).map(k => row(k)).join('') || '<p class="empty">Nothing on this day. Add a task above, or pick one from Not scheduled.</p>';
+  const early = selDay === t ? carryOver(mine, t).sort(byOrder) : [];
+  $('p-earlier').hidden = !early.length;
+  $('p-earlier-list').innerHTML = early.map(k => row(k)).join('');
+  $('p-move-all').dataset.moveall = p.id;
+  const un = unscheduled(mine).sort(byOrder);
+  $('p-unsched-sum').textContent = `Not scheduled (${un.length})`;
+  $('p-unsched').innerHTML = un.map(k => row(k, { actions: schedBtn(k) })).join('') || '<p class="small muted">Everything has a day.</p>';
 }
 
 /* ---------- actions ---------- */
@@ -203,10 +275,18 @@ async function tick(id, done) {
   }
 }
 
-async function addTask(projectId, title, due, parentId) {
+async function setDay(ids, day) {
+  for (const id of ids) {
+    const k = S.tasks.find(x => x.id === id);
+    if (k) await write(() => store.put('tasks', id, { ...k, day }));
+  }
+}
+
+async function addTask(projectId, title, due, parentId, day) {
   const id = newId();
   const t = { projectId, title, done: false, due: due || null, createdAt: Date.now() };
   if (parentId) t.parentId = parentId;
+  if (day) t.day = day;
   await write(() => store.put('tasks', id, t));
 }
 
@@ -235,7 +315,7 @@ async function breakDown(id) {
       { modelTier: 'quick' });
     const steps = cleanSteps(raw);
     if (!steps.length) { toast('Claude did not return usable steps. Try again.'); return; }
-    for (const s of steps) await addTask(k.projectId, s, null, k.id);
+    for (const s of steps) await addTask(k.projectId, s, null, k.id, k.day || null);
     toast(`Split into ${steps.length} steps.`);
   } catch (e) {
     toast(e?.code === 'rate_limited' ? 'Claude is busy. Try again in a minute.' : 'Could not break it down right now.');
@@ -245,24 +325,29 @@ async function breakDown(id) {
 async function planDay() {
   if (!sample) return;
   if (!S.settingsReady || !store) { toast('Still loading your settings. Try again in a moment.'); return; }
+  const day = selDay;
   const btn = $('plan-btn');
+  const label = btn.textContent;
   btn.disabled = true; btn.textContent = 'Planning…';
-  const open = S.tasks.filter(k => !k.done && !S.tasks.some(c => c.parentId === k.id))
-    .filter(k => proj(k.projectId)?.status === 'active')
-    .map(k => ({ id: k.id, title: k.title, project: proj(k.projectId)?.name, lane: proj(k.projectId)?.lane, due: k.due || null }));
+  const at = activeTasks();
+  const already = onDay(at, day).map(k => k.title);
+  const open = leaves(at).filter(k => !k.done && k.day !== day)
+    .map(k => ({ id: k.id, title: k.title, project: proj(k.projectId)?.name, lane: proj(k.projectId)?.lane, due: k.due || null, day: k.day || null }));
+  const [y, m, d] = day.split('-').map(Number);
   try {
     const raw = await sample.json(
       'You plan one day for a person in Dhaka who interns 8am to 7pm Sunday to Thursday (Friday and Saturday are free) and runs up to 3 small businesses. ' +
-      'From the open tasks, choose at most 3 "must" tasks and at most 2 "maybe" tasks for today. Prefer overdue and soon-due tasks, ' +
-      'small tasks that unblock bigger ones, and do not put all picks in one project. On a weekday keep the total to about 2 hours. ' +
-      'Use only ids from the list. Reply as JSON: {"must": [ids], "maybe": [ids], "note": "one short sentence on why"}.\n\n' +
-      JSON.stringify({ today: today(), weekday: new Date().toLocaleDateString('en-GB', { weekday: 'long' }), tasks: open }),
+      'From the open tasks, choose at most 3 "must" tasks to put on this day and at most 2 "maybe" tasks. Tasks with a past "day" were missed: prefer them, then near deadlines, ' +
+      'then small tasks that unblock bigger ones, and do not put all picks in one project. Count the tasks already on the day; on a weekday keep the day to about 2 hours in total. ' +
+      'Use only ids from the list. Reply as JSON: {"must": [ids], "maybe": [ids], "note": "one short, warm sentence on why"}.\n\n' +
+      JSON.stringify({ day, weekday: new Date(y, m - 1, d).toLocaleDateString('en-GB', { weekday: 'long' }), alreadyOnThisDay: already, tasks: open }),
       { modelTier: 'default' });
-    const plan = { ...cleanPlan(raw, open), date: today() };
-    await write(() => store.setSettings({ ...settings(), plan }));
+    const plan = cleanPlan(raw, open);
+    await setDay(plan.must, day);
+    await write(() => store.setSettings({ ...settings(), plan: { date: day, must: plan.must, maybe: plan.maybe, note: plan.note } }));
   } catch (e) {
     toast(e?.code === 'rate_limited' ? 'Claude is busy. Try again in a minute.' : 'Could not plan right now.');
-  } finally { btn.disabled = false; btn.textContent = 'Plan my day'; }
+  } finally { btn.disabled = false; btn.textContent = label; render(); }
 }
 
 /* ---------- events ---------- */
@@ -275,7 +360,14 @@ document.addEventListener('click', async e => {
   const b = e.target.closest('button,[data-open]');
   if (!b) return;
   const d = b.dataset;
-  if (d.open) { openId = d.open; renderPanel(); $('nt-title').focus(); }
+  if (d.day) { selDay = d.day; render(); }
+  else if (d.open) { openId = d.open; centerStrips = true; renderPanel(); centerStrips = false; }
+  else if (d.sched) await setDay([d.sched], selDay);
+  else if (d.moveall) {
+    const t = today();
+    const pool = d.moveall === '*' ? activeTasks() : projTasks(d.moveall);
+    await setDay(carryOver(pool, t).map(k => k.id), t);
+  }
   else if (d.promote) {
     const idea = S.ideas.find(i => i.id === d.promote);
     if (!idea) return;
@@ -300,7 +392,7 @@ $('nt-title').addEventListener('keydown', async e => {
   const title = e.target.value.trim();
   if (!title) return;
   e.target.value = '';
-  await addTask(openId, title, $('nt-due').value || null);
+  await addTask(openId, title, $('nt-due').value || null, null, selDay);
   $('nt-due').value = '';
 });
 

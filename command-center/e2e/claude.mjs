@@ -20,28 +20,31 @@ try {
     };
     const sample = Object.assign(async p => ({ text: '' }), { json: fake });
     window.claude = { use: async n => (n === 'sample' ? sample : null) };
+    if (!localStorage.getItem('command-center-local-v1')) localStorage.setItem('command-center-local-v1', JSON.stringify({
+      projects: { u: { name: 'Uthon', lane: 'uthon', status: 'active' } },
+      tasks: { t1: { projectId: 'u', title: 'Source starter products', done: false, createdAt: 1 },
+               t2: { projectId: 'u', title: 'Shoot photos', done: false, createdAt: 2 },
+               t3: { projectId: 'u', title: 'Open page', done: false, createdAt: 3 } },
+      income: {}, ideas: {}, changes: {}, meta: {} }));
   });
   await page.goto('http://localhost:8766/index.html');
   await page.waitForSelector('#plan-btn:not([hidden])');
-  await page.click('#add-project');
-  await page.fill('#np-name', 'Uthon');
-  await page.click('#np-save');
   await page.locator('.card', { hasText: 'Uthon' }).click();
-  for (const t of ['Source starter products', 'Shoot photos', 'Open page']) {
-    await page.fill('#nt-title', t); await page.press('#nt-title', 'Enter');
-  }
-  // Break it down: 2 clean steps appear under the task; progress counts steps.
-  await page.locator('#panel .task', { hasText: 'Source starter products' }).locator('[data-break]').click();
-  await page.waitForSelector('#panel .task.sub');
-  assert.equal(await page.locator('#panel .task.sub').count(), 2);
+  // Break it down (from Not scheduled): 2 clean steps appear; progress counts steps.
+  await page.locator('#p-unsched .task', { hasText: 'Source starter products' }).locator('[data-break]').click();
+  await page.waitForSelector('#p-unsched .task.sub');
+  assert.equal(await page.locator('#p-unsched .task.sub').count(), 2);
   assert.match(await page.textContent('#p-count'), /0 of 4 steps/);
   await page.click('#panel-close');
-  // Plan my day: junk ids dropped, duplicates removed, maybe excludes must.
+  // Plan my day: junk ids dropped, duplicates removed, maybe excludes must; must lands on today.
   await page.click('#plan-btn');
-  await page.waitForSelector('#must .item');
-  assert.equal(await page.locator('#must .item').count(), 1);
-  assert.equal(await page.locator('#maybe .item').count(), 2);
+  await page.waitForSelector('#day-list .item');
+  assert.equal(await page.locator('#day-list .item').count(), 1);
+  assert.equal(await page.locator('#suggest .item').count(), 2);
   assert.equal(await page.textContent('#plan-note'), 'Start small.');
+  // A suggestion can be added to the day.
+  await page.locator('#suggest [data-sched]').first().click();
+  await page.waitForFunction(() => document.querySelectorAll('#day-list .item').length === 2);
   assert.deepEqual(errs, []);
   console.log('CLAUDE PASS');
 } finally { await browser.close(); srv.kill(); }
