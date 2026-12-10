@@ -18,6 +18,13 @@ You ──goal──> Claude (CEO, browser)
 ## Setup on the PC (once)
 You need Git, Python and opencode installed.
 
+**Easy way:** open opencode in the folder where you keep projects and paste:
+> Clone https://github.com/emiliaanna01/my-first.git (or use the my-first folder if it is already
+> here), check out the branch claude/friendly-cerf-x5ro5z, then read ceo/OPENCODE_SETUP.md and
+> follow it step by step.
+
+opencode then does the steps below for you. **By hand:**
+
 1. **Get the repo** (skip the clone if you already have it):
    ```bat
    git clone https://github.com/emiliaanna01/my-first.git
