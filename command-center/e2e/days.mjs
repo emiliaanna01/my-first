@@ -13,6 +13,7 @@ const seed = {
     b: { projectId: 'u', title: 'Today one', done: false, day: T, createdAt: 2 },
     c: { projectId: 'u', title: 'Today two', done: false, day: T, due: addDays(T, 5), createdAt: 3 },
     d: { projectId: 'u', title: 'Someday task', done: false, createdAt: 4 },
+    e: { projectId: 'u', title: 'Quick win', done: false, createdAt: 5 },
   },
   income: {}, ideas: {}, changes: {}, meta: {},
 };
@@ -45,15 +46,26 @@ try {
   assert.ok(!(await page.isVisible('#earlier')));
   // Panel on tomorrow: Not scheduled has the someday task; schedule it.
   await page.locator('.card', { hasText: 'Uthon' }).click();
-  assert.deepEqual(await page.locator('#p-unsched .t').allTextContents(), ['Someday task']);
+  assert.deepEqual(await page.locator('#p-unsched .t').allTextContents(), ['Someday task', 'Quick win']);
   await page.locator('#p-unsched [data-sched]').first().click();
   await page.waitForFunction(() => [...document.querySelectorAll('#p-tasks .t')].some(e => e.textContent === 'Someday task'));
-  assert.equal(await page.locator('#p-unsched .t').count(), 0);
+  assert.equal(await page.locator('#p-unsched .t').count(), 1);
+  // Ticking an unscheduled task files it under today, done, instead of making it vanish.
+  await page.locator('#p-unsched .item', { hasText: 'Quick win' }).locator('input').click();
+  await page.waitForFunction(() => document.querySelectorAll('#p-unsched .t').length === 0);
   // New task lands on the selected day.
   await page.fill('#nt-title', 'Tomorrow new'); await page.press('#nt-title', 'Enter');
   await page.waitForFunction(() => [...document.querySelectorAll('#p-tasks .t')].some(e => e.textContent === 'Tomorrow new'));
   await page.click('#panel-close');
   assert.deepEqual(await page.locator('#day-list .t').allTextContents(), ['Someday task', 'Tomorrow new']);
+  // Past day: scheduling and new tasks go to today, never into the past.
+  await day(Y).click();
+  await page.locator('.card', { hasText: 'Uthon' }).click();
+  await page.fill('#nt-title', 'Added on a past day'); await page.press('#nt-title', 'Enter');
+  await page.click('#panel-close');
+  await day(T).click();
+  await page.waitForFunction(() => [...document.querySelectorAll('#day-list .t')].some(e => e.textContent === 'Added on a past day'));
+  assert.ok((await page.locator('#day-list .done .t').allTextContents()).includes('Quick win'));
   // Phone: no sideways scroll.
   await page.setViewportSize({ width: 360, height: 800 });
   await day(T).click();

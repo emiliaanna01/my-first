@@ -138,7 +138,8 @@ function row(k, { showProject = false, actions = '' } = {}) {
     <div class="acts">${actions}${canBreak ? `<button class="btn ghost" data-break="${esc(k.id)}">Break down</button>` : ''}<button class="btn ghost" data-deltask="${esc(k.id)}" aria-label="Delete task">✕</button></div></div>`;
 }
 const fmtShort = s => { const [y, m, d] = String(s).split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); };
-const schedBtn = k => `<button class="btn mini" data-sched="${esc(k.id)}">+ ${esc(selDay === today() ? 'Today' : fmtShort(selDay))}</button>`;
+const targetDay = () => (selDay < today() ? today() : selDay);
+const schedBtn = k => `<button class="btn mini" data-sched="${esc(k.id)}">+ ${esc(targetDay() === today() ? 'Today' : fmtShort(targetDay()))}</button>`;
 
 function ringHTML(done, total) {
   const C = 2 * Math.PI * 26, f = total ? done / total : 0;
@@ -174,6 +175,7 @@ function render() {
   $('earlier-list').innerHTML = early.map(k => row(k, { showProject: true })).join('');
   const wk = [...Array(7)].map((_, i) => addDays(t, i - 6));
   $('week').innerHTML = wk.map(d => `<i class="${dayDone(at, d, t) ? 'on' : ''}" title="${esc(fmtShort(d))}"></i>`).join('') + `<span>${weekDone(at, t)} of 7 days done</span>`;
+  $('plan-btn').hidden = !sample || selDay < t;
   $('plan-btn').textContent = selDay === t ? 'Plan my day' : `Plan ${dayName(selDay) === 'Tomorrow' ? 'tomorrow' : fmtShort(selDay)}`;
 
   // Income meter
@@ -266,7 +268,7 @@ function toast(msg) {
 async function tick(id, done) {
   const k = S.tasks.find(x => x.id === id);
   if (!k) return;
-  await write(() => store.put('tasks', id, { ...k, done, doneAt: done ? Date.now() : null }));
+  await write(() => store.put('tasks', id, { ...k, done, doneAt: done ? Date.now() : null, ...(done && !k.day ? { day: today() } : {}) }));
   if (k.parentId) {
     const parent = S.tasks.find(x => x.id === k.parentId);
     const sibs = S.tasks.filter(x => x.parentId === k.parentId).map(x => (x.id === id ? { ...x, done } : x));
@@ -324,6 +326,7 @@ async function breakDown(id) {
 
 async function planDay() {
   if (!sample) return;
+  if (selDay < today()) return;
   if (!S.settingsReady || !store) { toast('Still loading your settings. Try again in a moment.'); return; }
   const day = selDay;
   const btn = $('plan-btn');
@@ -331,16 +334,17 @@ async function planDay() {
   btn.disabled = true; btn.textContent = 'Planning…';
   const at = activeTasks();
   const already = onDay(at, day).map(k => k.title);
-  const open = leaves(at).filter(k => !k.done && k.day !== day)
+  const t0 = today();
+  const open = leaves(at).filter(k => !k.done && (!k.day || k.day < t0))
     .map(k => ({ id: k.id, title: k.title, project: proj(k.projectId)?.name, lane: proj(k.projectId)?.lane, due: k.due || null, day: k.day || null }));
   const [y, m, d] = day.split('-').map(Number);
   try {
     const raw = await sample.json(
       'You plan one day for a person in Dhaka who interns 8am to 7pm Sunday to Thursday (Friday and Saturday are free) and runs up to 3 small businesses. ' +
-      'From the open tasks, choose at most 3 "must" tasks to put on this day and at most 2 "maybe" tasks. Tasks with a past "day" were missed: prefer them, then near deadlines, ' +
+      'From the open tasks, choose at most 3 "must" tasks to put on this day and at most 2 "maybe" tasks. Tasks whose "day" is before "today" were missed: prefer them, then near deadlines, ' +
       'then small tasks that unblock bigger ones, and do not put all picks in one project. Count the tasks already on the day; on a weekday keep the day to about 2 hours in total. ' +
       'Use only ids from the list. Reply as JSON: {"must": [ids], "maybe": [ids], "note": "one short, warm sentence on why"}.\n\n' +
-      JSON.stringify({ day, weekday: new Date(y, m - 1, d).toLocaleDateString('en-GB', { weekday: 'long' }), alreadyOnThisDay: already, tasks: open }),
+      JSON.stringify({ today: t0, day, weekday: new Date(y, m - 1, d).toLocaleDateString('en-GB', { weekday: 'long' }), alreadyOnThisDay: already, tasks: open }),
       { modelTier: 'default' });
     const plan = cleanPlan(raw, open);
     await setDay(plan.must, day);
@@ -362,7 +366,7 @@ document.addEventListener('click', async e => {
   const d = b.dataset;
   if (d.day) { selDay = d.day; render(); }
   else if (d.open) { openId = d.open; centerStrips = true; renderPanel(); centerStrips = false; }
-  else if (d.sched) await setDay([d.sched], selDay);
+  else if (d.sched) await setDay([d.sched], targetDay());
   else if (d.moveall) {
     const t = today();
     const pool = d.moveall === '*' ? activeTasks() : projTasks(d.moveall);
@@ -392,7 +396,7 @@ $('nt-title').addEventListener('keydown', async e => {
   const title = e.target.value.trim();
   if (!title) return;
   e.target.value = '';
-  await addTask(openId, title, $('nt-due').value || null, null, selDay);
+  await addTask(openId, title, $('nt-due').value || null, null, targetDay());
   $('nt-due').value = '';
 });
 
@@ -465,6 +469,6 @@ $('plan-btn').onclick = planDay;
       $('sync').textContent = 'Could not reach sync (' + (err?.code || 'error') + '). Saved in this browser only for now.';
       store.watch(apply);
     });
-    window.claude.use('sample').then(s => { sample = s; $('plan-btn').hidden = !s; renderPanel(); });
+    window.claude.use('sample').then(s => { sample = s; render(); });
   }
 }
