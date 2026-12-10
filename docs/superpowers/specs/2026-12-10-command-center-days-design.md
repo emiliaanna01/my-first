@@ -32,3 +32,12 @@ Ahmed wants to open the app and see *only what today asks of him*, feel pulled t
 
 ## Left to the builder
 - Strip range (about 3 weeks back and forward), exact colours, animation details, how the plan for a date is stored.
+
+## Addendum (10 Dec, approved): grouped steps, short steps, tidy rows
+- A broken-down task stays **one item** on its day; its steps live inside it, indented and smaller, foldable (folded shows the next step). A small ring shows its step progress.
+- Day logic counts **items** (top-level tasks): a group is missed as 1, carried over as 1. The day ring adds partial credit for steps done (done steps / steps per group). Overall project % still counts leaf steps.
+- Steps no longer get their own day; they follow their big task.
+- Break down asks for steps of about 8 words max, returned as `{title, minutes}`; minutes show as a small "60m" tag.
+- Main day list is grouped under small coloured project headings.
+- Rows: title + one quiet meta line; Break down, Move to tomorrow and Delete sit behind one ⋯ button. "+ Today" stays visible in Not scheduled and suggestions.
+- Existing long step titles are shortened in Ahmed's data; the original text is kept in a `note` field.
