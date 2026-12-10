@@ -24,6 +24,8 @@ Path Abroad update commits there, and `main` is brought up to date from it with 
 | `opencode-bot/` | Telegram bot that drives opencode on your PC |
 | `deck/` | TweetDeck-style dashboard: calendar, tasks with timers, X profile (static site) |
 | `control-room/` | Daily dashboard: Google Calendar, Notion tasks, feeds and systems (Vercel) |
+| `command-center/` | Command Center: plan-my-day task app with a day view (in progress) |
+| `ceo/` | CEO bridge: Claude writes tasks, a runner on your PC has opencode do them |
 | `loopwise/` | Loopwise: AI copilot for industrial process control, with a business plan |
 
 ## Research and planning
@@ -41,11 +43,12 @@ Path Abroad update commits there, and `main` is brought up to date from it with 
 | `reels/` | Remotion project for the IT Reelsmaker plugin |
 | `motion/` | Motion design toolkit: HyperFrames, Remotion, Manim, voiceover |
 | `web-design/` | Website-building toolkit: design skills, guides, starter page |
-| `docs/` | Reference lists (motion design resources) |
+| `docs/` | Reference lists and design plans |
 
 ## Setup files
 | Path | What it is |
 |---|---|
+| `CLAUDE.md` | Notes Claude reads at the start of every chat in this repository |
 | `.claude/` | Claude skills, settings and the start-of-session setup hook |
 | `.github/workflows/` | Automations: chess APK build, Path Abroad morning update and menu replies |
 | `setup.sh`, `requirements.txt` | Installs the video-editing tools |
