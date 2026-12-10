@@ -27,6 +27,20 @@ class FilterService : NotificationListenerService() {
         }
 
         fun isEnabled(ctx: Context) = NotificationManagerCompat.getEnabledListenerPackages(ctx).contains(ctx.packageName)
+
+        /**
+         * Android sometimes keeps access "on" but never binds the listener (after an app update,
+         * or on Xiaomi/Oppo/Vivo/Realme). Toggling the component forces the system to bind again.
+         */
+        fun forceRebind(ctx: Context) {
+            val cn = ComponentName(ctx, FilterService::class.java)
+            val pm = ctx.packageManager
+            runCatching {
+                pm.setComponentEnabledSetting(cn, android.content.pm.PackageManager.COMPONENT_ENABLED_STATE_DISABLED, android.content.pm.PackageManager.DONT_KILL_APP)
+                pm.setComponentEnabledSetting(cn, android.content.pm.PackageManager.COMPONENT_ENABLED_STATE_ENABLED, android.content.pm.PackageManager.DONT_KILL_APP)
+            }
+            runCatching { requestRebind(cn) }
+        }
     }
 
     private val handler = Handler(Looper.getMainLooper())
@@ -56,6 +70,7 @@ class FilterService : NotificationListenerService() {
 
     override fun onNotificationPosted(sbn: StatusBarNotification) {
         Repo.init(applicationContext)
+        Repo.lastEventAt = System.currentTimeMillis()
         runCatching { handle(sbn, initial = false) }
     }
 
@@ -68,25 +83,40 @@ class FilterService : NotificationListenerService() {
         OnlineTileService.refresh(this)
     }
 
-    private fun handle(sbn: StatusBarNotification, initial: Boolean) {
-        if (sbn.packageName == packageName) return
+    /** Re-checks everything currently in the shade. Returns what was seen and decided. */
+    fun scanNow(): List<Pair<NotiInfo, Decision?>> =
+        (runCatching { activeNotifications }.getOrNull() ?: emptyArray()).mapNotNull { sbn ->
+            if (sbn.packageName == packageName) null
+            else NotiInfo.from(sbn) to runCatching { handle(sbn, initial = true) }.getOrNull()
+        }
+
+    private fun hasChildren(sbn: StatusBarNotification): Boolean =
+        runCatching { activeNotifications }.getOrNull()?.any {
+            it.key != sbn.key && it.packageName == sbn.packageName && it.groupKey == sbn.groupKey &&
+                (it.notification.flags and Notification.FLAG_GROUP_SUMMARY) == 0
+        } ?: false
+
+    private fun handle(sbn: StatusBarNotification, initial: Boolean): Decision? {
+        if (sbn.packageName == packageName) return null
         val info = NotiInfo.from(sbn)
 
         if (info.ongoing) {
             if (!initial && Repo.updateOngoing(info)) onOnlineChanged()
             // Ongoing/foreground notifications (music, navigation, "you're online") can't be
             // dismissed reliably, so we only use them to detect online state.
-            if (Repo.skipOngoing) return
+            if (Repo.skipOngoing) return null
         }
-        if (info.title.isBlank() && info.body.isBlank()) return
+        if (info.title.isBlank() && info.body.isBlank()) return null
         if (!Repo.enabled) {
-            if (!initial) Repo.addLog(info, Decision(false, "Filtering is paused"))
-            return
+            val d = Decision(false, "Filtering is paused")
+            if (!initial) Repo.addLog(info, d)
+            return d
         }
-        if (info.groupSummary) {
+        if (info.groupSummary && hasChildren(sbn)) {
             // "3 new messages" summaries: remove them only once their children are gone.
+            // (A summary with no children is a normal notification and gets filtered below.)
             scheduleOrphanCheck(info.pkg)
-            return
+            return null
         }
 
         val d = Engine.decide(info)
@@ -97,6 +127,7 @@ class FilterService : NotificationListenerService() {
             scheduleOrphanCheck(info.pkg)
         }
         if (!initial || d.block) Repo.addLog(info, d)
+        return d
     }
 
     private fun scheduleOrphanCheck(pkg: String) {

@@ -120,3 +120,8 @@ increment, all draw rules). Build the APK with `chess-2p/build-apk.sh`; see `che
 feeds (with CISA ICS advisories for the vendors you use), reachability checks for gateways and PLCs, and grouped
 work tabs, laid out like an ISA-101 HMI with an alarm banner. `cd control-room && npm install && npm start`,
 then open http://127.0.0.1:4300. See `control-room/README.md` to connect your accounts.
+
+## CEO bridge: Claude runs opencode on your PC
+`ceo/` lets Claude in the browser act as the lead: it writes tasks to `ceo/tasks/todo/`, a runner on
+your Windows PC (`ceo/start_runner.bat`) has opencode do them and pushes back reports, and Claude
+reviews and plans the next step. Setup and safety notes: `ceo/README.md`.
