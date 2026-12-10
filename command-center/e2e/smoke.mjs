@@ -49,7 +49,7 @@ try {
   await page.setViewportSize({ width: 360, height: 800 });
   const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
   assert.ok(over <= 0, 'horizontal overflow ' + over);
-  await page.screenshot({ path: process.env.SHOT_DIR ? process.env.SHOT_DIR + '/phone.png' : '/dev/null', fullPage: true });
+  if (process.env.SHOT_DIR) await page.screenshot({ path: process.env.SHOT_DIR + '/phone.png', fullPage: true });
   await page.setViewportSize({ width: 1280, height: 900 });
   if (process.env.SHOT_DIR) await page.screenshot({ path: process.env.SHOT_DIR + '/desk.png', fullPage: true });
   assert.deepEqual(fail, []);
