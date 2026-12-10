@@ -1,15 +1,73 @@
-# my-first: short-form video editing toolkit
+# my-first: project index
+
+This repository holds many separate projects, one per folder. This index says what each one is.
+Detailed notes are in each folder's own `README.md` where one exists.
+
+**Where the latest work is:** the working branch is `claude/friendly-cerf-x5ro5z`. The daily
+Path Abroad update commits there, and `main` is brought up to date from it with a pull request.
+
+## Business and client work
+| Folder | What it is |
+|---|---|
+| `round-house/` | Round House agency website (Next.js), revision D |
+| `roundhouse-sites/` | Eleven static website concepts for Round House |
+| `launch/` | Round House launch film and "how it works" video (HyperFrames) |
+| `marginbird/` | MarginBird design work: brand, hero layout options, previews. The live site is in the separate `MarginBird-Site` repository |
+| `dusky-lark-sample/` | Dusky Lark sample social posts, photoshoots, carousel concepts, pilot proposal and emails |
+| `play-and-grow/` | Play & Grow single-page site |
+
+## Apps and tools
+| Folder | What it is |
+|---|---|
+| `notifilter-android/` | NotiFilter: Android app that removes unwanted notifications |
+| `chess-2p/` | Pass & Play Chess: offline two-player Android chess (APK built by GitHub Actions) |
+| `opencode-bot/` | Telegram bot that drives opencode on your PC |
+| `deck/` | TweetDeck-style dashboard: calendar, tasks with timers, X profile (static site) |
+| `control-room/` | Daily dashboard: Google Calendar, Notion tasks, feeds and systems (Vercel) |
+| `command-center/` | Command Center: plan-my-day task app with a day view (in progress) |
+| `ceo/` | CEO bridge: Claude writes tasks, a runner on your PC has opencode do them |
+| `loopwise/` | Loopwise: AI copilot for industrial process control, with a business plan |
+
+## Research and planning
+| Folder | What it is |
+|---|---|
+| `study-abroad/` | Path Abroad: Master's scholarship and admissions tracker with a daily Telegram update |
+| `bd-land-atlas/` | Bangladesh land verification research, upazila map and buyer's checklist |
+| `backtests/` | Forex and gold strategy backtests (not financial advice) |
+| `trader/` | Rules for the day-trader skill (working state is not stored) |
+
+## Video and design toolkits
+| Folder | What it is |
+|---|---|
+| `tools/`, `edit/`, `sources/`, `exports/` | Short-form video editing: background replacement, captions, raw clips and exports (see below) |
+| `reels/` | Remotion project for the IT Reelsmaker plugin |
+| `motion/` | Motion design toolkit: HyperFrames, Remotion, Manim, voiceover |
+| `web-design/` | Website-building toolkit: design skills, guides, starter page |
+| `docs/` | Reference lists and design plans |
+
+## Setup files
+| Path | What it is |
+|---|---|
+| `CLAUDE.md` | Notes Claude reads at the start of every chat in this repository |
+| `.claude/` | Claude skills, settings and the start-of-session setup hook |
+| `.github/workflows/` | Automations: chess APK build, Path Abroad morning update and menu replies |
+| `setup.sh`, `requirements.txt` | Installs the video-editing tools |
+| `.mcp.json`, `it-reelsmaker.json` | Connector and plugin settings |
+
+---
+
+## Video editing toolkit
 
 CPU-only tools for turning a raw talking-head clip into a styled 9:16 Short
 (warm background, word-by-word captions, glowing titles).
 
-## Setup
+### Setup
 ```bash
 ./setup.sh                       # venv, models, fonts (idempotent)
 source ~/.venvs/video/bin/activate
 ```
 
-## Tools
+### Tools
 | Step | Command | Engine |
 |---|---|---|
 | Cut silences / dead air | `auto-editor IN.mp4 --margin 0.15s -o cut.mp4` | auto-editor |
@@ -21,7 +79,7 @@ Also installed for upcoming effects: MediaPipe (hand tracking for the energy-orb
 VFX, face detection for auto punch-in zooms, hair/body segmentation), rembg
 (BiRefNet stills), Whisper-small ONNX (non-English speech).
 
-## IT Reelsmaker plugin
+### IT Reelsmaker plugin
 `it-reelsmaker.json` points the plugin at this project; `reels/` is its Remotion project (ReelKit).
 Its default transcriber (faster-whisper) needs Hugging Face, which this environment blocks, so transcripts come
 from Parakeet instead:
@@ -31,7 +89,7 @@ python tools/asr.py edit/<id>/audio16k-<stem>.wav edit/<id>/transcripts/<stem>.j
 python <plugin>/scripts/transcribe.py check edit/<id>/transcripts/<stem>.json
 ```
 
-## Motion design resources
+### Motion design resources
 `docs/motion-design-claude-resources.md` lists the Claude skills, MCP connectors, GitHub repos, free tools/assets and
 YouTube tutorials for motion design and product launch videos.
 Everything Claude can run from that list is installed: 78 skills in `.claude/skills/` (incl. `hallmark`), 6 plugins
@@ -40,11 +98,11 @@ Everything Claude can run from that list is installed: 78 skills in `.claude/ski
 fresh cloud container, so nothing is lost when it resets.
 See `motion/README.md` and `motion/MCP.md`.
 
-## Deck
+### Deck
 `deck/` is a free, static TweetDeck-style website with columns for today's Google Calendar, running tasks
 with timers and an optional X profile embed. It uses no paid APIs. See `deck/README.md` for setup and free hosting.
 
-## Web design toolkit
+### Web design toolkit
 `web-design/` holds the website-building setup: 25 design, UI/UX, animation (GSAP) and quality skills
 in `.claude/skills/`, MCP servers in `.mcp.json`, inspiration and component guides, a screenshot
 tool and a starter page. Start with `web-design/README.md`.

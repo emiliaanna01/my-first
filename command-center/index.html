@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Command Center</title>
+<meta name="claude:search" content="A personal command center for running several small businesses alongside a job. Each task sits on a day; a date strip shows past days with missed counts and future days to plan, and a ring fills as the day is finished. Each project has a progress bar; big tasks can be broken into small steps, ideas wait in a parking lot, and an income meter tracks monthly earnings against targets. A Plan my day button picks the three things that matter today. Also called a progress tracker, planner or personal dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: calm, warm, encouraging; finishing today is the point.
+   IDEA: one day at a time. A date strip behind it, the day's few tasks in front, a ring that fills.
+   COLOUR and TYPE: off-white #f5f5f7 / black, white cards, ink #1d1d1f, green #34c759 for done, red only for missed counts. System font (SF on Apple), Inter fallback.
+   LAYOUT: Today card first and largest; projects, income, ideas beside it on wide screens, below on phones. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f5f5f7,#000);--card:light-dark(#fff,#1c1c1e);--ink:light-dark(#1d1d1f,#f5f5f7);--soft:light-dark(#6e6e73,#98989d);
+  --line:light-dark(rgba(0,0,0,.07),rgba(255,255,255,.09));--fill:light-dark(#f2f2f4,#2c2c2e);
+  --green:light-dark(#34c759,#30d158);--red:light-dark(#ff3b30,#ff453a);--amber:light-dark(#c77700,#ffb340);--accent:light-dark(#1d1d1f,#f5f5f7);
+  --shadow:0 1px 2px rgba(0,0,0,.04),0 6px 24px light-dark(rgba(0,0,0,.06),rgba(0,0,0,.4));--r:20px}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-weight:650;letter-spacing:-.02em;line-height:1.15;margin:0}
+h2{font-size:20px}h3{font-size:15px;color:var(--soft);font-weight:600;letter-spacing:0}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid light-dark(rgba(0,113,227,.5),rgba(10,132,255,.7));outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+.muted{color:var(--soft)}.small{font-size:14px}
+.btn{min-height:44px;border:0;background:var(--fill);border-radius:12px;padding:8px 16px;font-weight:600;transition:transform .12s,background .2s}
+.btn:active{transform:scale(.97)}
+.btn.primary{background:var(--accent);color:var(--bg)}
+.btn.ghost{background:transparent;padding:8px 10px;color:var(--soft)}
+.btn.mini{min-height:34px;padding:4px 12px;font-size:14px;border-radius:99px}
+input[type=text],input[type=number],input[type=date],select{min-height:44px;font-size:16px;border:0;background:var(--fill);border-radius:12px;padding:8px 12px;width:100%}
+.card-box{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:20px}
+/* Top */
+.top{padding:28px 0 8px}
+.top .wrap{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.top h1{font-size:clamp(28px,4vw,34px)}
+.top .date{color:var(--soft);font-size:15px}
+.status{font-size:13px;color:var(--soft)}
+/* Grid */
+main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:'today proj' 'today side';grid-template-rows:auto 1fr;gap:20px;padding:16px 0 60px;align-items:start}
+.a-today{grid-area:today}.a-proj{grid-area:proj}.a-side{grid-area:side}
+section{display:grid;gap:16px;align-content:start}
+.sec-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+/* Date strip */
+.strip{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 8px;margin:0 -4px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.day{flex:0 0 48px;scroll-snap-align:center;border:0;background:transparent;border-radius:14px;padding:8px 0 6px;display:grid;justify-items:center;gap:2px;position:relative;transition:background .2s}
+.day .wd{font-size:11px;color:var(--soft);text-transform:uppercase;letter-spacing:.04em}
+.day .dn{font-size:18px;font-weight:600;width:34px;height:34px;display:grid;place-items:center;border-radius:50%}
+.day.today .dn{color:var(--red)}
+.day.sel .dn{background:var(--accent);color:var(--bg)}
+.day.sel.today .dn{background:var(--red);color:#fff}
+.day .mk{height:16px;display:grid;place-items:center}
+.miss{min-width:16px;height:16px;padding:0 4px;border-radius:99px;background:var(--red);color:#fff;font-size:11px;font-weight:700;line-height:16px;text-align:center}
+.ok{color:var(--green);font-size:12px;font-weight:800}
+.dot{width:5px;height:5px;border-radius:50%;background:var(--soft);opacity:.6}
+/* Today card */
+.day-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:8px 0 4px}
+.day-head h2{font-size:28px}
+.ring{position:relative;width:64px;height:64px;flex:none}
+.ring svg{transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:6}
+.ring .bg{stroke:var(--fill)}
+.ring .fg{stroke:var(--green);stroke-linecap:round;transition:stroke-dashoffset .6s cubic-bezier(.2,.8,.2,1)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:15px}
+#ring-label{font-size:13px;color:var(--soft);text-align:right}
+.list{display:grid}
+.item,.task{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.item:last-child,.task:last-child{border-bottom:0}
+.task.sub{padding-left:0}
+.chk{appearance:none;-webkit-appearance:none;width:24px;height:24px;border-radius:50%;border:2px solid light-dark(#c7c7cc,#48484a);flex:none;margin:1px 0 0;display:grid;place-items:center;cursor:pointer;transition:background .2s,border-color .2s}
+.chk::after{content:'';width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) scale(0);margin-top:-2px;transition:transform .2s}
+.chk:checked{background:var(--green);border-color:var(--green);animation:pop .35s ease}
+.chk:checked::after{transform:rotate(45deg) scale(1)}
+.chk:disabled{opacity:.4;cursor:default}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.25)}100%{transform:scale(1)}}
+.tx{flex:1;display:grid;gap:2px}
+.t{transition:color .3s}
+.done .t{color:var(--soft);text-decoration:line-through;text-decoration-color:var(--soft)}
+.meta{font-size:13px;color:var(--soft);display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.meta .lane{display:inline-flex;align-items:center;gap:5px}
+.meta .lane::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--c,var(--soft))}
+.meta .late{color:var(--amber)}
+.acts{display:flex;gap:2px;align-items:center}
+.acts .btn{min-height:34px;font-size:13px;padding:4px 8px}
+.empty{color:var(--soft);font-size:15px;padding:14px 0}
+#day-done{display:none;text-align:center;padding:14px;border-radius:14px;background:light-dark(#eaf8ee,#0f2a17);color:light-dark(#1b7a35,#5fe08a);font-weight:600;animation:fadeup .5s ease}
+#day-done.on{display:block}
+@keyframes fadeup{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.sub-sec{display:grid;gap:4px;margin-top:10px;padding-top:12px;border-top:1px solid var(--line)}
+.sub-sec .sec-head h3{margin:0}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.week{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--soft)}
+.week i{width:9px;height:9px;border-radius:50%;background:var(--fill);display:inline-block}
+.week i.on{background:var(--green)}
+#plan-note{font-size:14px;color:var(--soft);font-style:italic}
+/* Projects */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.card{text-align:left;background:var(--card);border:0;border-radius:var(--r);box-shadow:var(--shadow);padding:16px 18px;display:grid;gap:10px;transition:transform .15s}
+.card:hover{transform:translateY(-2px)}
+.card:active{transform:scale(.98)}
+.card .row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.card h3{font-size:17px;color:var(--ink);display:flex;align-items:center;gap:8px}
+.card h3::before{content:'';width:10px;height:10px;border-radius:50%;background:var(--c)}
+.pct{font-size:22px;font-weight:650;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.bar{height:6px;border-radius:99px;background:var(--fill);overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--c,var(--green));border-radius:99px;transition:width .5s}
+.tag{font-size:13px;color:var(--soft)}
+.next{font-size:14px;color:var(--soft)}
+.next b{color:var(--ink);font-weight:500}
+details summary{cursor:pointer;color:var(--soft);font-size:14px;padding:6px 0;list-style:none}
+details summary::before{content:'› ';display:inline-block;transition:transform .2s}
+details[open] summary::before{transform:rotate(90deg)}
+/* Side */
+.meter .big{font-size:30px;font-weight:650;letter-spacing:-.02em}
+.idea{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)}
+.idea span{flex:1}
+.form-row{display:flex;gap:8px;flex-wrap:wrap}
+.form-row>*{flex:1 1 120px}
+.log{font-size:14px;display:grid;gap:2px}
+.log div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:6px 0}
+.log .amt{white-space:nowrap;font-variant-numeric:tabular-nums}
+/* Panel */
+#scrim{position:fixed;inset:0;background:rgba(0,0,0,.25);backdrop-filter:blur(2px);opacity:0;pointer-events:none;transition:opacity .25s;z-index:5}
+#panel{position:fixed;top:0;right:0;bottom:0;width:min(520px,100%);background:var(--bg);z-index:6;transform:translateX(100%);transition:transform .3s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;box-shadow:-10px 0 40px rgba(0,0,0,.12)}
+body.open #panel{transform:none}body.open #scrim{opacity:1;pointer-events:auto}
+.p-head{padding:20px 20px 12px;display:grid;gap:10px}
+.p-head h2{font-size:26px;display:flex;align-items:center;gap:10px}
+.p-head h2::before{content:'';width:12px;height:12px;border-radius:50%;background:var(--c)}
+.p-body{padding:0 16px 32px;overflow:auto;display:grid;gap:14px;align-content:start}
+.p-body .card-box{padding:16px}
+/* Modal + toast */
+.modal{position:fixed;inset:0;display:none;place-items:center;background:rgba(0,0,0,.3);z-index:8;padding:16px}
+.modal.on{display:grid}
+.modal .box{background:var(--card);border-radius:var(--r);padding:22px;width:min(420px,100%);display:grid;gap:12px;box-shadow:var(--shadow)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:14px;font-size:15px;max-width:min(92vw,520px);z-index:9;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr);grid-template-areas:'today' 'proj' 'side';grid-template-rows:auto}}
+@media(max-width:600px){.day-head h2{font-size:24px}.card-box{padding:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div><h1>Command Center</h1><div class="date" id="today-label"></div></div>
+    <div class="status" id="sync"></div>
+  </div>
+</header>
+<div class="wrap">
+<main>
+  <section aria-label="Day" class="a-today">
+    <div class="card-box">
+      <div class="strip" id="strip" role="tablist" aria-label="Days"></div>
+      <div class="day-head">
+        <div><h2 id="day-title">Today</h2><div class="muted small" id="day-sub"></div></div>
+        <div><div class="ring" id="ring"></div><div id="ring-label"></div></div>
+      </div>
+      <div id="plan-note"></div>
+      <div class="list" id="day-list"></div>
+      <div id="day-done">Day done ✓ Rest well.</div>
+      <div class="sub-sec" id="suggest-sec" hidden><h3>If there's time</h3><div class="list" id="suggest"></div></div>
+      <div class="sub-sec" id="earlier" hidden>
+        <div class="sec-head"><h3 id="earlier-h">From earlier</h3><button class="btn mini" id="move-all" data-moveall="*">Move to today</button></div>
+        <div class="list" id="earlier-list"></div>
+      </div>
+      <div class="foot"><div class="week" id="week"></div><button class="btn primary" id="plan-btn" hidden>Plan my day</button></div>
+    </div>
+  </section>
+  <section aria-label="Projects" class="a-proj">
+    <div class="sec-head"><h2>Projects</h2><button class="btn mini" id="add-project">+ New</button></div>
+    <div class="cards" id="cards"></div>
+    <p class="small muted" id="slots" style="margin:0"></p>
+    <details class="shelf"><summary id="shelf-sum">Finished and parked</summary><div class="cards" id="shelf"></div></details>
+  </section>
+  <section aria-label="Income, ideas and changes" class="a-side">
+    <div class="card-box meter">
+      <h3>New income this month</h3>
+      <div class="big" id="meter-new">Tk 0</div>
+      <div class="small muted" id="meter-goal"></div>
+      <div class="bar" style="margin:10px 0 8px"><i id="meter-bar" style="width:0%;--c:var(--green)"></i></div>
+      <div class="small muted" id="meter-total"></div>
+      <details style="margin-top:10px"><summary>Log income</summary>
+        <div style="display:grid;gap:8px;margin-top:8px">
+          <div class="form-row">
+            <input type="number" id="in-amount" inputmode="numeric" min="0" placeholder="Amount (Tk)" aria-label="Amount in taka">
+            <select id="in-source" aria-label="Source"></select>
+          </div>
+          <div class="form-row"><input type="date" id="in-date" aria-label="Date"><input type="text" id="in-note" placeholder="Note (optional)" aria-label="Note"><button class="btn primary" id="in-save" style="flex:0 0 auto">Add</button></div>
+          <div class="log" id="income-log"></div>
+        </div>
+      </details>
+    </div>
+    <div class="card-box">
+      <h2 style="margin-bottom:6px">Idea parking lot</h2>
+      <p class="small muted" style="margin:0 0 10px">New ideas wait here. One becomes a project only when a slot is free.</p>
+      <div class="form-row"><input type="text" id="idea-text" placeholder="An idea, in a line" aria-label="New idea"><button class="btn" id="idea-add" style="flex:0 0 auto">Park it</button></div>
+      <div id="ideas"></div>
+    </div>
+    <details class="card-box"><summary>What Claude changed</summary><div class="log" id="changes"></div></details>
+  </section>
+</main>
+</div>
+
+<div id="scrim"></div>
+<aside id="panel" aria-label="Project tasks" aria-hidden="true">
+  <div class="p-head">
+    <div class="sec-head"><h2 id="p-name"></h2><button class="btn ghost" id="panel-close" aria-label="Close">✕</button></div>
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline"><span id="p-count" class="muted small"></span><span class="pct" id="p-pct"></span></div>
+    <div class="bar"><i id="p-bar"></i></div>
+  </div>
+  <div class="p-body">
+    <div class="card-box">
+      <div class="strip" id="p-strip" aria-label="Days"></div>
+      <h2 id="p-day-title" style="margin:6px 0 8px"></h2>
+      <input type="text" id="nt-title" placeholder="Add a task, press Enter" aria-label="New task for this day">
+      <label class="small muted" style="display:flex;align-items:center;gap:10px;margin-top:8px">Deadline (optional)<input type="date" id="nt-due" style="flex:1"></label>
+      <div class="list" id="p-tasks"></div>
+      <div class="sub-sec" id="p-earlier" hidden>
+        <div class="sec-head"><h3>From earlier</h3><button class="btn mini" id="p-move-all">Move to today</button></div>
+        <div class="list" id="p-earlier-list"></div>
+      </div>
+    </div>
+    <details class="card-box" id="p-unsched-box" open><summary id="p-unsched-sum">Not scheduled</summary><div class="list" id="p-unsched"></div></details>
+    <label class="small muted" style="display:grid;gap:6px">Project status
+    <select id="p-status" aria-label="Project status"><option value="active">Active</option><option value="parked">Parked</option><option value="done">Finished</option><option value="dropped">Dropped</option></select></label>
+  </div>
+</aside>
+
+<div class="modal" id="np" role="dialog" aria-modal="true" aria-labelledby="np-h">
+  <div class="box">
+    <h2 id="np-h">New project</h2>
+    <input type="text" id="np-name" placeholder="Name" aria-label="Project name">
+    <select id="np-kind" aria-label="Kind"><option value="business">Business (counts toward 3 active)</option><option value="floor">Floor: job, internship, study</option></select>
+    <div class="form-row"><button class="btn" id="np-cancel">Cancel</button><button class="btn primary" id="np-save">Create</button></div>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
