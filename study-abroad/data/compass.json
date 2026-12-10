@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "Ask NSU for the English-medium (MOI) letter today: Milano-Bicocca closes 22 Dec, and Bergamo (15 Jan), Bologna QF, Frankfurt MMF, HWR Berlin, Debrecen and BME accept it.",
+    "Get the English-medium (MOI) letter from NSU this week: Milano-Bicocca closes 22 Dec, Bergamo 15 Jan, and Genoa Economics & Data Science, Bologna QF, Frankfurt MMF, HWR Berlin, Debrecen and BME accept it.",
     "Enter your IELTS band in the tracker when it arrives: GrEnFIn (7 Jan), GLOCAL (14 Jan) and Cattolica (20 Jan) need the certificate.",
-    "Italy: Bicocca 22 Dec; Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar. Watch Ca' Foscari (finance MA and the new Data Analytics MA) for its 2027/28 opening.",
-    "Stipendium Hungaricum 2027/28 still not published (checked 9 Dec; expected 15 Jan): pick up to 3 of Corvinus (early-bird 20 Jan), BME, Debrecen and MATE."
+    "Italy: Bicocca 22 Dec; Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar. Watch Genoa and Ca' Foscari for their 2027/28 openings.",
+    "Stipendium Hungaricum site says 2027/28 'will open soon' (checked 10 Dec; deadline expected mid-Jan): pick up to 3 of Corvinus (early-bird 20 Jan), BME, Debrecen and MATE."
    ]
   },
   "sch": {
@@ -241,7 +241,7 @@
     }
    ],
    "next": [
-    "Eiffel via Montpellier: nominations close 11 Dec (2 days), so email a Montpellier Master's director today; Campus France closes 6 Jan 2027.",
+    "Eiffel via Montpellier: faculty nominations close tomorrow, 11 Dec, so email a Montpellier Master's director today; Campus France closes 6 Jan 2027.",
     "Fix your 3 Erasmus Mundus choices by 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "Études en France Master's file by 15 Jan 2027, with Aix-Marseille Master Finance and its AMSE excellence form; Dauphine M1 Finance 14 Jan – 24 Feb.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan, first deadline 31 Jan), Ulm (to 15 Mar), HWR Berlin (15 Mar – 15 May), Mannheim MMFACT (to 15 May)."
@@ -1186,6 +1186,30 @@
    "factor": "programmes",
    "link": "https://apply.unive.it/courses/course/622",
    "verified": true
+  },
+  {
+   "id": "it-unige-eds-moi",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "country": "it",
+   "title": "Genoa MSc Economics and Data Science (English) accepts an English-medium letter",
+   "detail": "UniGe's pre-assessment page for English-taught Master's accepts a certificate that your bachelor's was taught in English instead of IELTS; foreign degrees need 75% of the maximum grade plus an online interview. 2027/28 dates not out yet; no score change.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://unige.it/en/internazionale/pre-assessment-procedure-master-degrees-taught-english-only-non-eu-students-living",
+   "verified": true
+  },
+  {
+   "id": "hu-sh-opens-soon-10dec",
+   "date": "2026-12-10",
+   "added": "2026-12-10",
+   "country": "hu",
+   "title": "Stipendium Hungaricum 2027/28: official site says it 'will open soon'",
+   "detail": "Checked 10 Dec: the site still gives no opening date or deadline. Last cycle closed 15 Jan, so a short window is likely; keep documents ready.",
+   "impact": "watch",
+   "factor": "funding",
+   "link": "https://stipendiumhungaricum.hu/",
+   "verified": true
   }
  ],
  "picks": [
@@ -1928,6 +1952,19 @@
    "fit": "high",
    "why": "A low-cost English business-analytics Master's whose 70% CGPA bar you clear, and one €30 fee also covers the Ca' Foscari finance MA.",
    "link": "https://apply.unive.it/courses/course/622",
+   "verified": true
+  },
+  {
+   "id": "it-unige-eds",
+   "name": "University of Genoa: MSc Economics and Data Science",
+   "country": "it",
+   "kind": "program",
+   "funding": "Public fees, income-based; Liguria DSU grant possible",
+   "deadline": null,
+   "added": "2026-12-10",
+   "fit": "high",
+   "why": "An English economics-and-data Master's that accepts your NSU English-medium letter, with a 75% grade bar you clear (about 80%).",
+   "link": "https://unige.it/en/internazionale/pre-assessment-procedure-master-degrees-taught-english-only-non-eu-students-living",
    "verified": true
   }
  ]

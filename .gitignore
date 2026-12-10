@@ -39,3 +39,7 @@ trader/*
 
 # backtest price data (re-download with the fetch scripts)
 backtests/*/data/
+
+# CEO bridge: PC-only settings and scratch files
+ceo/.env
+ceo/.runs/

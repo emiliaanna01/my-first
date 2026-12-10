@@ -31,6 +31,8 @@ object Repo {
     val lastOngoing = HashMap<String, String>()
 
     @Volatile var serviceConnected = false
+    /** When the listener last received a notification (0 = not since app start). */
+    @Volatile var lastEventAt = 0L
 
     fun init(c: Context) {
         if (ready) return

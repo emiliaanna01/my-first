@@ -54,6 +54,17 @@ class UiSmokeTest {
         }
         post("com.google.android.apps.messaging", "GP", "Get 30GB at 299Tk! Dial *121*3#", 1)
         post("com.google.android.apps.messaging", "Mom", "Come home early", 2)
+        // A lone notification flagged as a group summary (some apps do this) must still be filtered.
+        val lone = Notification.Builder(ctx, "c").setContentTitle("BTC Falls").setContentText("BTC falls below \$59000")
+            .setGroup("alerts").setGroupSummary(true).setSmallIcon(android.R.drawable.ic_dialog_info).build()
+        @Suppress("DEPRECATION")
+        svc.onNotificationPosted(StatusBarNotification("com.kubi.kucoin", "com.kubi.kucoin", 3, null, 1000, 1000, 0, lone, Process.myUserHandle(), System.currentTimeMillis()))
+        idle()
+        assertTrue(Repo.logSnapshot().first { it.title == "BTC Falls" }.blocked)
+        assertTrue(Repo.lastEventAt > 0)
+        Repo.clearLog()
+        post("com.google.android.apps.messaging", "GP", "Get 30GB at 299Tk! Dial *121*3#", 11)
+        post("com.google.android.apps.messaging", "Mom", "Come home early", 12)
         idle()
         val log = Repo.logSnapshot()
         assertEquals(2, log.size)
