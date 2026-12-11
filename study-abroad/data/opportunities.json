@@ -96,6 +96,22 @@
   "verified": true
  },
  {
+  "id": "ca-usask-msc-mgmt",
+  "country": "Canada",
+  "deadline": "2026-12-15",
+  "deadlineNote": "15 Dec is the international deadline for funding consideration on the Edwards page; the graduate-school page says 30 Jan. Later applications may get no funding.",
+  "eligibility": "70% average in the last two years; GMAT 550 (600+ recommended) or equivalent GRE; 6 credit units each of statistics and economics plus 3 of calculus for Finance; 3 references (2 academic); English proof 'may be required', no MOI waiver stated.",
+  "field": "Finance (thesis-based)",
+  "fit": "low",
+  "funding": "Guaranteed funding to offset tuition in years 1 and 2 (scholarships and/or TA work); living costs not covered",
+  "kind": "program",
+  "link": "https://edwards.usask.ca/programs/mscmanagement",
+  "name": "University of Saskatchewan (Edwards): thesis MSc in Management, Finance specialisation",
+  "notes": "Read the official Edwards and grad.usask.ca pages 2026-12-11. Low fit: it needs a GMAT you don't plan to take, and the guaranteed funding covers tuition only (international tuition about CAD 5,834 a term), not Canada's CAD 23,448 proof of living funds. It does not meet your 'fully funded only' rule for Canada.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "emjm-catalogue",
   "country": "EU",
   "deadline": "2026-12-15",
@@ -1036,6 +1052,22 @@
   "link": "https://economia.uniroma2.it/master-science/financeandbanking/f-a-q/",
   "name": "Tor Vergata University of Rome: MSc Finance and Banking",
   "notes": "Found 2026-11-21. Official FAQ (may describe an older cycle) says English is assessed at the interview, so IELTS is optional, which works like an MOI route. Watch https://economia.uniroma2.it/master-science/financeandbanking/ for the 2027/28 call (likely Jan–Feb 2027). Can combine with a LazioDisco DSU grant.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "it-torvergata-msc-ba",
+  "country": "Italy",
+  "deadline": null,
+  "deadlineNote": "2027/28 dates not published. In 2026/27 the only window for non-EU applicants needing a visa was the first intake, 26 Jan – 30 Apr 2026, then Universitaly pre-enrolment, so expect late Jan – 30 Apr 2027.",
+  "eligibility": "Bachelor's degree (must be completed before Universitaly pre-enrolment). English B2: IELTS Academic, Cambridge or TOEFL iBT 74, OR no certificate needed if you graduated from a programme taught in English. No GMAT/GRE mentioned.",
+  "field": "Management, Business Administration",
+  "fit": "medium",
+  "funding": "Public university, income-based fees; €30 application fee; LazioDisco regional DSU grant if income qualifies",
+  "kind": "program",
+  "link": "https://economia.uniroma2.it/master-science/ba/new-intake/",
+  "name": "Tor Vergata University of Rome: MSc Business Administration",
+  "notes": "Read the official intake page 2026-12-11 (it still shows 2026/27 dates). MOI route: graduates of English-taught programmes are exempt from the English certificate, so ask whether an NSU English-medium letter is enough. Management rather than pure finance; a sister option to Tor Vergata MSc Finance and Banking (it-torvergata-fb). The English call is marked 'tbc'; the Italian call is the binding one.",
   "status": "to-check",
   "verified": true
  },

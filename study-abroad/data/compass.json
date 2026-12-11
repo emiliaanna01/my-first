@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "Get the English-medium (MOI) letter from NSU this week: Milano-Bicocca closes 22 Dec, Bergamo 15 Jan, and Genoa Economics & Data Science, Bologna QF, Frankfurt MMF, HWR Berlin, Debrecen and BME accept it.",
+    "Get the English-medium (MOI) letter from NSU now: Milano-Bicocca closes 22 Dec, Bergamo 15 Jan, and Genoa, Bologna QF, Tor Vergata BA, Frankfurt MMF, HWR Berlin, Debrecen and BME accept it.",
     "Enter your IELTS band in the tracker when it arrives: GrEnFIn (7 Jan), GLOCAL (14 Jan) and Cattolica (20 Jan) need the certificate.",
-    "Italy: Bicocca 22 Dec; Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar. Watch Genoa and Ca' Foscari for their 2027/28 openings.",
-    "Stipendium Hungaricum site says 2027/28 'will open soon' (checked 10 Dec; deadline expected mid-Jan): pick up to 3 of Corvinus (early-bird 20 Jan), BME, Debrecen and MATE."
+    "Italy: Bicocca 22 Dec; Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar. Watch Genoa, Ca' Foscari and Tor Vergata (BA and Finance & Banking, likely late Jan) for 2027/28 openings.",
+    "Stipendium Hungaricum still says 'will open soon' (checked 11 Dec; deadline expected mid-Jan): pick up to 3 of Corvinus (early-bird 20 Jan), BME, Debrecen and MATE."
    ]
   },
   "sch": {
@@ -241,7 +241,7 @@
     }
    ],
    "next": [
-    "Eiffel via Montpellier: faculty nominations close tomorrow, 11 Dec, so email a Montpellier Master's director today; Campus France closes 6 Jan 2027.",
+    "Eiffel via Montpellier: today, 11 Dec, is the last day for a faculty nomination; Campus France closes 6 Jan 2027.",
     "Fix your 3 Erasmus Mundus choices by 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "Études en France Master's file by 15 Jan 2027, with Aix-Marseille Master Finance and its AMSE excellence form; Dauphine M1 Finance 14 Jan – 24 Feb.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan, first deadline 31 Jan), Ulm (to 15 Mar), HWR Berlin (15 Mar – 15 May), Mannheim MMFACT (to 15 May)."
@@ -1210,6 +1210,18 @@
    "factor": "funding",
    "link": "https://stipendiumhungaricum.hu/",
    "verified": true
+  },
+  {
+   "id": "it-torvergata-ba-moi",
+   "date": "2026-12-11",
+   "added": "2026-12-11",
+   "country": "it",
+   "title": "Tor Vergata MSc Business Administration: English-taught degree waives the certificate",
+   "detail": "Rome Tor Vergata's intake page exempts graduates of English-taught programmes from the B2 certificate. In 2026/27 the only window for visa applicants was 26 Jan – 30 Apr; 2027/28 dates are not out yet.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://economia.uniroma2.it/master-science/ba/new-intake/",
+   "verified": true
   }
  ],
  "picks": [
@@ -1965,6 +1977,19 @@
    "fit": "high",
    "why": "An English economics-and-data Master's that accepts your NSU English-medium letter, with a 75% grade bar you clear (about 80%).",
    "link": "https://unige.it/en/internazionale/pre-assessment-procedure-master-degrees-taught-english-only-non-eu-students-living",
+   "verified": true
+  },
+  {
+   "id": "it-torvergata-msc-ba",
+   "name": "Tor Vergata University of Rome: MSc Business Administration",
+   "country": "it",
+   "kind": "program",
+   "funding": "Public fees, income-based; LazioDisco DSU grant if income qualifies",
+   "deadline": null,
+   "added": "2026-12-11",
+   "fit": "medium",
+   "why": "An English-taught management MSc in Rome that waives the English certificate for graduates of English-taught degrees, so your NSU letter may be enough.",
+   "link": "https://economia.uniroma2.it/master-science/ba/new-intake/",
    "verified": true
   }
  ]
