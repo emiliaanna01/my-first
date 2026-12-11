@@ -10,3 +10,14 @@ edit/*/sets/
 
 # Path Abroad bot keys
 study-abroad/bot/.env
+
+motion/node_modules/
+motion/vendor/
+
+# day-trader skill working state (portfolio, orders, prices); only the rules are kept
+trader/*
+!trader/config.json
+
+# CEO bridge: PC-only settings and scratch files
+ceo/.env
+ceo/.runs/
