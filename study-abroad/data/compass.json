@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "Get the English-medium (MOI) letter from NSU now: Milano-Bicocca closes 22 Dec, Bergamo 15 Jan, and Genoa, Bologna QF, Tor Vergata BA, Frankfurt MMF, HWR Berlin, Debrecen and BME accept it.",
-    "Enter your IELTS band in the tracker when it arrives: GrEnFIn (7 Jan), GLOCAL (14 Jan) and Cattolica (20 Jan) need the certificate.",
-    "Italy: Bicocca 22 Dec; Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar. Watch Genoa, Ca' Foscari and Tor Vergata (BA and Finance & Banking, likely late Jan) for 2027/28 openings.",
-    "Stipendium Hungaricum still says 'will open soon' (checked 11 Dec; deadline expected mid-Jan): pick up to 3 of Corvinus (early-bird 20 Jan), BME, Debrecen and MATE."
+    "Stipendium Hungaricum: the official call is out (deadline 15 Jan 2027, 2 p.m. CET) and allows only 2 programmes. Pick 2 of Corvinus, BME, Debrecen and MATE this week and ask the Ministry of Education about its nomination date.",
+    "Get the English-medium (MOI) letter from NSU now: Milano-Bicocca closes 22 Dec, Bergamo 15 Jan, and Genoa, Bologna QF, Tor Vergata BA, HWR Berlin, Debrecen and BME accept it.",
+    "Enter your IELTS band in the tracker when it arrives (around 18 Dec): GrEnFIn (7 Jan), GLOCAL (14 Jan) and Cattolica (20 Jan) need the certificate.",
+    "Italy: Bicocca 22 Dec; Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar. Watch Genoa, Ca' Foscari and Tor Vergata for 2027/28 openings."
    ]
   },
   "sch": {
@@ -241,8 +241,8 @@
     }
    ],
    "next": [
-    "Eiffel via Montpellier: today, 11 Dec, is the last day for a faculty nomination; Campus France closes 6 Jan 2027.",
     "Fix your 3 Erasmus Mundus choices by 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
+    "Eiffel: Campus France takes university nominations until 6 Jan 2027; the faculty deadlines you had (Montpellier 11 Dec) have now passed.",
     "Études en France Master's file by 15 Jan 2027, with Aix-Marseille Master Finance and its AMSE excellence form; Dauphine M1 Finance 14 Jan – 24 Feb.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan, first deadline 31 Jan), Ulm (to 15 Mar), HWR Berlin (15 Mar – 15 May), Mannheim MMFACT (to 15 May)."
    ]
@@ -364,11 +364,11 @@
    "date": "2026-10-25",
    "country": "hu",
    "title": "Stipendium Hungaricum 2027/28: deadline expected 15 Jan 2027",
-   "detail": "The official call isn't out yet; last year's closed 15 Jan at 14:00 CET. Apply on DreamApply and get nominated by Bangladesh's Ministry of Education.",
+   "detail": "The official 2027/28 call (published 11 Dec 2026) confirms the deadline: 15 Jan 2027, 2 p.m. CET. Apply online and get nominated by Bangladesh's Ministry of Education, which may set an earlier date.",
    "impact": "up",
    "factor": "funding",
-   "link": "https://stipendiumhungaricum.hu/",
-   "verified": false,
+   "link": "https://stipendiumhungaricum.hu/apply/",
+   "verified": true,
    "added": "2026-10-25"
   },
   {
@@ -376,11 +376,11 @@
    "date": "2026-10-25",
    "country": "hu",
    "title": "Stipendium Hungaricum pays HUF 43,700/month + dorm",
-   "detail": "Tuition is free and you get a dorm place or HUF 40,000/month for housing. The cash stipend is small, so plan your own living money.",
+   "detail": "The official 2027/28 call confirms free tuition, HUF 43,700/month (about €120) and a dorm place or HUF 40,000/month for housing, plus insurance. The cash stipend is small, so plan your own living money.",
    "impact": "watch",
    "factor": "cost",
-   "link": "https://english.kre.hu/index.php/admission-degree-programmes/scholarships-for-international-students/stipendium-hungaricum.html",
-   "verified": false,
+   "link": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf",
+   "verified": true,
    "added": "2026-10-25"
   },
   {
@@ -1222,6 +1222,18 @@
    "factor": "admission",
    "link": "https://economia.uniroma2.it/master-science/ba/new-intake/",
    "verified": true
+  },
+  {
+   "id": "hu-sh-2027-call-two-choices",
+   "date": "2026-12-11",
+   "added": "2026-12-12",
+   "country": "hu",
+   "title": "Stipendium Hungaricum 2027/28 call is out: 15 Jan deadline, only 2 programmes",
+   "detail": "The official call published 11 Dec lists Bangladesh as a Sending Partner and allows up to two programmes in order of preference, fixed after the deadline. Put your strongest fit (e.g. Corvinus or BME Finance) first.",
+   "impact": "up",
+   "factor": "funding",
+   "link": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf",
+   "verified": true
   }
  ],
  "picks": [
@@ -1347,12 +1359,12 @@
    "name": "Stipendium Hungaricum (Hungarian government)",
    "country": "hu",
    "kind": "scholarship",
-   "funding": "Full tuition + HUF 43,700/month + dorm + insurance",
+   "funding": "Full tuition + HUF 43,700/month + dorm or HUF 40,000 housing + insurance",
    "deadline": "2027-01-15",
    "fit": "high",
    "why": "Bangladesh is a partner country; you also need the Ministry of Education's nomination.",
-   "link": "https://stipendiumhungaricum.hu/",
-   "verified": false,
+   "link": "https://stipendiumhungaricum.hu/apply/",
+   "verified": true,
    "added": "2026-10-25"
   },
   {
@@ -1613,19 +1625,6 @@
    "fit": "medium",
    "why": "Tuition-free English finance MSc that accepts your NSU English-medium degree and clears its 2.5 grade cut-off; usable if an Erasmus/DAAD award lifts the visa queue.",
    "link": "https://www.uni-kiel.de/en/wiso/studying/master/quantitative-finance",
-   "verified": true
-  },
-  {
-   "id": "fr-ube-eiffel",
-   "name": "Eiffel via Université Bourgogne Europe (Dijon)",
-   "country": "fr",
-   "kind": "scholarship",
-   "funding": "Eiffel: monthly allowance, travel, insurance, no tuition",
-   "deadline": "2026-12-04",
-   "added": "2026-11-23",
-   "fit": "medium",
-   "why": "A second Eiffel route if Paris-Saclay doesn't answer, through English-taught management Master's with finance modules.",
-   "link": "https://www.ube.fr/?p=62731",
    "verified": true
   },
   {
