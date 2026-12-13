@@ -272,6 +272,22 @@
   "verified": true
  },
  {
+  "id": "hu-corvinus-business-informatics",
+  "country": "Hungary",
+  "deadline": "2027-01-15",
+  "deadlineNote": "Stipendium Hungaricum 2027/28 closes 15 Jan 2027, 2 p.m. CET (max 2 programmes). Corvinus entrance exams for SH applicants are usually April–May. Self-funded deadlines for 2027/28 are not on the page.",
+  "eligibility": "Recognised bachelor's degree; the programme welcomes business graduates with relevant technical knowledge (BBA eligibility not stated: confirm). No English certificate: English is tested in Corvinus's own online exam (SkillCert) unless exempt. Motivation letter required.",
+  "field": "Business analytics / data",
+  "fit": "medium",
+  "funding": "Available through Stipendium Hungaricum (free tuition, monthly stipend, dorm). Self-funded: €4,000 per semester for non-EEA students.",
+  "kind": "program",
+  "link": "https://apply.stipendiumhungaricum.hu/courses/course/369",
+  "name": "Corvinus University of Budapest: MSc Business Informatics (data analytics track)",
+  "notes": "Read the official SH listing and Corvinus programme page (https://uni-corvinus.hu/post/landing-page/msc-business-informatics/?lang=en) 2026-12-13. Specialisations: Business Analyst & Governance, Data Analytics, Digital Innovation. No IELTS needed. An alternative second SH choice next to Corvinus MSc Finance if you want analytics; ask Corvinus whether a BBA without IT credits qualifies.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "it-unibg-econ-finance",
   "country": "Italy",
   "deadline": "2027-01-15",
@@ -1068,6 +1084,22 @@
   "link": "https://economia.uniroma2.it/master-science/ba/new-intake/",
   "name": "Tor Vergata University of Rome: MSc Business Administration",
   "notes": "Read the official intake page 2026-12-11 (it still shows 2026/27 dates). MOI route: graduates of English-taught programmes are exempt from the English certificate, so ask whether an NSU English-medium letter is enough. Management rather than pure finance; a sister option to Tor Vergata MSc Finance and Banking (it-torvergata-fb). The English call is marked 'tbc'; the Italian call is the binding one.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "it-trento-intl-mgmt",
+  "country": "Italy",
+  "deadline": null,
+  "deadlineNote": "The page still shows the 2026/27 call (closed 4 Mar 2026, 12:00 CET; degree finished by 30 Jun). Trento said its 2027/28 calls are expected around December 2026, so expect an early-March 2027 deadline and check the page.",
+  "eligibility": "Non-EU citizens living outside Italy; 30 seats; selection on academic record and merit. B2 English: a previous degree taught entirely in English is accepted (NSU MOI letter), or IELTS 6.0+, or GMAT. Pre-enrol on Universitaly within 2 weeks of confirmation.",
+  "field": "Management / international business",
+  "fit": "medium",
+  "funding": "Tuition set by admission score; limited scholarships awarded automatically by admission score (no separate form). Application fee €30, confirmation fee €100 if admitted.",
+  "kind": "program",
+  "link": "https://corsi.unitn.it/en/international-management/enrollment/admission-non-europeans",
+  "name": "University of Trento: Master's in International Management (English, non-EU call)",
+  "notes": "Read the official non-EU admission page 2026-12-13. Accepts an English-medium (MOI) degree instead of IELTS. Management rather than pure finance, but a solid Italian option with automatic merit scholarships; compare with Tor Vergata BA.",
   "status": "to-check",
   "verified": true
  },

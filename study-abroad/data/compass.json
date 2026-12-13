@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "Stipendium Hungaricum: the official call is out (deadline 15 Jan 2027, 2 p.m. CET) and allows only 2 programmes. Pick 2 of Corvinus, BME, Debrecen and MATE this week and ask the Ministry of Education about its nomination date.",
-    "Get the English-medium (MOI) letter from NSU now: Milano-Bicocca closes 22 Dec, Bergamo 15 Jan, and Genoa, Bologna QF, Tor Vergata BA, HWR Berlin, Debrecen and BME accept it.",
+    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET, with only 2 programme choices: pick 2 of Corvinus Finance, Corvinus Business Informatics (new, no IELTS), BME and Debrecen this week, and ask the Ministry of Education about its nomination date.",
+    "Get the NSU English-medium (MOI) letter now: Milano-Bicocca closes 22 Dec, Bergamo 15 Jan, and Genoa, Bologna QF, Tor Vergata BA, Trento International Management, HWR Berlin, Debrecen and BME accept it.",
     "Enter your IELTS band in the tracker when it arrives (around 18 Dec): GrEnFIn (7 Jan), GLOCAL (14 Jan) and Cattolica (20 Jan) need the certificate.",
-    "Italy: Bicocca 22 Dec; Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar. Watch Genoa, Ca' Foscari and Tor Vergata for 2027/28 openings."
+    "Italy: Bicocca 22 Dec; Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar. Watch Trento, Genoa, Ca' Foscari and Tor Vergata for 2027/28 calls."
    ]
   },
   "sch": {
@@ -241,10 +241,10 @@
     }
    ],
    "next": [
-    "Fix your 3 Erasmus Mundus choices by 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
-    "Eiffel: Campus France takes university nominations until 6 Jan 2027; the faculty deadlines you had (Montpellier 11 Dec) have now passed.",
+    "Fix your 3 Erasmus Mundus choices by 15 Dec (2 days): EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
+    "Eiffel: Campus France takes university nominations until 6 Jan 2027; the faculty deadlines you had (Montpellier 11 Dec) have passed.",
     "Études en France Master's file by 15 Jan 2027, with Aix-Marseille Master Finance and its AMSE excellence form; Dauphine M1 Finance 14 Jan – 24 Feb.",
-    "If you win a German or EU award: Frankfurt MMF (opens 2 Jan, first deadline 31 Jan), Ulm (to 15 Mar), HWR Berlin (15 Mar – 15 May), Mannheim MMFACT (to 15 May)."
+    "If you win a German or EU award: Frankfurt MMF (opens 2 Jan, first deadline 31 Jan), Ulm (1 Feb – 15 Mar), HWR Berlin (15 Mar – 15 May), Mannheim MMFACT (to 15 May)."
    ]
   },
   "changedOn": "2026-11-24",
@@ -1234,6 +1234,30 @@
    "factor": "funding",
    "link": "https://stipendiumhungaricum.hu/wp-content/uploads/2026/12/BA_MA_OTM_Call_for_Applications_2027_28.pdf",
    "verified": true
+  },
+  {
+   "id": "it-trento-im-moi",
+   "date": "2026-12-13",
+   "added": "2026-12-13",
+   "country": "it",
+   "title": "Trento MSc International Management accepts an English-taught degree",
+   "detail": "Trento's non-EU call takes a previous degree taught entirely in English as B2 proof and awards limited merit scholarships automatically by admission score. The 2027/28 call isn't published yet; last year's closed 4 Mar.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://corsi.unitn.it/en/international-management/enrollment/admission-non-europeans",
+   "verified": true
+  },
+  {
+   "id": "hu-corvinus-bi-sh",
+   "date": "2026-12-13",
+   "added": "2026-12-13",
+   "country": "hu",
+   "title": "Corvinus MSc Business Informatics: an SH data-analytics option without IELTS",
+   "detail": "The official SH listing tests English in Corvinus's own online exam; the programme has a Data Analytics specialisation and costs €4,000 a semester self-funded. SH deadline 15 Jan 2027.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://apply.stipendiumhungaricum.hu/courses/course/369",
+   "verified": true
   }
  ],
  "picks": [
@@ -1989,6 +2013,32 @@
    "fit": "medium",
    "why": "An English-taught management MSc in Rome that waives the English certificate for graduates of English-taught degrees, so your NSU letter may be enough.",
    "link": "https://economia.uniroma2.it/master-science/ba/new-intake/",
+   "verified": true
+  },
+  {
+   "id": "it-trento-intl-mgmt",
+   "name": "University of Trento: MSc International Management",
+   "country": "it",
+   "kind": "program",
+   "funding": "Merit scholarships by admission score; fees by score",
+   "deadline": null,
+   "added": "2026-12-13",
+   "fit": "medium",
+   "why": "Accepts your NSU English-medium letter instead of IELTS and gives scholarships automatically; the 2027/28 call is expected early 2027.",
+   "link": "https://corsi.unitn.it/en/international-management/enrollment/admission-non-europeans",
+   "verified": true
+  },
+  {
+   "id": "hu-corvinus-business-informatics",
+   "name": "Corvinus: MSc Business Informatics (Stipendium Hungaricum)",
+   "country": "hu",
+   "kind": "program",
+   "funding": "Stipendium Hungaricum: free tuition, stipend, dorm",
+   "deadline": "2027-01-15",
+   "added": "2026-12-13",
+   "fit": "medium",
+   "why": "A business-analytics option for one of your two SH choices, with no IELTS needed; confirm a BBA qualifies.",
+   "link": "https://apply.stipendiumhungaricum.hu/courses/course/369",
    "verified": true
   }
  ]
