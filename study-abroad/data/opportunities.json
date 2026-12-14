@@ -288,6 +288,22 @@
   "verified": true
  },
  {
+  "id": "hu-sopron-ieb",
+  "country": "Hungary",
+  "deadline": "2027-01-15",
+  "deadlineNote": "Stipendium Hungaricum 2027/28 closes 15 Jan 2027, 2 p.m. CET; Bangladesh's Ministry of Education must also nominate you. SH allows only 2 programme choices.",
+  "eligibility": "Bachelor's in a related field (BBA fits); open to Bangladeshi citizens. English proof: FCE/CAE/CPE, IELTS 6.5+ or TOEFL 90+ (no MOI letter listed). 4 semesters, 120 ECTS, taught in English.",
+  "field": "International Business / Finance",
+  "fit": "medium",
+  "funding": "Stipendium Hungaricum: free tuition, monthly stipend (HUF 43,700), dorm place or housing allowance, insurance",
+  "kind": "program",
+  "link": "https://apply.stipendiumhungaricum.hu/courses/course/1659",
+  "name": "University of Sopron: MSc International Economy and Business (Stipendium Hungaricum)",
+  "notes": "Read the official SH listing 2026-12-14. Lamfalussy Faculty of Economics, Sopron (about 70 km from Vienna). Courses include corporate finance, accounting, international finances and quantitative decision methods; broader than a pure finance MSc. Needs IELTS 6.5, so only useful if your 5 Dec result reaches it. Compare against Corvinus Finance, Corvinus Business Informatics, BME, Debrecen and Szeged before choosing your 2.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "it-unibg-econ-finance",
   "country": "Italy",
   "deadline": "2027-01-15",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET, with only 2 programme choices: pick 2 of Corvinus Finance, Corvinus Business Informatics (new, no IELTS), BME and Debrecen this week, and ask the Ministry of Education about its nomination date.",
-    "Get the NSU English-medium (MOI) letter now: Milano-Bicocca closes 22 Dec, Bergamo 15 Jan, and Genoa, Bologna QF, Tor Vergata BA, Trento International Management, HWR Berlin, Debrecen and BME accept it.",
+    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET, with only 2 choices: pick 2 of Corvinus Finance, Corvinus Business Informatics (no IELTS), BME, Debrecen, Szeged or Sopron (IELTS 6.5) and watch shed.gov.bd for the Ministry's nomination notice.",
+    "Milano-Bicocca International Economics closes 22 Dec (8 days): get the NSU English-medium (MOI) letter this week; Bergamo (15 Jan), Genoa, Bologna QF, Tor Vergata BA and Trento accept it too.",
     "Enter your IELTS band in the tracker when it arrives (around 18 Dec): GrEnFIn (7 Jan), GLOCAL (14 Jan) and Cattolica (20 Jan) need the certificate.",
-    "Italy: Bicocca 22 Dec; Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar. Watch Trento, Genoa, Ca' Foscari and Tor Vergata for 2027/28 calls."
+    "Italy after that: Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar; watch Trento, Ca' Foscari, Verona and Tor Vergata for 2027/28 calls."
    ]
   },
   "sch": {
@@ -241,9 +241,9 @@
     }
    ],
    "next": [
-    "Fix your 3 Erasmus Mundus choices by 15 Dec (2 days): EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
-    "Eiffel: Campus France takes university nominations until 6 Jan 2027; the faculty deadlines you had (Montpellier 11 Dec) have passed.",
-    "Études en France Master's file by 15 Jan 2027, with Aix-Marseille Master Finance and its AMSE excellence form; Dauphine M1 Finance 14 Jan – 24 Feb.",
+    "Fix your 3 Erasmus Mundus choices by tomorrow, 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
+    "Today's session: tailor the GLOCAL SOP (14 Jan deadline); then GrEnFIn's Studenti Online form, which needs your IELTS certificate by 7 Jan.",
+    "Eiffel: Campus France takes university nominations until 6 Jan 2027; Études en France Master's file by 15 Jan with Aix-Marseille AMSE; Dauphine M1 Finance 14 Jan – 24 Feb.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan, first deadline 31 Jan), Ulm (1 Feb – 15 Mar), HWR Berlin (15 Mar – 15 May), Mannheim MMFACT (to 15 May)."
    ]
   },
@@ -1258,6 +1258,30 @@
    "factor": "programmes",
    "link": "https://apply.stipendiumhungaricum.hu/courses/course/369",
    "verified": true
+  },
+  {
+   "id": "hu-sopron-ieb-sh",
+   "date": "2026-12-14",
+   "added": "2026-12-14",
+   "country": "hu",
+   "title": "Sopron MSc International Economy and Business: another SH option, needs IELTS 6.5",
+   "detail": "The official SH listing shows a 4-semester English MSc with corporate finance, accounting and international finance, open to Bangladeshi applicants; it asks for IELTS 6.5 or TOEFL 90 and lists no MOI option. SH deadline 15 Jan 2027.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://apply.stipendiumhungaricum.hu/courses/course/1659",
+   "verified": true
+  },
+  {
+   "id": "fr-tse-12000-fee",
+   "date": "2025-12-16",
+   "added": "2026-12-14",
+   "country": "fr",
+   "title": "Toulouse School of Economics charges non-EU Master's students €12,000 a year",
+   "detail": "TSE's official page says its board set €12,000/year for non-European students from 2026/27, with merit scholarships covering part or all of it. Not a change to France's cost score, since your French targets are elsewhere, but it shows top public schools can price well above €3,950.",
+   "impact": "watch",
+   "factor": "cost",
+   "link": "https://www.tse-fr.eu/tse-master-science-program",
+   "verified": true
   }
  ],
  "picks": [
@@ -2039,6 +2063,19 @@
    "fit": "medium",
    "why": "A business-analytics option for one of your two SH choices, with no IELTS needed; confirm a BBA qualifies.",
    "link": "https://apply.stipendiumhungaricum.hu/courses/course/369",
+   "verified": true
+  },
+  {
+   "id": "hu-sopron-ieb",
+   "name": "Sopron: MSc International Economy and Business (Stipendium Hungaricum)",
+   "country": "hu",
+   "kind": "program",
+   "funding": "Stipendium Hungaricum: free tuition, stipend, dorm",
+   "deadline": "2027-01-15",
+   "added": "2026-12-14",
+   "fit": "medium",
+   "why": "A broader business-economics SH option with finance courses near Vienna; only worth one of your 2 SH choices if your IELTS is 6.5 or higher.",
+   "link": "https://apply.stipendiumhungaricum.hu/courses/course/1659",
    "verified": true
   }
  ]
