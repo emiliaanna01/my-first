@@ -51,7 +51,7 @@ For German-made **Sebamed adult skincare**, Bangladeshi online pharmacies charge
 
 ### Gaps
 - No German prices collected for Nivea Body Milk, Balea, Hipp, Doppelherz, or for Aldi/Lidl household and food goods. No Shwapno or Chaldal listings surfaced, and no Facebook-shop prices (not indexable).
-- Bangladesh's import duty stack for cosmetics and infant formula (CD, SD, RD, VAT, AIT), and any Breast-Milk Substitutes Act registration requirement, were not sourced. Both are critical to any margin calculation.
+- No exact current TTI for HS 3304/3305 (cosmetics/shampoo) or HS 1901 (infant formula) was confirmed. There is only the 20% SRO line, BCTIA's "up to 184%", and the minimum-value changes. Any Breast-Milk Substitutes Act registration requirement was not sourced. Both are critical to a landed-cost model, and the Bangladesh Customs hub TTI lookup is the place to check.
 - India Aptamil, Nivea and Nykaa comparisons for German-made versions were not collected.
 
 ---

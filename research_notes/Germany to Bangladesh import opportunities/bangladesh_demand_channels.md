@@ -1,6 +1,6 @@
 # Bangladesh Demand and Channels for German/European Products (as of Dec 2026)
 
-Research note: these findings come from about 18 search and fetch calls. Several Dhaka Tribune pages returned HTTP 403, so their content is known only from search snippets and is flagged where used. All statistics carry dates. Market-size figures for Bangladesh vary widely between sources, and conflicts are noted explicitly.
+Research note: these findings come from about 25 search and fetch calls. Several Dhaka Tribune pages returned HTTP 403, so their content is known only from search snippets and is flagged where used. All statistics carry dates. Market-size figures for Bangladesh vary widely between sources, and conflicts are noted explicitly.
 
 ## 1. Market fundamentals relevant to imported premium goods
 
@@ -182,9 +182,11 @@ B2B is where German exports to Bangladesh actually concentrate. Of about US$564m
   - lab and measurement instruments, and pharma inputs
 - The trend toward local manufacturing by multinational chemical firms suggests pure trading margins in commodity chemicals will compress. Niche, certified and specialty lines are more defensible.
 - China wins on price in machinery. German positioning rests on lifetime cost, compliance and spare-parts availability.
+- **Solar:** The 2025–2026 duty cuts and the net-metering tariff create a time-limited window to the Feb 2027 cutoff. However, Chinese inverters (Huawei, Sungrow) appear entrenched, so German inverters or BOS components would compete on reliability and bankability for C&I (factory rooftop) buyers, notably RMG exporters seeking green credentials.
+- **Sanitaryware:** German premium fittings (Grohe, Duravit, plausibly Hansgrohe and Villeroy & Boch) already have a niche in luxury apartments and hotels. Real-estate weakness in 2024–2026 likely depresses this, which is inferred and not measured.
 
 ### Gaps
-- Construction (Knauf, Hilti, Grohe, Hansgrohe, Schüco, Villeroy & Boch), renewable energy (SMA inverters, rooftop solar), education/IT and lab instruments were not researched within budget.
+- Knauf, Hilti, Hansgrohe, Schüco and Villeroy & Boch-specific Bangladesh data, SMA presence, education/IT and lab instruments were not found.
 - No ZDHC-specific Bangladesh market data was found.
 - No pharma API sourcing split (India and China dominate per general knowledge, unverified) was found.
 
@@ -197,13 +199,16 @@ Direct survey evidence on Bangladeshi perception of "German quality" was not fou
 - Shoppers are shifting to essentials and cheaper local substitutes, and many have stopped buying imports altogether (Shwapno) — [TBS 2026](https://www.tbsnews.net/economy/how-bangladeshs-premium-consumer-market-lost-its-shine-1434666)
 - GTAI describes Bangladesh as a price-sensitive market that is difficult for German suppliers. China and India roughly doubled their exports there in 2015–2022 — [GTAI 2024](https://www.gtai.de/de/trade/bangladesch/wirtschaftsumfeld/deutsche-exporte-nach-bangladesch-legen-leicht-zu-966256)
 - Imported candy origins are mainly the UK, India, Thailand, Myanmar and Malaysia — [TBS 2026](https://www.tbsnews.net/economy/how-bangladeshs-premium-consumer-market-lost-its-shine-1434666)
+- BCG (with LightCastle Partners as local data partner) polled 2,000 Bangladeshi households in 2015 on brand attitudes of the MAC. Brand-conscious MAC consumers are willing to pay for trusted brands (2015 vintage) — [LightCastle](https://lightcastlepartners.com/insights/2015/12/time-to-make-for-bangladesh-insights-into-the-growing-consumer-market-of-bangladesh/); [BCG 2015](https://www.bcg.com/publications/2015/bangladesh-the-surging-consumer-market-nobody-saw-coming)
+- Academic work on determinants of foreign-brand choice by Bangladeshi consumers exists (perceived quality and status cited as drivers; findings not fetched in detail) — [Emerald, XJM 2021](https://emerald.com/insight/content/doi/10.1108/XJM-01-2021-0027/full/html)
+- **Pakistan (regional parallel):** Baby formula is "entirely imported," and the Gulf war in 2026 threatened shortages and price spikes — [Express Tribune, 2026](https://tribune.com.pk/story/2596557/shortage-of-medicines-formula-milk-looms-large). The grey market for cosmetics and personal care is "well entrenched," cash-based, and involves counterfeits (Karachi, undated) — [Dawn](https://www.dawn.com/news/1843514)
 
 ### Inferences
 - "German" carries a quality halo mainly for engineered and health goods (appliances, tools, auto parts, medical, baby care). In cosmetics, Korean, Thai and Indian goods compete strongly on price and trend. This is an inference; no Bangladesh survey was found.
-- **Regional (not researched, low confidence):** Similar diaspora-carrier and grey-import patterns for European baby formula and skincare are widely reported in Pakistan, Nepal and Sri Lanka. India has a larger formal channel through brands' local subsidiaries and quick-commerce platforms. Treat this as a hypothesis to verify.
+- **Regional (partially sourced, low confidence):** Pakistan shows the same pattern as Bangladesh: import-dependent formula, an entrenched grey and counterfeit cosmetics trade, and FX and war shocks. Similar patterns in Nepal and Sri Lanka are plausible but unsourced here. India likely has a larger formal channel through brands' local subsidiaries and quick-commerce, which is also unsourced. Treat this as a hypothesis to verify.
 
 ### Gaps
-- No LightCastle Partners analysis was retrieved.
+- No recent (post-2015) LightCastle Partners analysis on imported-brand perception was found.
 - No consumer survey on country-of-origin preference in Bangladesh was found.
 - No Korean, Japanese or Turkish competitive data was found.
-- No sourced regional comparison for India, Pakistan, Nepal or Sri Lanka was found.
+- No sourced regional comparison was found for India, Nepal or Sri Lanka. Pakistan is covered only partially.
