@@ -288,6 +288,22 @@
   "verified": true
  },
  {
+  "id": "hu-corvinus-iaa",
+  "country": "Hungary",
+  "deadline": "2027-01-15",
+  "deadlineNote": "Via Stipendium Hungaricum: 15 Jan 2027, 2 p.m. CET, as one of your 2 choices; Bangladesh's Ministry nomination may set an earlier date.",
+  "eligibility": "Bachelor's degree recognised as equivalent to a Hungarian undergraduate degree (minimum credit rules on Corvinus admissions page). No IELTS listed: English is tested in Corvinus's own online SkillCert exam (language, quantitative, logical reasoning) unless you hold an exempting qualification. Motivation letter, passport. Bangladesh is on the eligible list.",
+  "field": "Accounting / Finance",
+  "fit": "medium",
+  "funding": "Stipendium Hungaricum: free tuition, HUF 43,700/month, dorm or housing allowance, insurance. Self-funded fee not shown on the SH page.",
+  "kind": "program",
+  "link": "https://apply.stipendiumhungaricum.hu/courses/course/4071",
+  "name": "Corvinus University of Budapest: MSc International Accounting and Auditing (1 year, Stipendium Hungaricum option)",
+  "notes": "Official SH portal page read 2026-12-15: 2 semesters, English, Budapest. No IELTS needed. A one-year degree halves living costs, but accounting/auditing is narrower than Corvinus MSc Finance (2 years, CFA-affiliated); SH allows only 2 choices, so pick one Corvinus programme at most.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "hu-sopron-ieb",
   "country": "Hungary",
   "deadline": "2027-01-15",
@@ -524,6 +540,22 @@
   "link": "https://www.luiss.it/en/orientation-and-admissions/admission-procedures/masters-degree-admissions/selection-masters-degree-programs-finance-and-management",
   "name": "LUISS Guido Carli: Master's in Finance (non-EU selection)",
   "notes": "Read the official page 2026-10-28. Low fit only because you plan no GMAT/GRE for now; the tuition is not on that page. Revisit if you decide to sit the GMAT.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "fr-paris1-psme-fin",
+  "country": "France",
+  "deadline": "2027-04-10",
+  "deadlineNote": "Official page lists the regular online window as 26 Jan – 10 Apr (ecandidat), reviewed on a rolling basis, so apply early in the window. Early email round (15 Oct – 1 Nov) has passed. Bangladeshi applicants also need the Études en France file (Master's deadline 15 Jan 2027) – check how the two routes fit.",
+  "eligibility": "Bachelor's in economics, or a degree with substantial maths/economics (committee decides). English CV, 1-page cover letter naming the Financial Economics track, transcripts, 2 recommendation letters. GMAT/GRE only 'if available'. English: IELTS 6.5 / TOEFL iBT 80 / PTE 54, exempt if you studied in English – so the NSU English-medium letter may count.",
+  "field": "Economics / Finance",
+  "fit": "medium",
+  "funding": "Self-funded: €7,000 for the year (one fee for all students; €1,000 reservation within 3 months of admission, balance by 15 July) plus CVEC. Eiffel route (early file by 1 Nov) gives only a €1,000 fee reduction and has passed for 2027.",
+  "kind": "program",
+  "link": "https://psme.pantheonsorbonne.fr/organisation-program",
+  "name": "Université Paris 1 Panthéon-Sorbonne: PSME Master in Economics (M1), Financial Economics track",
+  "notes": "Official PSME pages read 2026-12-15. MOI-friendly wording ('exempt if you studied in English'). It is a one-year M1 (courses: financial markets, corporate and international finance, data science in finance with Python); the M2 (e.g. MBFA) is a separate application. Fee is above the €3,950 public rate, so weigh against Italy.",
   "status": "to-check",
   "verified": true
  },

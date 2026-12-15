@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET, with only 2 choices: pick 2 of Corvinus Finance, Corvinus Business Informatics (no IELTS), BME, Debrecen, Szeged or Sopron (IELTS 6.5) and watch shed.gov.bd for the Ministry's nomination notice.",
-    "Milano-Bicocca International Economics closes 22 Dec (8 days): get the NSU English-medium (MOI) letter this week; Bergamo (15 Jan), Genoa, Bologna QF, Tor Vergata BA and Trento accept it too.",
+    "Milano-Bicocca International Economics closes 22 Dec (7 days): send the NSU English-medium (MOI) letter with the application; Bergamo (15 Jan), Genoa, Bologna QF, Tor Vergata BA and Trento accept it too.",
+    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET, with only 2 choices: pick 2 of Corvinus Finance, Corvinus Business Informatics or the new 1-year Accounting and Auditing (no IELTS), BME, Debrecen, Szeged or Sopron, and watch shed.gov.bd for the Ministry's nomination notice.",
     "Enter your IELTS band in the tracker when it arrives (around 18 Dec): GrEnFIn (7 Jan), GLOCAL (14 Jan) and Cattolica (20 Jan) need the certificate.",
-    "Italy after that: Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar; watch Trento, Ca' Foscari, Verona and Tor Vergata for 2027/28 calls."
+    "Italy after that: Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar; Verona's 2027/28 call (€500/yr flat fee for Bangladesh) expected early 2027."
    ]
   },
   "sch": {
@@ -241,9 +241,9 @@
     }
    ],
    "next": [
-    "Fix your 3 Erasmus Mundus choices by tomorrow, 15 Dec: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
-    "Today's session: tailor the GLOCAL SOP (14 Jan deadline); then GrEnFIn's Studenti Online form, which needs your IELTS certificate by 7 Jan.",
-    "Eiffel: Campus France takes university nominations until 6 Jan 2027; Études en France Master's file by 15 Jan with Aix-Marseille AMSE; Dauphine M1 Finance 14 Jan – 24 Feb.",
+    "Fix your 3 Erasmus Mundus choices today: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
+    "Then tailor the GLOCAL SOP (14 Jan) and fill GrEnFIn's Studenti Online form, which needs your IELTS certificate by 7 Jan.",
+    "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan, first deadline 31 Jan), Ulm (1 Feb – 15 Mar), HWR Berlin (15 Mar – 15 May), Mannheim MMFACT (to 15 May)."
    ]
   },
@@ -1282,6 +1282,42 @@
    "factor": "cost",
    "link": "https://www.tse-fr.eu/tse-master-science-program",
    "verified": true
+  },
+  {
+   "id": "fr-psme-moi-7000",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "country": "fr",
+   "title": "Paris 1 PSME finance track: no IELTS if you studied in English, €7,000 a year",
+   "detail": "Panthéon-Sorbonne's PSME (M1, Financial Economics track) exempts applicants who studied in English and takes regular applications 26 Jan – 10 Apr. Its €7,000 fee is above the €3,950 public rate, so France's cost score is unchanged.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://psme.pantheonsorbonne.fr/organisation-program",
+   "verified": true
+  },
+  {
+   "id": "it-univr-flat-fee-500",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "country": "it",
+   "title": "Verona: €500/yr flat fee for students from lower-middle-income countries",
+   "detail": "Verona's international-students page offers a €500/year flat-rate fee to students on a study visa from World Bank low and lower-middle-income countries (Bangladesh is one); €1,000 for upper-middle. It backs Italy's existing cost score of 8.",
+   "impact": "up",
+   "factor": "cost",
+   "link": "https://www.univr.it/en/our-services/international-degree-seeking-students",
+   "verified": true
+  },
+  {
+   "id": "hu-corvinus-iaa-sh",
+   "date": "2026-12-15",
+   "added": "2026-12-15",
+   "country": "hu",
+   "title": "Corvinus 1-year MSc International Accounting and Auditing is on Stipendium Hungaricum",
+   "detail": "The SH portal lists this 2-semester English programme with no IELTS (English is tested in Corvinus's own exam), and Bangladesh is eligible. A one-year degree cuts living costs, but it uses one of your only 2 SH choices.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://apply.stipendiumhungaricum.hu/courses/course/4071",
+   "verified": true
   }
  ],
  "picks": [
@@ -2076,6 +2112,32 @@
    "fit": "medium",
    "why": "A broader business-economics SH option with finance courses near Vienna; only worth one of your 2 SH choices if your IELTS is 6.5 or higher.",
    "link": "https://apply.stipendiumhungaricum.hu/courses/course/1659",
+   "verified": true
+  },
+  {
+   "id": "fr-paris1-psme-fin",
+   "name": "Paris 1 Panthéon-Sorbonne: PSME M1, Financial Economics track",
+   "country": "fr",
+   "kind": "program",
+   "funding": "Self-funded €7,000/yr (one fee for all)",
+   "deadline": "2027-04-10",
+   "added": "2026-12-15",
+   "fit": "medium",
+   "why": "A Paris finance-economics M1 you can enter without IELTS via your English-medium degree, applying after the January Erasmus/SH rush; costlier than Italy and the M2 is a separate step.",
+   "link": "https://psme.pantheonsorbonne.fr/organisation-program",
+   "verified": true
+  },
+  {
+   "id": "hu-corvinus-iaa",
+   "name": "Corvinus: MSc International Accounting and Auditing (1 year, Stipendium Hungaricum)",
+   "country": "hu",
+   "kind": "program",
+   "funding": "Stipendium Hungaricum: free tuition, stipend, dorm",
+   "deadline": "2027-01-15",
+   "added": "2026-12-15",
+   "fit": "medium",
+   "why": "A one-year, no-IELTS SH option close to your BBA Finance; only pick it over Corvinus MSc Finance if a shorter, cheaper year abroad matters more than a broad finance degree.",
+   "link": "https://apply.stipendiumhungaricum.hu/courses/course/4071",
    "verified": true
   }
  ]
