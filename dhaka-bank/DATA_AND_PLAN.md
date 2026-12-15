@@ -10,7 +10,7 @@
 
 | Year | Annual Report (solo Balance Sheet / P&L, PDF page) | Capital adequacy (Basel III, solo) |
 |---|---|---|
-| 2021 | [AR 2021](https://dhakabank.com.bd/wp-content/uploads/2022/06/DBL-Annual-Report-2021_Final.pdf), p.145 / p.146 | AR p.304 · [Basel III 2021](https://dhakabank.com.bd/wp-content/uploads/2022/04/Disclosure-on-Risk-Based-Capital-Adequacy-Basel-III_2021.pdf) |
+| 2021 | [AR 2021](https://dhakabank.com.bd/wp-content/uploads/2022/06/DBL-Annual-Report-2021_Final.pdf), p.145 / p.147 | AR p.304 · [Basel III 2021](https://dhakabank.com.bd/wp-content/uploads/2022/04/Disclosure-on-Risk-Based-Capital-Adequacy-Basel-III_2021.pdf) |
 | 2022 | [AR 2022](https://dhakabank.com.bd/wp-content/uploads/2023/05/Dhaka-Bank-Limited_Annual-Report_2022.pdf), p.202 / p.204 | AR p.348 · [Basel III 2022](https://dhakabank.com.bd/wp-content/uploads/2023/05/Disclosure-on-Risk-Based-Capital-Basel-III-for-the-year-ended-December-2022-Updated.pdf) |
 | 2023 | [AR 2023](https://dhakabank.com.bd/wp-content/uploads/2024/06/Dhaka-Bank-Annual-Report-2023.pdf), p.245 / p.247 | AR p.387 · [Basel III 2023](https://dhakabank.com.bd/wp-content/uploads/2024/05/DISCLOSURES-ON-RISK-BASED-CAPITAL-ADEQUACY-BASEL-III-FOR-THE-YEAR-ENDED-DEC-2023-v2.pdf) |
 | 2024 | [AR 2024](https://dhakabank.com.bd/wp-content/uploads/2025/07/Dhaka-Bank-Annual-Report-2024-v2.pdf), p.317 / p.319 | AR p.466 · [Basel III 2024](https://dhakabank.com.bd/wp-content/uploads/2025/07/DISCLOSURES-ON-RISK-BASED-CAPITAL-ADEQUACY-BASEL-III-FOR-THE-YEAR-ENDE.pdf) |
@@ -57,6 +57,7 @@ The market price, employee count and dividend % come from the **"Five Years' Fin
 | Tier-1 Capital to RWA | 9.09% | 9.51% | 9.91% | 8.63% | 8.59% |
 | Tier-2 Capital to RWA | 5.56% | 4.61% | 5.13% | 4.78% | 4.80% |
 | Total RWA (৳ crore) | 21,389.86 | 22,490.67 | 23,274.96 | 26,486.11 | 29,023.74 |
+| CET-1 / AT-1 / Tier-2 capital (৳ crore) | 1,943.26 / – / 1,190.18 | 1,997.46 / 142.00 / 1,036.98 | 2,106.42 / 200.00 / 1,193.41 | 2,085.50 / 200.00 / 1,265.20 | 2,293.35 / 200.00 / 1,393.56 |
 
 Regulatory minimum: 10% CRAR + 2.5% conservation buffer = **12.5%**.
 
@@ -64,7 +65,7 @@ Regulatory minimum: 10% CRAR + 2.5% conservation buffer = **12.5%**.
 1. **2023 restatement:** the 2024 Annual Report restated 2023 interest income and expense from 21,511,974,195 and 14,801,291,650 to the figures shown. Net interest income is unchanged. We use the restated (latest audited) figures. Mention this in *Limitations*.
 2. **Non-interest expense:** the sample used operating expenses + PLL only. Using **total provisions** instead makes the calculated "Net Operating Income" equal the bank's reported Profit Before Tax exactly. This is checked for all 5 years. Recommended.
 3. **Money market assets:** the sample doesn't define this. For Dhaka Bank we take *money at call + placements with other banks/FIs* over *borrowings from banks/FIs*. This follows the Rose & Hudgins hot-money ratio.
-4. **2024 Tier-2 amount:** the 2024 Annual Report prints the solo Tier-2 capital as ৳2,285.50 crore, which is a typo. The ratio (4.78%) and the total (13.41%) are consistent, so we use the ratios.
+4. **2024 Tier-2 amount:** the 2024 Annual Report prints the solo Tier-2 capital as ৳2,285.50 crore, which is a typo. The Basel III 2024 disclosure gives ৳1,265.20 crore, which reconciles to 4.78% and 13.41%.
 5. **Restated EPS:** the bank's own EPS (e.g. 2024 = ৳1.18) is restated for later stock dividends. Our EPS uses shares at each year-end, the same as the sample, so 2024 = ৳1.24. Note this in the report.
 
 ---
@@ -131,3 +132,10 @@ The story in one line: **2024 was the low point** (loan-loss provisions of ৳6.
 - Solo vs consolidated: **solo** (as in the sample).
 - Non-interest expense: **opex + total provisions** (the sample used opex + PLL only).
 - 2023 figures: **restated** (latest audited) figures.
+
+---
+
+## 5. Status
+
+- [x] Data collected and verified
+- [x] `Dhaka_Bank_FIN464_Excel.xlsx` built (rebuild with `python build_excel.py <screenshots_dir> Dhaka_Bank_FIN464_Excel.xlsx`)
