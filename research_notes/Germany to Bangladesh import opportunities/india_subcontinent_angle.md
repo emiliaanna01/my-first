@@ -83,20 +83,26 @@ Tariffs are falling, but India's regulatory gates stay significant. India is pru
 - **Second-hand capital goods:** Schedule 1 of ITC(HS) covers new goods, while second-hand goods fall under FTP Para 2.31. — [DGFT Handbook of Procedures ch.2](https://content.dgft.gov.in/Website/HBP_07_2026_Chapter_02.pdf); [DGFT FTP ch.2](https://content.dgft.gov.in/Website/Chapter_2_Revised_FTP_v1.2.2.pdf)
 - Commentators disagree on whether most second-hand capital goods are "free" or "restricted". Customs Circular 07/2020 sets valuation and chartered-engineer age-assessment procedures. — [Casemine](https://www.casemine.com/in/column/import-of-second-hand-capital-goods:-legal-regime-and-judicial-trends-in-india/view); contradicted by [TaxTMI](https://www.taxtmi.com/tmi_blog_details?id=826935); [IndiaFilings](https://www.indiafilings.com/learn/valuation-of-second-hand-machinery/)
 - Machinery containing ozone-depleting substances must comply with the ODS Rules. A 2024 DGFT order requires a restricted import authorisation for notified second-hand electronics and IT goods. — [JETRO](https://www.jetro.go.jp/world/asia/in/trade_02.html); [KNN India](https://knnindia.co.in/news/newsdetails/sectors/electronics/india-tightens-import-norms-for-second-hand-electronics-it-goods)
+- **Cosmetics (CDSCO):** imported cosmetics must be registered before import:
+  - The application is filed online on the SUGAM portal in Form COS-1, and the registration certificate is issued in Form COS-2.
+  - The applicant may be the manufacturer (with an Indian registered office), its authorised agent or importer in India, or its Indian subsidiary. A manufacturer's authorisation must accompany the application.
+  - New cosmetics need prior permission in Form COS-3, and imports of already-registered products use Form COS-4.
+  - CDSCO publishes a list of common non-compliances, such as mismatched product names, variants or pack sizes, and unsigned undertakings.
+  — [CDSCO guidance document](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/cosmetics/Guidance-Document-on-Registration-and-Import-of-cosmetics-into-India-converted.pdf); [CDSCO COS-1 checklist](https://www.cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/cosmetics/1Online-checklist-for-grant-of-Registration-Certificate-in-Form-COS-1.pdf); [CDSCO common non-compliances](https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/cosmetics/General-Non-compliances-Observed-converted.pdf); [MoHFW guidelines](https://mohfw.gov.in/fooddrugs/guidelines-registration-import-cosmetics)
+- A 2014 CDSCO circular targets certificate issue within 90 days of submission. A consultancy says the import registration is valid for 5 years, which is not confirmed against the Cosmetics Rules 2020 text. — [ChemLinked](https://cosmetic.chemlinked.com/news/cosmetic-news/india-clarifies-regulatory-requirements-for-cosmetic-import-registration); [Freyr](https://www.freyrsolutions.com/blog/cosmetic-product-registration-in-india-a-step-by-step-cdsco-guide)
 
 ### Inferences
 - The QCO rollback plus FTA tariff cuts lower barriers for European industrial machinery in India from 2026-27.
 - In India, used or refurbished medical equipment from Europe is effectively closed for sale (CDSCO). Second-hand machinery is possible but documentation-heavy. Indian rules here are stricter than a "refurbished-from-Germany" business model would want.
 - Background knowledge, not verified in this round [UNVERIFIED]:
   - FSSAI requires food importer licensing, product approval, and labels with English text and veg/non-veg marks.
-  - Cosmetics imports require CDSCO registration under the Cosmetics Rules 2020.
   - Medical devices require CDSCO import licences under MDR 2017.
   - Legal Metrology (Packaged Commodities) Rules require importer name/address, MRP, net quantity and customer-care details on pre-packaged goods.
   - India's FDI rules bar inventory-model e-commerce by foreign-owned entities.
   Together these make India a separate regulatory market from Bangladesh, with separate registrations needed.
 
 ### Gaps
-- Current FSSAI import rules, CDSCO cosmetics registration timelines, Legal Metrology amendments and e-commerce rules (2025-26) were not freshly sourced.
+- Current FSSAI import rules, CDSCO cosmetics registration validity under the 2020 Rules, Legal Metrology amendments and e-commerce rules (2025-26) were not freshly sourced.
 - The outcome of the refurbished medical device PIL and any new CDSCO regulation for refurbished devices were not found.
 - No consolidated list of QCOs still in force as of December 2026 was retrieved.
 
@@ -111,13 +117,15 @@ Sri Lanka lifted its post-crisis vehicle import ban from February 2025, and vehi
 - President Dissanayake said there will be no reversal of vehicle import liberalisation. — [Daily Mirror](https://www.dailymirror.lk/print/business-news/No-reversal-on-vehicle-import-liberalisation-assures-President-Dissanayake/273-304168)
 - **Pakistan:** the SBP dropped its prior-approval requirement for imports under HS 84, 85 and certain HS 87 items effective 2 January 2023. In 2023 Pakistan removed restrictions on 826 items imposed between 2017 and 2022, an IMF programme condition, and withdrew cash-margin requirements effective 31 March 2023. — [Dawn](https://www.dawn.com/news/1728650/sbp-lifts-curbs-on-import-of-essential-items); [The News](https://thenews.com.pk/print/1024547-sbp-withdraws-restrictions-banks-no-more-require-permission-before-import-transactions); [Dawn](https://www.dawn.com/news/1761450/import-curbs-lifted-despite-low-reserves); [SBP press release](https://www.sbp.org.pk/press/2023/Pr-23-Jan-2023.pdf)
 
+- **Pakistan's imports from Germany** were US$710.64 million in 2024 (UN Comtrade via Trading Economics). Pakistan's main import partners are China, the UAE and Saudi Arabia. That is about 1/25th of India's imports from Germany. — [Trading Economics](https://de.tradingeconomics.com/pakistan/imports-by-country)
+
 ### Inferences
 - Sri Lanka has reopened to imports, including European vehicles, but remains reserve-constrained. Policy could re-tighten if reserves fall [PROJECTED risk].
 - Pakistan's formal LC and prior-approval curbs are largely gone, but forex availability and high duties (regulatory duties) remain practical constraints [UNVERIFIED for 2025-26].
 - None of these countries has an FTA with the EU. Pakistan and Sri Lanka export to the EU under GSP+ [UNVERIFIED in this round], but that does not lower their import duties on EU goods.
 
 ### Gaps
-- No 2024-25 figures were found for Pakistan, Sri Lanka, Nepal or Bhutan imports from Germany or the EU. Destatis or ITC Trade Map would be needed.
+- No 2024-25 figures were found for Sri Lanka, Nepal or Bhutan imports from Germany or the EU, and no EU-wide figure was found for Pakistan. Destatis or ITC Trade Map would be needed.
 - Pakistan's 2025-26 import policy (regulatory duties, any new SBP measures) was not found. Nepal's import restrictions (e.g., the 2022-23 luxury goods bans and whether they were lifted) were not researched.
 
 ## Q5. Cross-border trade Bangladesh to India/Nepal/Bhutan: SAFTA, BBIN, transit, re-export feasibility, informal trade
@@ -142,8 +150,15 @@ Goods moving from Bangladesh to Nepal and Bhutan across Indian territory were ex
   - In October 2026, at the 16th Joint Working Group on Trade in New Delhi, Bangladesh asked India to lift land-port restrictions and anti-dumping duties on jute and PET film, and to keep tariff benefits after LDC graduation. India raised Bangladesh's yarn curbs. No decision was reported.
   — [TBS](https://www.tbsnews.net/bangladesh/land-ports-border-haats-reopen-expand-trade-india-hopes-commerce-minister-1375161); [BSS](https://www.bssnews.net/news/417564); [bdnews24](https://bdnews24.com/bangladesh/xq5ph11j5n); [Financial Express BD](https://today.thefinancialexpress.com.bd/last-page/bd-wants-removal-of-indias-trade-barriers-anti-dumping-duties-1791569736)
 
+- **SAFTA rules of origin:**
+  - Goods must be wholly obtained in, or sufficiently processed in, the exporting member.
+  - Under the regional cumulation criterion, aggregate SAFTA content must be at least 50% of FOB, with at least 20% domestic value content.
+  - Product-specific rules apply to some headings, for example "CTSH & 30% DVA" for certain machinery headings.
+  - Domestic value addition = (FOB minus value of non-originating materials) as a % of FOB.
+  — [Indian Trade Portal: SAFTA RoO](https://indiantradeportal.in/docs/RoO/SAFTA_RoO.pdf); [Bangladesh Trade Portal: SAFTA RoO Annex](https://bangladeshtradeportal.gov.bd/kcfinder/upload/files/SAFTA-A%20of%20Rules%20of%20Origin.pdf); [TaxGuru: Indian customs notification](https://taxguru.in/custom-duty/notifying-rules-origin-safta.html)
+
 ### Inferences
-- **SAFTA origin rules [UNVERIFIED in this round]:** SAFTA preferences require goods to "originate" in the exporting member, through a minimum domestic value-addition threshold (background knowledge: roughly 30% for LDCs and 40% for non-LDCs) plus change of tariff heading. German or EU goods imported into Bangladesh and resold unchanged would not qualify. They would pay India's full MFN duty, the same as if imported directly. With India's FTAs, a direct EU-to-India shipment pays less, so routing through Bangladesh adds cost with no duty benefit.
+- **SAFTA origin:** the general (non-cumulative) thresholds are widely cited as 40% domestic value addition for non-LDCs, 35% for Sri Lanka and 30% for LDCs, plus change of tariff heading. This was not confirmed in the retrieved snippets [UNVERIFIED]. Under any of these criteria, German or EU goods imported into Bangladesh and resold unchanged would not qualify. They would pay India's full MFN duty, the same as if imported directly. With India's FTAs, a direct EU-to-India shipment pays less, so routing through Bangladesh adds cost with no duty benefit.
 - India's 2025 land-port bans target Bangladeshi-origin consumer categories (garments, processed food, plastics). Even where a European product category is not explicitly barred, the political climate, closed border haats and port limits make land-route trading to India high-risk.
 - **Nepal and Bhutan** are the only realistic subcontinent side-markets for a Bangladeshi distributor of European goods. They are reachable by transit through India (via the exempted transit channel). They are small markets, India's transit regime is a chokepoint, and re-entry into India is barred. BBIN Motor Vehicles Agreement status was not verified in this round.
 - **LDC graduation:** Bangladesh's scheduled LDC graduation (24 November 2026 [UNVERIFIED as completed]) may change SAFTA treatment, for example the LDC-specific origin thresholds and India's duty-free access for Bangladeshi goods. Bangladesh raised this at the October 2026 talks.
@@ -163,6 +178,7 @@ After the India–EU FTA takes effect (expected 2027), Indian distributors will 
 - EU investment stock in India is EUR 140.1 billion (2023), indicating a large base of European manufacturing in India. — [EU DG Trade factsheet](https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/india/eu-india-agreements/factsheet-eu-india-free-trade-agreement-main-benefits_en)
 - The India–EU car quota deal excludes CKD kits from tariff cuts. That protects India-assembled European cars and signals India's intent to keep European brands manufacturing locally. — [S&P Global](https://www.spglobal.com/energy/en/news-research/latest-news/metals/012726-euindia-seal-largest-ever-trade-pact-automobile-tariffs-cut-protein-duties-retained); [Business Today](https://www.businesstoday.in/amp/latest/economy/story/india-eu-seal-fta-tariff-elimination-big-duty-cuts-on-cars-chemicals-and-beer-top-points-on-mother-of-all-deals-512987-2026-01-27)
 - EFTA pledged US$100 billion of investment in India over 15 years under TEPA, which will expand European-brand manufacturing in India. — [Deccan Herald](https://www.deccanherald.com/india/india-efta-trade-pact-to-come-into-force-from-october-1-usd-100-billion-investment-in-next-15-years-3747898)
+- **Nivea:** Beiersdorf's Nivea India opened its first Indian factory in Sanand, Gujarat, in May 2015. The Rs 850 crore investment has capacity of about 100 million units a year, mainly creams and lotions, and includes a regional R&D lab. Before the plant, about 60% of Nivea India's volume was imported. The plant was described as raising capacity for India and SAARC (neighbouring) markets. — [Business Standard](https://business-standard.com/article/pti-stories/nivea-opens-its-first-manufacturing-plant-in-india-at-sanand-115050500885_1.html); [Packaging South Asia](https://packagingsouthasia.com/zarchive/nivea-opens-first-plant-in-india-invests-850-crore/); [Business Standard: imports cut](https://www.business-standard.com/article/companies/nivea-s-imports-to-be-cut-to-half-114062300766_1.html); [Beiersdorf India](https://www.beiersdorf.com/career/locations/india)
 - Bangladesh–India bilateral trade is about US$13 billion, and trade activity has eased over the past 18 months because of the barriers. — [TBS](https://www.tbsnews.net/bangladesh/land-ports-border-haats-reopen-expand-trade-india-hopes-commerce-minister-1375161)
 
 ### Inferences
@@ -170,7 +186,7 @@ After the India–EU FTA takes effect (expected 2027), Indian distributors will 
   - Indian distributors' FTA duty advantage applies only to goods sold in India. Re-exported to Bangladesh, EU-origin goods pay Bangladesh's MFN duty regardless of transit route. Indian middlemen add margin and freight, and face the 2025 port restrictions on goods flowing in the other direction (India-to-Bangladesh flows were affected by Bangladesh's own yarn curbs, not a general ban).
   - So the FTA does not directly let Indian distributors supply Bangladesh more cheaply with European-made goods.
   - Indirect risk: Indian-landed European goods could leak into Bangladesh informally across the border, because the duty gap widens.
-- **Made-in-India European brands [UNVERIFIED specifics]:** Beiersdorf (Nivea), Bosch, Siemens, Henkel, BASF, Schneider, Nestlé and others manufacture in India (background knowledge; not sourced this round).
+- **Made-in-India European brands:** Nivea's Sanand plant is sourced (above) and explicitly targets SAARC markets, so Indian-made Nivea is a realistic substitute for German-made Nivea in Bangladesh. Bosch, Siemens, Henkel, BASF, Schneider, Nestlé and others also manufacture in India [UNVERIFIED in this round].
   - Indian-made products can carry Indian origin, may qualify for SAFTA concessions into Bangladesh if they meet origin rules, and often cost much less than German-made equivalents.
   - Many such products already reach Bangladesh through official distributors or informal channels.
   - A Bangladeshi importer must decide whether to sell "genuine German-made" (premium, authenticity positioning) or source the cheaper Indian-made version of the same brand. Brand owners often control this through territory and distribution agreements.

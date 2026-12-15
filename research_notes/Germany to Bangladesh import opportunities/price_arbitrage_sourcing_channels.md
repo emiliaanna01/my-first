@@ -1,6 +1,6 @@
 # Price Arbitrage & Sourcing Channels: Germany/EU vs Bangladesh and India (as of Dec 2026)
 
-Research budget note: about 15 web searches were run. Retailer price snapshots were mostly **undated listing pages**, so they are retail list prices seen in 2026 searches, not time-stamped observations. Conversions use **EUR 1 = BDT 140** and **EUR 1 = INR 110**. Both are rounded mid-2026 market rates; see the currency section for sources.
+Research budget note: about 21 web searches/fetches were run across two sessions. Retailer price snapshots were mostly **undated listing pages**, so they are retail list prices seen in 2026 searches, not time-stamped observations. Conversions use **EUR 1 = BDT 140** and **EUR 1 = INR 110**. Both are rounded mid-2026 market rates; see the currency section for sources.
 
 ---
 
@@ -27,6 +27,14 @@ For German-made **Sebamed adult skincare**, Bangladeshi online pharmacies charge
 **India prices**
 - Sebamed Baby Lotion 400 ml: BigBasket ₹1,151. Flipkart ₹1,360. Nykaa ₹1,620–2,371 (two listings). 100 ml: PharmEasy ₹472 (MRP ₹590), Amazon about ₹510 via CashKaro — [BigBasket](https://www.bigbasket.com/pd/40028603/sebamed-baby-lotion-400-ml/); [Flipkart](https://www.flipkart.com/a/p/itmFEJXYWGAK9VP8); [Nykaa](https://www.nykaa.com/sebamed-baby-lotion-400ml/p/81066); [PharmEasy](https://pharmeasy.in/health-care/products/sebamed-baby-lotion-100-ml-4154822)
 
+**Bangladesh import taxes on cosmetics (they eat into the gap)**
+- An NBR 2026 SRO lists a 20% rate for HS 33.04 beauty, make-up and skin-care preparations. The snippet doesn't say whether this is customs duty alone or a combined rate — [NBR SRO 248 (2026)](https://nbr.gov.bd/uploads/sros/248._‍SRO-RD-2026-New_.pdf)
+- Import cost stacks Customs Duty, Regulatory Duty, Supplementary Duty, VAT, Advance Tax, AIT, plus tariff (minimum) values and specific duties — [Financial Express](https://thefinancialexpress.com.bd/reviews/tips-on-navigating-complex-customs-tariff-regime)
+- The Bangladesh cosmetics industry association BCTIA said, after an earlier duty hike, that facewash, lipsticks and creams face tax rates "up to 184%", and warned this boosts smuggling — [TBS](https://www.tbsnews.net/node/1178501)
+- The FY2025-26 proposed budget (June 2025) raised minimum customs values. Face and skin creams went from $8/kg to $20/kg, moisturising lotions from $8 to $10, and face washes were set at $10/kg. Sellers say most beauty products sold in BD are imported — [Financial Express, 2 Jun 2025](https://thefinancialexpress.com.bd/trade/beauty-on-a-budget-not-anymore-as-bangladesh-hikes-customs-values-for-cosmetics)
+- The FY2026-27 proposed budget *lowered* minimum customs valuations for seven beauty categories (skin cream, moisturising lotion, lipstick, face wash and others) while keeping duty rates unchanged — [Prothom Alo](https://en.prothomalo.com/amp/story/business/local/2tuu6du0an); [bdnews24](https://bdnews24.com/budget2026-27/c11330eb3aad)
+- The Bangladesh Customs hub has an HS-code TTI lookup and a duty calculator — [Bangladesh Customs hub](https://hub.bangladeshcustoms.gov.bd/)
+
 **Computed comparison** (my arithmetic at €1 = ৳140 = ₹110)
 
 | Item | Germany | Bangladesh | India | BD/DE ratio |
@@ -36,7 +44,7 @@ For German-made **Sebamed adult skincare**, Bangladeshi online pharmacies charge
 | Aptamil 800 g | ~€20 (Rossmann unit price); €14.99 on promotion | ৳2,841–4,800 ≈ €20–34 | not collected | ~1.0–1.7x |
 
 ### Inferences
-- The best drugstore arbitrage is in **German derma/pharmacy brands sold in BD as imported "Made in Germany" goods** (Sebamed adult range, shampoos, possibly Eucerin, Bepanthen, Doppelherz). BD online pharmacies price these at about 3–4x German drugstore prices. Matching Germany's VAT removal (about 16% off the gross price at 19% VAT) with freight and BD duties is the key calculation. BD customs duty, supplementary duty and VAT on cosmetics can be heavy and were **not verified** here, so they could absorb much of the gap.
+- The best drugstore arbitrage is in **German derma/pharmacy brands sold in BD as imported "Made in Germany" goods** (Sebamed adult range, shampoos, possibly Eucerin, Bepanthen, Doppelherz). BD online pharmacies price these at about 3–4x German drugstore prices. Much of that markup is probably BD's tax stack rather than distributor margin: BCTIA's "up to 184%" means a €5.71 net-of-VAT lotion could land at roughly €16+ before freight and margin. That leaves the retail price of about €25 per 400 ml with a thinner, though possibly still positive, spread. Formal (duty-paid) arbitrage is therefore much less lucrative than the shelf-price ratio suggests. The 3–4x gap also partly explains why informal "luggage" imports and Facebook-shop resellers exist.
 - Infant formula has a thin margin. BD retail is close to German shelf prices, BD is already supplied with UK Aptamil, and there are labelling and regulatory issues (German-language labels, breast-milk-substitute rules), which make it unattractive for commercial import.
 - India is a weak target for German-sourced drugstore arbitrage. Brands such as Sebamed are distributed at local price points, sometimes below German shelf prices once pack sizes are adjusted.
 - The cheap Indian-made Nivea in BD (৳699 for 400 ml) means German Nivea can only compete on a "genuine German" premium positioning, not on price.
@@ -63,6 +71,10 @@ Germany is a deep source of used printing presses (for example Heidelberg) and o
 - The government was considering changes to old-machinery import rules (linked to ship-breaking) — [Financial Express](https://thefinancialexpress.com.bd/trade/govt-plans-quality-checks-on-28-more-imported-products)
 - Bangladesh Bank lets industrial importers bring in capital goods on usance (deferred-payment) terms of up to 3 years under supplier's or buyer's credit (Dec 2025 circular) — [BSS](https://www.bssnews.net/business/340649)
 - Indian used-machinery dealers say they source from Europe and Germany — [IndiaMART dealer](https://m.indiamart.com/printingmachinesolutions/offset-printing-machine.html)
+- Typical discount: the Krefeld dealer Asset-Trade claims "savings… between 40 and 70% compared to the new price", depending on condition, age and equipment. This is a dealer marketing claim, not an independent measurement — [Asset-Trade](https://www.asset-trade.de/en/search/availability/special-offer)
+- Machinepoint notes that in slowdowns, new-machine prices fell by up to 30% while used asking prices fell more slowly, which narrows the used-vs-new gap — [Machinepoint blog](https://blog.machinepoint.com/en/performance-of-the-used-machinery-market/)
+- Germany introduced a 30% special annual depreciation allowance that also applies to used machinery from 1 July 2025. This raises domestic German demand for used kit and may firm up prices — [Asset-Trade](https://www.asset-trade.de/en/news/high-quality-second-hand-industrial-machinery-sale-asset-trade)
+- Machineseeker/Maschinensucher lists about 9,000–10,000 used machines located in Germany, has a dedicated insolvency section (about 243 listings), and offers valuation and auction services. It claims over 4 million price data points — [Machineseeker Germany](https://www.machineseeker.com/mss/germany); [Machineseeker insolvency](https://www.machineseeker.com/mss/insolvency); [Machineseeker valuation](https://service.machineseeker.com/valuation_auctions/)
 
 ### Inferences
 - Used German machinery (printing, and likely textile and packaging) has a clear demand pull in BD. BD tolerance for older, simpler machines (pre-CPC Heidelbergs) matches German depreciation cycles, where older units are cheap.
@@ -70,7 +82,7 @@ Germany is a deep source of used printing presses (for example Heidelberg) and o
 - The 3-year usance facility could help BD buyers finance German used capital goods on deferred terms.
 
 ### Gaps
-- No verified **typical discount vs new** for used German machinery (it is often cited as 40–70%, but I found no citable source). I also found no matching German price for a Heidelberg MO-E to compute the spread against the Bikroy ৳3m ask.
+- No *independent* figure for the **typical discount vs new**. The 40–70% figure is dealer-sourced (Asset-Trade). I also found no matching German price for a Heidelberg MO-E to compute the spread against the Bikroy ৳3m ask.
 - Not covered: textile machinery specifics, CNC, forklifts, generators, construction equipment, or marketplaces such as Surplex, NetBid, Troostwijk, TruckScout24, Mascus and Exapro (named in the brief but not researched).
 - Refurbished medical equipment (CT/MRI/ultrasound): no source explicitly confirms or denies that BD allows it. India's rules (CDSCO, hazardous waste rules) were not researched.
 - No VDMA export data was retrieved.
@@ -102,18 +114,38 @@ Amazon EU customer-return and overstock lots, Germany included, are sold through
 ## 4. Products where Europe has a structural advantage (dairy, seeds, wine, used clothing, etc.)
 
 ### Takeaway
-Within this research budget, only **used clothing** was verified, and it is a **restricted or phasing-out** category in Bangladesh. Dairy powder, seed potatoes, genetics, veterinary products, olive oil and chocolate were not researched with sources.
+**Dutch seed potatoes** are the clearest proven EU structural-advantage category. The Netherlands supplies nearly all of Bangladesh's potato imports. **Milk powder** is dominated by **New Zealand**, not the EU, so EU dairy would compete on price against Oceania. **Used clothing** is a **restricted or phasing-out** category in Bangladesh. Genetics, veterinary products, olive oil and chocolate were not researched with sources. Turkey and Poland are cheaper than Germany for many goods but lack documented BD-specific price evidence.
 
 ### Cited Findings
+**Seed potatoes (Netherlands)**
+- In 2022 Bangladesh imported $6.15M of potatoes, $6.01M of it (about 98%) from the Netherlands — [OEC](https://oec.world/profile/bilateral-product/potatoes/reporter/bgd)
+- 2,055 t of Dutch seed potato (Diamond, Carolus, Margarita, Barcelona, Accent and others) arrived at Chittagong in controlled-environment containers. Plant Quarantine issued release orders to six importers on 1–11 Nov 2020 — [PotatoPro](https://www.potatopro.com/node/110532); [Potato Business](https://test.potatobusiness.com/markets/bangladesh-imports-2055-tons-of-potato-seed-from-the-netherlands/)
+- The Dutch NVWA publishes phytosanitary export requirements for potatoes to Bangladesh — [NVWA](https://www.nvwa.nl/binaries/nvwa/documenten/export/fytosanitair/landeneisen/aardappelen/bangladesh-aardappelen-exporteisen/Bangladesh_Aardappelen_exporteisen_1.13.pdf)
+
+**Milk powder**
+- New Zealand was the largest supplier of powdered, evaporated and condensed milk to Bangladesh in 2022, ahead of India and Australia (the Indexbox page's tonnage figures are blank placeholders) — [IndexBox](https://www.indexbox.co.uk/store/bangladesh-dried-milk-market-analysis-forecast-size-trends-and-insights-1/)
+- Australia supplies about 5% of Bangladesh's milk powder imports — [Austrade](https://austrade.gov.au/news/insights/insight-opportunities-in-bangladesh-for-australian-agricultural-exports)
+- No search result showed the Netherlands, Germany or Denmark as significant milk-powder suppliers (Denmark appears only at about $54k in a narrower "milk" HS line) — [OEC](https://oec.world/profile/bilateral-product/milk/reporter/bgd)
+
+**Eastern / Southern European alternatives**
+- Turkey's sourcing costs are "considerably lower than the average for Western European countries", though not competitive with China or Vietnam. This is a sourcing-guide claim — [Wise](https://wise.com/us/blog/sourcing-from-turkey)
+- Turkey's industrial base covers machinery, electrical equipment, textiles, plastics and consumer goods — [QualityInspection.org](https://qualityinspection.org/near-sourcing-benefits-buying-from-europe-turkey-vs-china/)
+- Poland's cosmetics industry is the 5th largest in the EU by market value (Polish trade agency PAIH) — [PAIH Cosmetics Sector 2025](https://www.paih.gov.pl/wp-content/uploads/2025/08/The-Cosmetics-Sector-2025.pdf)
+- Turkish contract cosmetics manufacturers advertise "high quality affordable" production on the EU's Enterprise Europe Network — [EEN](https://een.ec.europa.eu/partnering-opportunities/turkish-contract-manufacturer-high-quality-affordable-cosmetics-seeks)
+
+**Used clothing**
 - Bangladesh planned to halve used-clothing imports by 2024 and reach zero by 2026 (LDC graduation rationale). A later report said the 2024–27 Import Policy Order would permanently ban old-clothes imports, though the Commerce Secretary had said a complete ban was not advisable given poverty — [Apparel Resources](https://bd.apparelresources.com/business-news/trade/bangladesh-reduce-import-used-clothes-half-2024-reports/); [Business Insider BD](https://businessinsiderbd.com/economy/news/11244/bangladesh-to-ban-import-of-used-clothes-to-maintain-economic-status)
 - In FY2022-23, 3,000 traders were licensed to import used clothes under quota. Demand is seasonal (winter wear for low-income buyers) — [Financial Express](https://today.thefinancialexpress.com.bd/print/3000-traders-to-be-allowed-to-import-used-clothes-1689788145); [TBS](https://www.tbsnews.net/features/panorama/how-imported-second-hand-clothes-keep-bangladesh-warm-1317751)
 
 ### Inferences
 - Treat German used clothing (a large Altkleider supply) as **high regulatory risk** for BD in 2026. The phase-out target year was 2026, so the final status must be checked in the 2026–29 Order.
+- Seed potatoes are an established, near-monopoly EU (Dutch) channel. The opportunity lies in competing as an importer or agent on Dutch varieties, not in finding an untapped gap. Germany itself is not the source.
+- For bulk milk powder, the EU (NL, DE, PL, IE, DK) competes against NZ incumbency. Any EU edge would be price-driven, from Global Dairy Trade vs EU SMP/WMP spreads, and was not quantified here.
+- Poland and Turkey are plausible lower-cost substitutes for German private-label cosmetics and some machinery, but no BD-specific landed-cost evidence was found.
 
 ### Gaps
-- Not researched with citations: EU milk powder vs NZ, Dutch seed potatoes, ag genetics, enzymes and specialty chemicals, pet food, olive oil, chocolate, beer/malt, wine (BD alcohol licensing), scrap metal, waste paper.
-- Cheaper Eastern and Southern European alternatives (Poland, Czechia, Turkey and others) were not researched.
+- Not researched with citations: EU vs NZ milk-powder price spreads, ag genetics, enzymes and specialty chemicals, pet food, olive oil, chocolate, beer/malt, wine (BD alcohol licensing), scrap metal, waste paper.
+- No recent (2023–2026) tonnage for Dutch seed potato imports. No Czechia, Hungary, Romania, Bulgaria or Portugal price comparisons.
 - Distributor markups ("Made in Germany" via Metro, wlw.de or Europages vs the official BD distributor's price) were not researched with direct evidence. The Sebamed comparison in section 1 (about 3.8x) is the only indirect markup signal.
 
 ---

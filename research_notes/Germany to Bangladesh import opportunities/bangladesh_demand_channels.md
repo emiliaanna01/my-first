@@ -57,6 +57,18 @@ German mass-premium drugstore and baby brands (Nivea, Sebamed, Aptamil and simil
   - Minimum Assessable Value revisions in late 2023 and early 2024 raised one skincare item's customs value from $8/kg to $20/kg, pushing total duty incidence to 130–140%.
   - LC openings for luxury and premium goods are down 30–40% versus 2022 (NRBC Bank).
   - Dozens of smaller importers shut down.
+- **Bosch home appliances (German-engineered premium tier):** Bosch appliances are sold through Bangladeshi electronics retailers.
+  - Ryans lists Bosch dishwashers, refrigerators and mixers. Examples are a Bosch Series 4 refrigerator at Tk 332,000 and a mincer at Tk 28,500, with official or brand warranty claimed — [Ryans](https://www.ryans.com/brand/bosch)
+  - Rokomari lists the Bosch SMS46DI00M dishwasher at Tk 85,000, on sale at Tk 74,800 — [Rokomari](https://rokomari.com/product/317883)
+  - Startech and MKE also carry Bosch. MKE positions it as the "premier choice" for high-end German-engineered appliances — [Startech](https://www.startech.com.bd/bosch); [MKE](https://mke.com.bd/bosch)
+  - Siemens kitchen appliances appear on the classifieds site Bikroy — [Bikroy](https://bikroy.com/bn/kitchen-appliances/siemens)
+- **German cars (BMW, Mercedes-Benz):**
+  - Fresh private-car registrations fell to 9,387 in 2025, from 10,499 (2024) and 10,784 (2023). That is the lowest since 2011 (BRTA) — [Daily Star](https://online91.thedailystar.net/business/economy/news/car-sales-hit-13-year-low-amid-economic-strain-4115136)
+  - Luxury car sales "slowed to a near-stop." A BMW distributor said some months saw "at best four or none at all" — [Daily Star](https://www.thedailystar.net/business/news/luxury-car-sales-slow-near-stop-3723351)
+  - Mercedes-Benz Bangladesh reportedly sells about 12 units a month. This comes from a search snippet; the date is unclear and it is unverified.
+  - Large-engine vehicles attract steep supplementary duties. Taka depreciation plus duty hikes raised prices of higher-cc cars (Barvida) — [FE](https://thefinancialexpress.com.bd/home/barvida-demands-duty-cuts-on-hybrid-reconditioned-vehicles)
+  - Customs caught BMW, Lexus and Range Rover cars declared as "used spare parts" to evade duty. This comes from a search snippet; the article was not fetched.
+  - EVs are becoming more common on Dhaka roads, and new EV tax incentives exist — [Daily Star](https://online-d11.thedailystar.net/business/economy/news/evs-becoming-common-sight-dhaka-roads-3995166); [Just Auto](https://www.just-auto.com/newsletters/bangladesh-introduces-new-tax-incentives-ev)
 
 ### Inferences
 - **Indicative markup (rough, unsourced exchange-rate assumption):** Sebamed baby lotion 400ml at Tk 2,550 likely equals roughly €15–18 at 2026 exchange rates, against a typical German shelf price of about €8–11. That implies about 1.5–2.5x the German shelf price. Given the reported 130–140% duty incidence on some cosmetics, the 2–2.5x end is plausible for legally imported goods. Verify the exchange rate and German prices before use.
@@ -66,7 +78,7 @@ German mass-premium drugstore and baby brands (Nivea, Sebamed, Aptamil and simil
 ### Gaps
 - **Products not reached within budget:**
   - No Bangladesh-specific listings or prices were retrieved for HiPP, Bebivita, Eucerin, Weleda, Alverde, Rossmann private labels, Doppelherz, Abtei or Orthomol.
-  - The same applies to WMF, Fissler, Zwilling, Bosch, Braun and Siemens appliances, power tools (Bosch, Metabo, Kärcher), Liqui Moly, Mann filters, Zeiss lenses, stationery (Staedtler, Faber-Castell, Pelikan, Lamy), Ritter Sport, Milka, Haribo, Lindt and pet food.
+  - The same applies to WMF, Fissler and Zwilling cookware, Braun, Siemens appliance pricing, the official Bosch/BSH distributor, power tools (Bosch, Metabo, Kärcher), Liqui Moly, Mann filters, Zeiss lenses, stationery (Staedtler, Faber-Castell, Pelikan, Lamy), Ritter Sport, Milka, Haribo, Lindt and pet food.
   - German car demand (BMW, Mercedes, VW, Audi), reconditioned-car import rules and Japanese competition were not researched.
 - No verified dm/Rossmann German shelf prices were retrieved for markup comparison.
 - Daraz price evidence was not retrieved.
@@ -148,6 +160,19 @@ B2B is where German exports to Bangladesh actually concentrate. Of about US$564m
   - Germany's CHT Group does about US$140m of business in Bangladesh through its sole distributor, RH Corporation, and is building local capacity (same source).
   - Ten multinationals plan to invest Tk 2,000 crore in local textile chemicals production — [TBS](https://www.tbsnews.net/node/567094)
   - Major players include Huntsman, Archroma, DyStar, Pulcra, Matex and BASF Bangladesh — [TechSci](https://www.techsciresearch.com/report/bangladesh-textile-chemicals-market/3755.html)
+- **Construction / sanitaryware:**
+  - Grohe and Duravit (both German) are among the foreign brands that "prevail" in the Bangladeshi sanitary market, alongside Toto, Kohler, Inax and American Standard. For modern apartments and expensive hotels and resorts, fittings are imported from Italy, Germany, Korea, India, Thailand, China and Taiwan — [TBS](https://www.tbsnews.net/node/510118); [TBS](https://www.tbsnews.net/node/799602)
+  - Market size conflict: sanitaryware is estimated at Tk 15,000–17,000 crore per year with a 20% foreign share (older TBS report). Another TBS piece gives local makers 65% of a Tk 2,027 crore domestic sanitaryware market — [TBS](https://www.tbsnews.net/node/799614); [TBS](https://www.tbsnews.net/node/1475831)
+  - Local makers meet about 81.9% of tile demand, and premium tiles historically come from Italy, Spain, China and India — [TBS](https://www.tbsnews.net/node/1475831)
+  - Turkish brand Kale entered the market, a sign of Turkish competition in the premium tile and sanitary segment — [TBS](https://www.tbsnews.net/economy/turkish-ceramics-brand-kale-enters-bangladesh-market-759510)
+- **Renewable energy (rooftop solar):**
+  - The import duty on solar inverters was cut from 10% to 1% in June 2025 — [pv magazine, 26 Jun 2025](https://www.pv-magazine.com/2025/06/26/bangladesh-slashes-import-duty-on-solar-inverters/)
+  - In September 2026 the total tax on solar equipment imports was cut from 17% to 1% for 180 days — [pv magazine, 18 Sep 2026](https://www.pv-magazine.com/2026/09/18/bangladesh-cuts-solar-equipment-import-taxes-to-1/)
+  - Net Metering Guidelines 2025 were revised — [pv magazine, Sep 2025](https://www.pv-magazine.com/2025/09/10/bangladesh-revises-net-metering-rules-to-expand-solar/)
+  - An incentive export tariff (BDT 10.50/kWh, about US$0.086) applies for three years to rooftop systems installed by 28 Feb 2027 — [pv magazine, 2 Sep 2026](https://www.pv-magazine.com/2026/09/02/bangladesh-introduces-0-086-kwh-tariff-for-net-metered-rooftop-solar/)
+  - Rooftop capacity reached about 245 MW by June 2025 — [IEEFA, Aug 2025](https://ieefa.org/sites/default/files/2025-08/Rooftop%20Solar%E2%80%99s%20Time%20to%20Shine%20in%20Bangladesh%20.pdf). A SREDA database figure of 5,028 net-metered systems totalling 338 MWp (via search snippet) conflicts with this.
+  - Only Chinese inverter brands (Sungrow, Huawei) appeared in brand-level results. No SMA (German) presence data was found.
+  - The EU and GIZ have published market studies on Bangladesh rooftop and C&I solar — [EU/EEAS 2024](https://www.eeas.europa.eu/sites/default/files/documents/2024/EU_Opportunities%20for%20Scaling%20Up%20Solar%20Rooftop%20in%20Bangladesh%20-%202024.03.10_G.pdf); [GIZ 2023](https://www.giz.de/de/downloads/giz2023-en-target-market-analysis-bangladesh-solar-pv-for-embedded-generation-for-ci.pdf)
 
 ### Inferences
 - B2B segments with the clearest pull for German suppliers:
