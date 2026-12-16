@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "Milano-Bicocca International Economics closes 22 Dec (7 days): send the NSU English-medium (MOI) letter with the application; Bergamo (15 Jan), Genoa, Bologna QF, Tor Vergata BA and Trento accept it too.",
-    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET, with only 2 choices: pick 2 of Corvinus Finance, Corvinus Business Informatics or the new 1-year Accounting and Auditing (no IELTS), BME, Debrecen, Szeged or Sopron, and watch shed.gov.bd for the Ministry's nomination notice.",
-    "Enter your IELTS band in the tracker when it arrives (around 18 Dec): GrEnFIn (7 Jan), GLOCAL (14 Jan) and Cattolica (20 Jan) need the certificate.",
-    "Italy after that: Bergamo 15 Jan; Cattolica Round 1 20 Jan; Padua Call Two 1 Mar; Verona's 2027/28 call (€500/yr flat fee for Bangladesh) expected early 2027."
+    "Milano-Bicocca International Economics closes 22 Dec (6 days): apply with the NSU English-medium (MOI) letter.",
+    "Pavia MSc Finance opens 12 Jan and closes 20 Jan 2027 for non-EU applicants, and your English-taught degree counts as English proof; Bergamo (15 Jan) and Cattolica Round 1 (20 Jan) fall in the same week.",
+    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET, with 2 choices: pick from Corvinus Finance, Business Informatics or Accounting and Auditing (no IELTS), BME, Debrecen, Szeged or Sopron, and watch shed.gov.bd for the Ministry's nomination notice.",
+    "Enter your IELTS band in the tracker when it arrives (around 18 Dec): GrEnFIn (7 Jan), GLOCAL (14 Jan) and Cattolica (20 Jan) need the certificate."
    ]
   },
   "sch": {
@@ -241,10 +241,10 @@
     }
    ],
    "next": [
-    "Fix your 3 Erasmus Mundus choices today: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
+    "Fix your 3 Erasmus Mundus choices today (15 Dec target slipped): EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "Then tailor the GLOCAL SOP (14 Jan) and fill GrEnFIn's Studenti Online form, which needs your IELTS certificate by 7 Jan.",
     "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
-    "If you win a German or EU award: Frankfurt MMF (opens 2 Jan, first deadline 31 Jan), Ulm (1 Feb – 15 Mar), HWR Berlin (15 Mar – 15 May), Mannheim MMFACT (to 15 May)."
+    "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May)."
    ]
   },
   "changedOn": "2026-11-24",
@@ -352,11 +352,11 @@
    "date": "2026-10-25",
    "country": "it",
    "title": "Invest Your Talent in Italy: next call expected early 2027",
-   "detail": "Last round ran 20 Apr – 11 May 2026. Needs B2 English, birth on/after 1 Jan 2000; can't be combined with DSU.",
+   "detail": "The official call page lists Bangladesh among 23 eligible countries: €10,800/yr plus tuition exemption, born on/after 1 Jan 2000, B2 English (a certificate of English-taught study may count). The 2026/27 call ran 20 Apr – 11 May 2026; the next is expected around April 2027. Can't be combined with DSU.",
    "impact": "watch",
    "factor": "funding",
-   "link": "https://www.esteri.it/en/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/progetti-speciali/invest-your-talent-in-italy/",
-   "verified": false,
+   "link": "https://investyourtalent.esteri.it/SitoIYT/EN/current-call",
+   "verified": true,
    "added": "2026-10-25"
   },
   {
@@ -1318,6 +1318,18 @@
    "factor": "programmes",
    "link": "https://apply.stipendiumhungaricum.hu/courses/course/4071",
    "verified": true
+  },
+  {
+   "id": "it-pavia-2nd-call-20jan",
+   "date": "2026-12-16",
+   "added": "2026-12-16",
+   "country": "it",
+   "title": "Pavia MSc Finance: non-EU window 12–20 Jan 2027, English-taught degree accepted",
+   "detail": "Pavia's official portal lists a 2nd call for EU and non-EU applicants from 12 to 20 Jan 2027; the March call opens to applicants abroad only if seats remain. A bachelor's taught entirely in English meets the B2 rule, and tuition is €3,550/yr or income-based.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://apply.unipv.eu/en_GB/courses/course/163-masters-degree-finance",
+   "verified": true
   }
  ],
  "picks": [
@@ -1405,9 +1417,9 @@
    "country": "it",
    "kind": "program",
    "funding": "Income-based fees; Lombardy DSU",
-   "deadline": "2027-05-24",
+   "deadline": "2027-01-20",
    "fit": "medium",
-   "why": "Small city, lower rent, near Milan's finance jobs; Universitaly windows from 12 Nov 2026, final 24 May 2027; English B2 and interview.",
+   "why": "Small city, lower rent, near Milan's finance jobs; non-EU window 12–20 Jan 2027, your English-taught degree counts as B2, €3,550/yr or income-based.",
    "link": "https://portale.unipv.it/it/didattica/corsi-di-laurea/corsi-di-laurea-magistrale/finance",
    "verified": true,
    "added": "2026-10-25"
@@ -2138,6 +2150,19 @@
    "fit": "medium",
    "why": "A one-year, no-IELTS SH option close to your BBA Finance; only pick it over Corvinus MSc Finance if a shorter, cheaper year abroad matters more than a broad finance degree.",
    "link": "https://apply.stipendiumhungaricum.hu/courses/course/4071",
+   "verified": true
+  },
+  {
+   "id": "de-tuebingen-econ-finance",
+   "name": "University of Tübingen: MSc Economics and Finance (English)",
+   "country": "de",
+   "kind": "program",
+   "funding": "Non-EU fee about €1,500/semester (Baden-Württemberg)",
+   "deadline": "2027-05-15",
+   "added": "2026-12-16",
+   "fit": "medium",
+   "why": "A good economics-and-finance fit for your BBA, but it asks for excellent grades and only makes sense with a German or EU award that skips the Dhaka visa queue.",
+   "link": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/economics-and-finance-master/",
    "verified": true
   }
  ]

@@ -32,22 +32,6 @@
   "verified": true
  },
  {
-  "id": "it-pavia-msc-finance",
-  "country": "Italy",
-  "deadline": "2026-11-18",
-  "deadlineNote": "1st Universitaly pre-enrolment window for 2027/28 is 12-18 Nov 2026; later windows in Jan and Mar 2027 (the page prints '2026' for them, likely a typo); final deadline 24 May 2027 for non-restricted programmes. Programme admission is a separate step.",
-  "eligibility": "Taught fully in English. English B2 shown by 6 CFU of English-language courses; interview. Whether an English-medium (MOI) letter replaces IELTS is not stated: ask admission@unipv.it. Italian test waived for degrees taught in English.",
-  "field": "Finance",
-  "fit": "medium",
-  "funding": "Income-based fees; Lombardy DSU grant possible",
-  "kind": "program",
-  "link": "https://en.unipv.it/en/node/1148",
-  "name": "University of Pavia: MSc Finance (Universitaly pre-enrolment windows)",
-  "notes": "Read 2026-11-08 on the University of Pavia page. Programme page: https://portale.unipv.it/it/didattica/corsi-di-laurea/corsi-di-laurea-magistrale/finance and application instructions https://finance.cdl.unipv.it/en/enroll/application-instructions . You do not need to use window 1; the 24 May 2027 final date leaves time for IELTS (5 Dec). Possible MOI route: ask the course office.",
-  "status": "to-check",
-  "verified": true
- },
- {
   "id": "fr-saclay-eiffel",
   "country": "France",
   "deadline": "2026-11-26",
@@ -368,6 +352,22 @@
   "verified": true
  },
  {
+  "id": "it-pavia-msc-finance",
+  "country": "Italy",
+  "deadline": "2027-01-20",
+  "deadlineNote": "Pavia's application portal lists, for 2027/28: 2nd call for EU and non-EU applicants 12–20 Jan 2027 (23:59 CET); a 22 Mar 2027 call opens to non-EU applicants abroad only if seats remain; a 4th call from 6 Jun 2027. The first call has closed. Universitaly pre-enrolment is a separate step after admission.",
+  "eligibility": "Taught fully in English. English B2 shown by 6 CFU of English-language courses; interview. Whether an English-medium (MOI) letter replaces IELTS is not stated: ask admission@unipv.it. Italian test waived for degrees taught in English.",
+  "field": "Finance",
+  "fit": "medium",
+  "funding": "Income-based fees; Lombardy DSU grant possible",
+  "kind": "program",
+  "link": "https://en.unipv.it/en/node/1148",
+  "name": "University of Pavia: MSc Finance (Universitaly pre-enrolment windows)",
+  "notes": "Re-read the official application page 2026-12-16: a Bachelor degree taught entirely in English satisfies the B2 English requirement, so the NSU MOI letter should work; fee €35; tuition €3,550/year, or income-based. Apply in the 12–20 Jan window, because the March call may not open for non-EU applicants abroad. Earlier note (2026-11-08): Universitaly windows on https://en.unipv.it/en/node/1148 ; programme page https://portale.unipv.it/it/didattica/corsi-di-laurea/corsi-di-laurea-magistrale/finance",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "it-ucsc-banking-finance",
   "country": "Italy",
   "deadline": "2027-01-20",
@@ -636,6 +636,22 @@
   "link": "https://www.bwl.uni-mannheim.de/en/programs/master/mmfact/application-information-mmfact/",
   "name": "University of Mannheim – Master in Finance, Accounting and Taxation (MMFACT)",
   "notes": "Official page read 2026-11-29. Strong finance school with an English-medium route via the university form – ask NSU for the MOI letter. Germany self-funded is still blocked by the Dhaka visa queue, so treat this as a route only with a German/EU award.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "de-tuebingen-econ-finance",
+  "country": "Germany",
+  "deadline": "2027-05-15",
+  "deadlineNote": "Winter-semester deadline 15 May for international applicants; programme starts early October.",
+  "eligibility": "Bachelor's in economics, business studies or a related field 'with excellent grades', solid micro, macro, finance and quantitative methods; competitive selection with faculty interviews. Taught entirely in English; the page asks for fluent English but names no test and does not say whether an English-medium (MOI) letter is accepted.",
+  "field": "Economics and Finance",
+  "fit": "medium",
+  "funding": "Public university; Baden-Württemberg charges non-EU students about €1,500 per semester (exemptions possible)",
+  "kind": "program",
+  "link": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/economics-and-finance-master/",
+  "name": "University of Tübingen: MSc Economics and Finance (English)",
+  "notes": "Read the official Tübingen programme page 2026-12-16. Good academic fit for a BBA Finance, but 'excellent grades' makes a 3.21 CGPA (German ~1.79) borderline, and Germany's self-funded visa queue in Dhaka still blocks a 2027 start unless you hold a German/EU-funded award. Ask the Advising and Admission of International Students office (contact on the page) whether an NSU MOI letter counts as English proof.",
   "status": "to-check",
   "verified": true
  },
@@ -1031,11 +1047,11 @@
   "eligibility": "Bangladesh was on the 2026/27 country list. English-taught Master's at a participating Italian university, mandatory internship. Earlier notes: B2 English, born on/after 1 Jan 2000; not combinable with DSU.",
   "field": "Economics and Management (also engineering, architecture)",
   "fit": "medium",
-  "funding": "Ministry scholarship, about €10,800/year, plus a paid internship (per Univ. of Salento)",
+  "funding": "€10,800 per year (paid quarterly) plus tuition exemption; mandatory internship after the course",
   "kind": "scholarship",
   "link": "https://www.esteri.it/en/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/progetti-speciali/invest-your-talent-in-italy/",
   "name": "Invest Your Talent in Italy",
-  "notes": "Checked 2026-10-26 via Politecnico di Torino and Salento pages; re-read the ministry page 2026-10-27: the 2026/27 call closed 11 May 2026 (6 pm Italian time), a nine-month scholarship, and no later call is listed yet. The page does not list eligible countries, so confirm Bangladesh in the next call. Application portal: investyourtalentapplication.esteri.it. You must first be accepted or pre-select a participating programme.",
+  "notes": "Read the official Invest Your Talent call page 2026-12-16 (https://investyourtalent.esteri.it/SitoIYT/EN/current-call): Bangladesh is on the list of 23 eligible countries; born on/after 1 Jan 2000; English B2 by IELTS/TOEFL etc., and a university certificate that you studied in English may be accepted (counted as C1). The page still shows the 2026/27 call (20 Apr – 11 May 2026); the 2027/28 call is not out. Application portal: investyourtalentapplication.esteri.it. Earlier notes: not combinable with DSU; you need a participating English-taught programme.",
   "status": "to-check",
   "verified": true
  },
