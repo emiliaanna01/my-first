@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>জার্মান স্কিনকেয়ার পণ্য ক্যাটালগ</title>
+<meta name="claude:search" content="A Bengali-language catalogue of German skincare products for a small Bangladeshi importer, with product photos, prices in euro and taka, and estimated profit per unit. Products are grouped by skin problem such as cracked heels, calluses, dry hands, melasma, acne and sunscreen. It marks which items are confirmed made in Germany, which to avoid, and summarises Bangladesh import rules.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1416);--surface:light-dark(#f5f8f8,#172022);--card:light-dark(#ffffff,#1b2527);
+--ink:light-dark(#17252a,#e6eeef);--muted:light-dark(#52646a,#9fb1b5);--line:light-dark(#dbe4e5,#2b3a3d);
+--brand:light-dark(#0e5f66,#5cc3c9);--brand-ink:light-dark(#ffffff,#08262a);--brand-soft:light-dark(#e3f1f2,#16383b);
+--accent:light-dark(#c4532b,#f08a63);
+--ok-bg:light-dark(#e2f3e6,#173323);--ok-ink:light-dark(#1d6b35,#8fdca6);
+--warn-bg:light-dark(#fdf0d6,#3a2d12);--warn-ink:light-dark(#8a5a00,#f2c56b);
+--bad-bg:light-dark(#fbe5df,#3a1d16);--bad-ink:light-dark(#a23a1c,#f4a58a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Hind Siliguri","Noto Sans Bengali","Nirmala UI","Vrinda",system-ui,sans-serif;overflow-x:hidden}
+a{color:var(--brand)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0}
+.logo{font-weight:700;color:var(--brand);font-size:17px}
+.btn-theme{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.hero{background:var(--brand-soft);border-radius:18px;padding:22px 18px;margin-bottom:26px}
+.hero h1{font-size:clamp(24px,5.2vw,38px);line-height:1.25;margin:0 0 10px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p{margin:0 0 10px;max-width:68ch}
+.hero-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 6px}
+.hero-row figure{margin:0;background:#fff;border-radius:12px;padding:8px;text-align:center}
+.hero-row img{width:100%;aspect-ratio:1;object-fit:contain;display:block}
+.hero-row figcaption{font-size:13px;color:#33474c;line-height:1.3;margin-top:4px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.kpi{background:var(--card);border-radius:12px;padding:10px 12px;border:1px solid var(--line)}
+.kpi b{display:block;font-size:clamp(18px,4.2vw,24px);color:var(--brand);line-height:1.2}
+.kpi span{font-size:14px;color:var(--muted)}
+h2{font-size:clamp(21px,4.4vw,28px);margin:34px 0 10px;line-height:1.3}
+.lead{color:var(--muted);margin:0 0 14px;max-width:72ch}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+.filters button{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.filters button:focus-visible,.btn-theme:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card .ph{background:#fff;padding:12px;border-bottom:1px solid var(--line)}
+.card .ph img{width:100%;height:190px;object-fit:contain;display:block}
+.card .body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cat{font-size:13px;color:var(--brand);font-weight:600}
+.card h3{margin:0;font-size:17.5px;line-height:1.35;overflow-wrap:anywhere}
+.badges{display:flex;flex-wrap:wrap;gap:6px}
+.b{font-size:13px;padding:2px 9px;border-radius:20px;font-weight:600}
+.b.ok{background:var(--ok-bg);color:var(--ok-ink)}
+.b.warn{background:var(--warn-bg);color:var(--warn-ink)}
+.b.bad{background:var(--bad-bg);color:var(--bad-ink)}
+.b.n{background:var(--surface);color:var(--muted)}
+dl{display:grid;grid-template-columns:minmax(0,6.8em) minmax(0,1fr);gap:4px 10px;margin:0;font-size:15.5px}
+dt{color:var(--muted)}
+dd{margin:0;overflow-wrap:anywhere}
+.money{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:4px}
+.money div{background:var(--surface);border-radius:10px;padding:8px 10px;font-size:14px;color:var(--muted)}
+.money b{display:block;color:var(--ink);font-size:16px}
+.profit{border-radius:10px;padding:9px 11px;font-size:15px}
+.profit.pos{background:var(--ok-bg);color:var(--ok-ink)}
+.profit.mid{background:var(--warn-bg);color:var(--warn-ink)}
+.profit.neg{background:var(--bad-bg);color:var(--bad-ink)}
+.note{font-size:14.5px;color:var(--muted);margin:0}
+.card a.src{margin-top:auto;font-size:15px;display:inline-flex;align-items:center;min-height:44px}
+.rank{background:var(--surface);border-radius:16px;padding:14px}
+.rrow{display:grid;grid-template-columns:2em minmax(0,1fr) 3.4em;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.rrow:last-child{border-bottom:0}
+.rrow .no{font-weight:700;color:var(--brand)}
+.rname{font-size:15.5px;line-height:1.35}
+.rname small{display:block;color:var(--muted);font-size:13.5px}
+.bar{height:10px;background:var(--line);border-radius:6px;margin-top:5px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--brand);border-radius:6px}
+.rrow:nth-child(-n+3) .bar i{background:var(--accent)}
+.score{text-align:right;font-weight:700}
+.avoid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}
+.av{background:var(--bad-bg);border-radius:14px;padding:12px 14px}
+.av h3{margin:0 0 4px;font-size:16.5px;color:var(--bad-ink)}
+.av p{margin:0;font-size:15px}
+.legal{background:var(--surface);border-left:5px solid var(--brand);border-radius:12px;padding:14px 16px}
+.legal p{margin:0 0 10px}
+.legal p:last-child{margin:0}
+.kit{background:var(--brand);color:var(--brand-ink);border-radius:16px;padding:16px 18px;margin-top:16px}
+.kit b{font-size:19px}
+footer{color:var(--muted);font-size:14px;padding:26px 0 40px}
+@media (max-width:520px){.hero-row{grid-template-columns:repeat(2,minmax(0,1fr))}.kpis{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><span class="logo">জার্মান স্কিনকেয়ার ক্যাটালগ</span></header>
+
+<section class="hero">
+<h1>সবচেয়ে বড় সুযোগ: <em>পা ফাটা আর কড়ার জার্মান ইউরিয়া ক্রিম</em></h1>
+<p>জার্মানিতে তৈরি Balea ফুট ক্রিমের দাম €0.95–1.25 (৳133–175)। বাংলাদেশের অনলাইন ফার্মেসিতে এগুলো পাওয়া যায়নি, অথচ আমদানি করা পা ফাটার ক্রিম বিক্রি হচ্ছে ৳900–2,000-এ। শুল্ক দিয়ে আইনি পথে আনলেও প্রতি পিসে ৳191–436 লাভ থাকে।</p>
+<p>মুখের দামি পণ্য (Eucerin মেছতা সিরাম, NIVEA Luminous630, জার্মান সানস্ক্রিন) আইনি পথে আনলে লোকসান হয়, কারণ ঢাকায় এগুলো আগেই কম দামে পাওয়া যায়।</p>
+<div class="hero-row">
+<figure><img src="images/body_balea_schrundensalbe_urea25.jpg" alt="Balea Schrundensalbe 25% Urea"><figcaption>Balea ২৫% ইউরিয়া</figcaption></figure>
+<figure><img src="images/body_balea_hornhaut_reduziercreme.jpg" alt="Balea Hornhaut Reduzier Creme"><figcaption>Balea কড়ার ক্রিম</figcaption></figure>
+<figure><img src="images/body_balea_fusscreme_urea10.jpg" alt="Balea Fußcreme 10% Urea"><figcaption>Balea ১০% ইউরিয়া</figcaption></figure>
+<figure><img src="images/body_gehwol_schrundensalbe.jpg" alt="GEHWOL med Schrunden-Salbe"><figcaption>GEHWOL প্রিমিয়াম</figcaption></figure>
+</div>
+<div class="kpis">
+<div class="kpi"><b>৳364</b><span>Balea ২৫% ইউরিয়া, শুল্কসহ দেশে আনার খরচ</span></div>
+<div class="kpi"><b>৳900–2,000</b><span>বাংলাদেশে আমদানি করা পা ফাটার ক্রিমের দাম</span></div>
+<div class="kpi"><b>~৳863</b><span>৩টি Balea ফুট ক্রিমের কিটে (৳2,400) প্রতি অর্ডারে লাভ</span></div>
+</div>
+</section>
+
+<h2>সমস্যা অনুযায়ী পণ্য</h2>
+<p class="lead">একটি সমস্যা বেছে নিন। সবুজ ব্যাজ মানে dm-এর তথ্যে বা কোম্পানির ঘোষণায় জার্মানিতে তৈরি নিশ্চিত। হলুদ ব্যাজ মানে প্যাকের "Made in" লাইন দেখে নিতে হবে।</p>
+<div class="filters" id="filters" role="group" aria-label="সমস্যা অনুযায়ী ফিল্টার"></div>
+<div class="grid" id="grid" aria-live="polite"></div>
+<p class="note" style="margin-top:12px">হিসাবের অনুমান: €1 = ৳140; এয়ার কার্গো ৳700/কেজি; দেশে আনার খরচ = (জার্মান দাম + ভাড়া) × 1.01 × 1.61 (~৬১% শুল্ক-কর, ভ্যাট-ক্রেডিট ছাড়া); বিক্রয় খরচ একক অর্ডারে ৳300, বান্ডেলে ~৳150 প্রতি পিস। ওজন, ভাড়া ও বিক্রয়মূল্য অনুমান; বাংলাদেশের দাম সার্চ-স্নিপেট থেকে, যাচাই করা হয়নি। জার্মান দাম ১৭.১২.২০২৬।</p>
+
+<h2>সবচেয়ে ভালো ১০টি পণ্য</h2>
+<p class="lead">লাভ, চাহিদার প্রমাণ, ওজন আর ঝুঁকি, প্রতিটিতে ৫ নম্বর করে, মোট ২০।</p>
+<div class="rank" id="rank"></div>
+<div class="kit"><b>শীতের পা-যত্ন কিট, ৳2,400</b><br>Schrundensalbe + Hornhaut-Reduziercreme + Fußcreme 10% Urea। দেশে আনার খরচ ~৳1,087, বিক্রয় খরচ ~৳450, প্রতি অর্ডারে লাভ প্রায় ৳863।</div>
+
+<h2>এড়িয়ে চলুন</h2>
+<div class="avoid">
+<div class="av"><h3>ওষুধ: Bepanthen Wund- und Heilsalbe, Linola Fett</h3><p>জার্মানিতে এগুলো "Apothekenpflichtiges Arzneimittel" (ফার্মেসি-ওষুধ)। বাংলাদেশে বিক্রি করতে DGDA-র ওষুধ নিবন্ধন লাগবে। স্থানীয় ৫% ডেক্সপ্যানথেনল মলম ৳125–200-এ পাওয়া যায়।</p></div>
+<div class="av"><h3>জার্মানিতে তৈরি নয়</h3><p>Balea med 7% Urea (সুইজারল্যান্ড), Balea Niacinamide, Retinol ও Calming সিরাম এবং alverde Vitamin C (ইতালি), Balea Fußbalsam Stick (পোল্যান্ড), Balea পিম্পল প্যাচ (চীন)। Scholl ডাচ কোম্পানির ব্র্যান্ড।</p></div>
+<div class="av"><h3>অ্যারোসল ফোম</h3><p>Allpresan Fuß Nr. 3 আর Balea Fußpflegeschaum-এ বিউটেন ও প্রোপেন আছে। বিমানে সীমিত পরিমাণে নেওয়া যায় আর এয়ার কার্গোতে বিপজ্জনক পণ্য হিসেবে গণ্য হয়। এ ছাড়া ক্যানের কারণে ভারী।</p></div>
+<div class="av"><h3>বাংলাদেশে আগেই সস্তা</h3><p>Labello Med Repair (ঢাকায় ৳286), sebamed Clear Face ফোম ও ক্রিম, Eucerin Anti-Pigment সিরাম (ঢাকায় ৳3,703 থেকে, জার্মানিতে €34.95)। আইনি পথে আনলে লোকসান।</p></div>
+</div>
+
+<h2>আইন ও আমদানি: সংক্ষেপে</h2>
+<div class="legal">
+<p><b>লাগেজে বিক্রির মাল আনা বৈধ নয়।</b> কাস্টমস আইন ২০২৩ অনুযায়ী ব্যাগেজ শুল্কমুক্ত শুধু ব্যক্তিগত ব্যবহার বা উপহারের জন্য। বাণিজ্যিক পরিমাণ দেখলে কাস্টমস মাল আটক করে। ঘোষণা না দিলে ৳৫০,০০০–১,০০,০০০ জরিমানা হয়, আর লুকিয়ে আনলে তা চোরাচালান: পণ্যমূল্যের ১–২ গুণ জরিমানা বা কারাদণ্ড।</p>
+<p><b>যা করবেন:</b> প্রতিটি পণ্যের ১–২টি নমুনা ব্যক্তিগতভাবে আনুন, ছবি-ভিডিও বানান, প্রি-অর্ডার নিন। তারপর ট্রেড লাইসেন্স, BIN, DBID আর IRC করে কুরিয়ার বা এয়ার কার্গোতে শুল্ক দিয়ে মাল আনুন। স্কিন ক্রিমের জন্য BSTI সার্টিফিকেশন লাগে। DGDA-র কসমেটিকস নিবন্ধনের বিধিমালা চালু হলে সেটাও লাগবে। প্রতিটি পণ্যে বাংলায় আমদানিকারকের স্টিকার ও MRP দিন।</p>
+<p><b>গরম:</b> Eucerin-এর প্যাকে লেখা ২৫°C-এর নিচে রাখতে হবে, তাই মাল এসি ঘরে রাখুন। <b>আসল প্রমাণ:</b> জার্মান রসিদ, ব্যাচ কোড আর জার্মান ভাষার প্যাকের ছবি প্রতিটি পোস্টে দিন। <b>মৌসুম:</b> পা ফাটা ও শুষ্ক ত্বকের পণ্য অক্টোবর থেকে ফেব্রুয়ারি, সানস্ক্রিন ও ব্রণের পণ্য মার্চ থেকে সেপ্টেম্বর।</p>
+<p><b>প্রথম অর্ডার:</b> ২৭৬ পিস, প্রায় ২৭ কেজি, জার্মান দামে ~€561। এর মধ্যে ১৮০টি Balea ফুট ক্রিম আর বাকিগুলো হাতের ক্রিম, GEHWOL, sebamed লোশন ও alverde। দেশে আনার খরচ ~৳1.59 লাখ, সম্ভাব্য আয় ~৳2.92 লাখ। লাইসেন্স ও এজেন্টের খরচ এর মধ্যে ধরা নেই।</p>
+</div>
+
+<footer>পণ্যের ছবি জার্মান খুচরা বিক্রেতার সাইট (dm, Shop Apotheke, parfumdreams) থেকে নেওয়া, শুধু পরিচিতির জন্য। বিজ্ঞাপনে নিজের তোলা ছবি ব্যবহার করুন। এটি আইনি পরামর্শ নয়; আমদানির আগে C&amp;F এজেন্ট ও আইনজীবীর সঙ্গে কথা বলুন।</footer>
+</div>
+
+<script>
+{
+const CATS={all:'সব',heel:'গোড়ালি ফাটা',callus:'শক্ত চামড়া/কড়া',hand:'হাতের শুষ্কতা',dry:'খুব শুষ্ক ত্বক',lip:'ঠোঁট ফাটা',pig:'মেছতা/কালো দাগ',acne:'ব্রণ ও তৈলাক্ত ত্বক',sun:'সানস্ক্রিন',sens:'সংবেদনশীল ত্বক',eye:'চোখের নিচে',hyd:'পানিশূন্য ত্বক'};
+const DM='https://www.dm.de/p/d/';
+const P=[
+{c:'heel',img:'body_balea_schrundensalbe_urea25',n:'Balea Fußcreme Schrundensalbe Urea',s:'৫০ মিলি',pr:'খুব শুষ্ক, ফাটা গোড়ালি ও শক্ত চামড়া; ডায়াবেটিস রোগীদের জন্যও উপযোগী',i:'২৫% ইউরিয়া, অ্যালানটোইন, গ্লিসারিন',u:'দিনে ২ বার পরিষ্কার শুকনো পায়ে; ক্ষত চামড়ায় নয়',m:1,t:'কসমেটিক',w:'~৭০ গ্রাম',e:1.25,bd:'বাংলাদেশে পাওয়া যায়নি (তুলনীয় Fotex ৫০ গ্রাম ৳897)',sale:950,p:[286,436],url:DM+'1193627/balea-fusscreme-schrundensalbe-urea'},
+{c:'heel',img:'body_balea_fusscreme_urea10',n:'Balea Fußcreme mit Urea',s:'১০০ মিলি',pr:'প্রতিদিনের শুষ্ক, টানটান পায়ের চামড়া; ফাটা রোধ',i:'১০% ইউরিয়া, প্যানথেনল, গ্লিসারিন, নিয়াসিনামাইড',u:'সকাল ও রাতে পা ও পায়ের নিচের অংশে',m:1,t:'কসমেটিক',w:'~১২৫ গ্রাম',e:0.95,bd:'বাংলাদেশে পাওয়া যায়নি (তুলনীয় Moha ১০০ মিলি ৳989)',sale:850,p:[191,341],url:DM+'1245858/balea-fusscreme-mit-urea'},
+{c:'heel',img:'body_gehwol_schrundensalbe',n:'GEHWOL med Schrunden-Salbe',s:'৭৫ মিলি',pr:'শক্ত, ফাটা, খসখসে চামড়া (প্রিমিয়াম ফার্মেসি ব্র্যান্ড)',i:'পেট্রোলাটাম, ল্যানোলিন, ডেক্সপ্যানথেনল, বিসাবোলল, এসেনশিয়াল অয়েল',u:'প্রতিদিন ফাটা জায়গায়',m:0,mn:'কোম্পানি Lübbecke, জার্মানি',t:'কসমেটিক (বক্সে Zul.-Nr. নেই কি না দেখুন)',w:'~১০০ গ্রাম',e:7.29,bd:'বাংলাদেশে পাওয়া যায়নি (তুলনীয় Bio Balance ৬০ মিলি ৳1,959)',sale:2200,p:[127,277],url:'https://www.shop-apotheke.com/beauty/20101246/gehwol-med-schrunden-salbe.htm'},
+{c:'heel',img:'body_eucerin_urearepair_fuss10',n:'Eucerin UreaRepair PLUS Fußcreme 10% Urea',s:'১০০ মিলি',pr:'শুষ্ক, খসখসে পা (শুধু তুলনার জন্য)',i:'১০% ইউরিয়া, সেরামাইড, ল্যাকটেট',u:'সকাল-রাতে, গোড়ালিতে বেশি করে',m:0,mn:'Beiersdorf কারখানার দেশ প্রকাশ করে না',t:'কসমেটিক',w:'~১৩০ গ্রাম',e:12.99,bd:'বাংলাদেশে পাওয়া যায়নি (পাকিস্তানে ~৳2,950)',sale:2950,p:[-455,-305],url:DM+'3086941/eucerin-eucerin-urea-repair-10-prozent-urea-fusscreme'},
+{c:'callus',img:'body_balea_hornhaut_reduziercreme',n:'Balea Fußcreme Hornhaut Reduzier Creme mit Urea & Allantoin',s:'৫০ মিলি',pr:'পায়ের তলার শক্ত চামড়া ও কড়া',i:'ইউরিয়া, স্যালিসাইলিক অ্যাসিড, অ্যালানটোইন, গ্লিসারিন',u:'নিয়মিত মালিশ করে লাগান, পরে হাত ধুয়ে ফেলুন',m:1,t:'কসমেটিক',w:'~৭০ গ্রাম',e:1.25,bd:'বাংলাদেশে পাওয়া যায়নি (আমদানি করা ফুট ক্রিম ৳881–1,959)',sale:950,p:[286,436],url:DM+'1242624/balea-fusscreme-hornhaut-reduzier-creme-mit-urea-und-allantoin'},
+{c:'callus',img:'body_gehwol_hornhautcreme',n:'GEHWOL med Hornhaut-Creme',s:'৭৫ / ১২৫ মিলি',pr:'শক্ত চামড়া; কয়েক দিনে স্পষ্টভাবে কমে বলে দাবি',i:'১৮% ইউরিয়া, গ্লিসারিন, অ্যালানটোইন, অ্যাভোকাডো তেল',u:'প্রতিদিন শক্ত চামড়ায়',m:0,mn:'কোম্পানি Lübbecke, জার্মানি',t:'কসমেটিক',w:'~১০০ গ্রাম',e:6.85,bd:'বাংলাদেশে পাওয়া যায়নি',sale:2100,p:[127,277],url:'https://www.shop-apotheke.com/beauty/20101105/gehwol-med-hornhaut-creme.htm'},
+{c:'callus',img:'body_hansaplast_anti_hornhaut',n:'Hansaplast Fußcreme Anti-Hornhaut intensiv',s:'৭৫ মিলি',pr:'শক্ত চামড়া; ৪ দিনে ফল দেখা যায় বলে দাবি',i:'২০% ইউরিয়া, গ্লিসারিন, ল্যাকটিক অ্যাসিড',u:'দিনে ১–২ বার',m:0,mn:'Beiersdorf, হামবুর্গ',t:'কসমেটিক',w:'~১০০ গ্রাম',e:6.95,bd:'বাংলাদেশে পাওয়া যায়নি',sale:1900,p:[-96,54],url:DM+'1336525/hansaplast-fusscreme-anti-hornhaut-intensiv'},
+{c:'callus',img:'body_tetesept_anti_hornhaut_urea25',n:'tetesept Fußcreme Anti Hornhaut 25% Urea',s:'৭৫ মিলি',pr:'শক্ত চামড়া; ৫ দিনে ফল দেখা যায় বলে দাবি',i:'২৫% ইউরিয়া, প্যানথেনল, অ্যাভোকাডো তেল, শিয়া',u:'দিনে ১–২ বার',m:0,mn:'Merz, ফ্রাঙ্কফুর্ট',t:'কসমেটিক',w:'~১০০ গ্রাম',e:6.95,bd:'বাংলাদেশে পাওয়া যায়নি',sale:1900,p:[-96,54],url:DM+'1579580/tetesept-fusscreme-anti-hornhaut-25-prozent-urea'},
+{c:'hand',img:'body_balea_handcreme_urea',n:'Balea Handcreme Urea',s:'১০০ মিলি',pr:'শুষ্ক, খসখসে হাত',i:'ইউরিয়া, গ্লিসারিন, শিয়া, ভিটামিন ই',u:'দিনে কয়েকবার',m:1,t:'কসমেটিক',w:'~১২৫ গ্রাম',e:0.95,bd:'বাংলাদেশে পাওয়া যায়নি',sale:650,p:[-9,141],url:DM+'1578748/balea-handcreme-urea'},
+{c:'hand',img:'body_balea_med_handcreme_sensitive',n:'Balea med Handcreme Ultra Sensitive',s:'১০০ মিলি',pr:'বারবার ধোয়া বা ডিটারজেন্টে জ্বালা করা সংবেদনশীল হাত',i:'গ্লিসারিন, প্যানথেনল, অ্যালানটোইন, সূর্যমুখী তেল; সুগন্ধমুক্ত',u:'দিনে কয়েকবার',m:1,t:'কসমেটিক',w:'~১২৫ গ্রাম',e:1.45,bd:'বাংলাদেশে পাওয়া যায়নি',sale:700,p:[-72,78],url:DM+'3046806/balea-med-handcreme-ultra-sensitive'},
+{c:'hand',img:'body_herbacin_kamille_handcreme',n:'Herbacin Handcreme Kamille (Original)',s:'৭৫ মিলি',pr:'খসখসে ও ফাটা হাত; উপহার হিসেবে আকর্ষণীয়',i:'গ্লিসারিন, ক্যামোমাইল, বিসাবোলল',u:'কাজের আগে ও পরে',m:0,mn:'সম্ভবত জার্মানি (দ্বিতীয় সূত্র)',t:'কসমেটিক',w:'~৯৫ গ্রাম',e:2.15,bd:'বাংলাদেশে পাওয়া যায়নি',sale:850,p:[-48,102],url:DM+'1487527/herbacin-handcreme-kamille'},
+{c:'hand',img:'body_kamill_handcreme_urea',n:'Kamill Handcreme Protect mit Urea',s:'১০০ মিলি',pr:'শুষ্ক হাত',i:'ইউরিয়া, প্যানথেনল, ক্যামোমাইল',u:'দিনে কয়েকবার',m:0,mn:'BurnusCare, মিউনিখ',t:'কসমেটিক',w:'~১২৫ গ্রাম',e:1.95,bd:'বাংলাদেশে পাওয়া যায়নি',sale:750,p:[-136,14],url:DM+'3097403/kamill-handcreme-protect-mit-urea-panthenol-und-mandelbluete'},
+{c:'dry',img:'body_sebamed_akut_lotion_urea10',n:'sebamed Akut Lotion Urea 10%',s:'২০০ মিলি',pr:'খুব শুষ্ক, চুলকানি ও আঁশ ওঠা ত্বক; চিকেন স্কিন',i:'১০% ইউরিয়া, বাদাম তেল, ল্যাকটিক অ্যাসিড',u:'গোসলের পর দিনে ১–২ বার',m:1,mn:'কোম্পানির ঘোষণা: শুধু জার্মান কারখানা',t:'কসমেটিক',w:'~২৪০ গ্রাম',e:6.95,bd:'প্রায় একই পণ্য ৳2,690 (Arogga)',sale:2400,p:[245,395],url:DM+'3115884/sebamed-akut-lotion-urea-10-prozent'},
+{c:'dry',img:'body_weleda_skin_food',n:'WELEDA Skin Food',s:'৭৫ মিলি',pr:'হাত, কনুই ও পায়ের খসখসে, ফাটা চামড়া',i:'সূর্যমুখী তেল, ল্যানোলিন, মৌমাছির মোম, ক্যামোমাইল, ক্যালেন্ডুলা',u:'শুধু খুব শুষ্ক জায়গায়; ৩ বছর বয়স থেকে',m:0,mn:'সম্ভবত জার্মানি (Rossmann, দ্বিতীয় সূত্র)',t:'প্রাকৃতিক কসমেটিক',w:'~১০০ গ্রাম',e:8.95,bd:'বাংলাদেশে পাওয়া যায়নি; নকলের ঝুঁকি',sale:2600,p:[149,299],url:DM+'1013515/weleda-intensivcreme-skin-food-gesicht-und-koerper'},
+{c:'lip',img:'body_sebamed_lippenpflege_lsf30',n:'sebamed Lippenpflege schützend LSF 30',s:'৪.৮ গ্রাম',pr:'ফাটা ঠোঁট ও রোদ থেকে সুরক্ষা',i:'মৌমাছির মোম, জোজোবা, রাইস ওয়াক্স, ভিটামিন ই, SPF 30',u:'প্রয়োজনমতো বারবার',m:1,mn:'কোম্পানির ঘোষণা: শুধু জার্মান কারখানা',t:'কসমেটিক',w:'~২০ গ্রাম',e:1.85,bd:'বাংলাদেশে পাওয়া যায়নি (Labello ৳286–450)',sale:550,p:[-194,-44],x:'শুধু কিটে ফ্রি গিফট বা অ্যাড-অন হিসেবে',url:DM+'1690210/sebamed-lippenpflege-schuetzend-lsf-30'},
+{c:'pig',img:'face_eucerin_antipigment_dual_serum',n:'Eucerin Anti-Pigment Dual Serum',s:'৩০ মিলি',pr:'মেছতা, কালো দাগ, অসমান ত্বকের রং',i:'Thiamidol, হায়ালুরোনিক অ্যাসিড, যষ্টিমধু, ভিটামিন সি ডেরিভেটিভ',u:'সকাল-রাতে মুখ ও গলায়; ২৫°C-এর নিচে রাখুন',m:0,mn:'Beiersdorf কারখানার দেশ প্রকাশ করে না',t:'কসমেটিক',w:'~১০০ গ্রাম',e:34.95,bd:'৳3,703 (Medeasy) থেকে ৳6,999',sale:4400,p:[-3970,-3820],url:DM+'2433842/eucerin-eucerin-anti-pigment-dual-serum'},
+{c:'pig',img:'face_nivea_luminous630_serum_intensiv',n:'NIVEA Serum Intensiv Cellular Luminous 630',s:'৩০ মিলি',pr:'কালো দাগ ও পিগমেন্টেশন',i:'Thiamidol (Luminous630)',u:'সকাল-রাতে, সঙ্গে সানস্ক্রিন',m:0,mn:'Beiersdorf, হামবুর্গ',t:'কসমেটিক',w:'~১০০ গ্রাম',e:28.45,bd:'বাংলাদেশে পাওয়া যায়নি',sale:4500,p:[-2391,-2241],url:DM+'1558408/nivea-serum-intensiv-cellular-luminous-630-anti-pigmentflecken'},
+{c:'acne',img:'face_alverde_antipickel_sos_serum',n:'alverde Anti-Pickel-SOS-Serum Clear',s:'১৫ মিলি',pr:'ব্রণ ও ব্ল্যাকহেড, স্পট ট্রিটমেন্ট',i:'হিলিং ক্লে, গ্রিন টি, জিংক PCA; অ্যালকোহল আছে',u:'সকাল-রাতে মুখ পরিষ্কার করে শুধু ব্রণে',m:1,t:'প্রাকৃতিক কসমেটিক',w:'~৩৫ গ্রাম',e:2.95,bd:'বাংলাদেশে পাওয়া যায়নি (The Ordinary ৳1,321)',sale:1000,p:[-11,139],url:DM+'1355694/alverde-naturkosmetik-anti-pickel-sos-serum-clear-heilerde-und-gruentee'},
+{c:'acne',img:'face_sebamed_mattifying_cream_oily',n:'sebamed Gesichtscreme mattierend (Clear Face)',s:'৫০ মিলি',pr:'তৈলাক্ত ত্বকের চকচকে ভাব ও ব্রণ',i:'ম্যাট ময়েশ্চারাইজার, pH 5.5',u:'সকাল-রাতে মুখে',m:1,mn:'কোম্পানির ঘোষণা: শুধু জার্মান কারখানা',t:'কসমেটিক',w:'~৮০ গ্রাম',e:7.95,bd:'Clear Face Gel ৫০ মিলি ৳1,299',sale:1300,p:[-901,-751],url:DM+'1353111/sebamed-gesichtscreme-unreine-fettende-haut-mattierend'},
+{c:'acne',img:'face_sebamed_cleansing_foam_oily',n:'sebamed Reinigungsschaum unreine Haut',s:'১৫০ মিলি',pr:'ব্রণপ্রবণ ত্বক পরিষ্কার (মুখ, বুক, কাঁধ)',i:'প্যানথেনল, মৃদু ক্লিনজার',u:'সকাল-রাতে ভেজা ত্বকে, তারপর ধুয়ে ফেলুন',m:1,mn:'কোম্পানির ঘোষণা: শুধু জার্মান কারখানা',t:'কসমেটিক',w:'~২০০ গ্রাম',e:6.95,bd:'৳1,250–1,500 (Beautiegen)',sale:1500,p:[-610,-460],url:DM+'1312736/sebamed-reinigungsschaum-unreine-fettende-haut'},
+{c:'acne',img:'face_weleda_clear_pure_drops',n:'WELEDA Gesichtsserum Drops Clear & Pure Skin',s:'৩০ মিলি',pr:'দাগ ও ব্রণপ্রবণ ত্বক (প্রাকৃতিক)',i:'উদ্ভিদ নির্যাস',u:'সকাল-রাতে কয়েক ফোঁটা',m:0,mn:'Weleda, Schwäbisch Gmünd',t:'প্রাকৃতিক কসমেটিক',w:'~৭০ গ্রাম',e:11.95,bd:'বাংলাদেশে পাওয়া যায়নি',sale:2200,p:[-900,-750],url:DM+'3152567/weleda-gesichtsserum-drops-clear-und-pure-skin'},
+{c:'acne',img:'face_babor_active_purifier_ampoules',n:'BABOR Ampoule Concentrates Active Purifier',s:'৭ × ২ মিলি',pr:'তৈলাক্ত ত্বক ও লোমকূপ (প্রিমিয়াম)',i:'অ্যাম্পুল কনসেন্ট্রেট',u:'প্রতিদিন একটি অ্যাম্পুল, ৭ দিন',m:0,mn:'Babor, আখেন',t:'কসমেটিক',w:'~৫৫ গ্রাম',e:25.11,bd:'বাংলাদেশে পাওয়া যায়নি',sale:3500,p:[-2579,-2429],url:'https://en.parfumdreams.de/BABOR/Facial-care/Ampoule-Concentrates-FP/Active-Purifier-7-Ampoules/index_111213.aspx'},
+{c:'sun',img:'face_nivea_sun_antipigment_fluid_spf50',n:'NIVEA SUN Sonnenfluid Gesicht Anti Pigmentflecken LSF 50+',s:'৪০ মিলি',pr:'রোদ থেকে সুরক্ষা ও নতুন কালো দাগ প্রতিরোধ',i:'SPF 50+ ফ্লুইড, Thiamidol',u:'বাইরে যাওয়ার আগে; ২–৩ ঘণ্টা পর আবার',m:0,mn:'Beiersdorf, হামবুর্গ',t:'কসমেটিক',w:'~৭০ গ্রাম',e:17.45,bd:'তুলনীয় Eucerin Sun Pigment ৳2,965',sale:2965,p:[-1387,-1237],url:DM+'1679548/nivea-sun-sonnenfluid-gesicht-anti-pigmentflecken-lsf-50'},
+{c:'sun',img:'face_nivea_sun_derma_skin_clear_spf50',n:'NIVEA SUN derma skin clear UV Fluid LSF 50+',s:'৪০ মিলি',pr:'তৈলাক্ত ও ব্রণপ্রবণ ত্বকের সানস্ক্রিন',i:'নিয়াসিনামাইড, SPF 50+',u:'বাইরে যাওয়ার আগে; ২–৩ ঘণ্টা পর আবার',m:0,mn:'Beiersdorf, হামবুর্গ',t:'কসমেটিক',w:'~৭০ গ্রাম',e:13.45,bd:'Beauty of Joseon ৫০ মিলি ৳1,390–1,550',sale:2000,p:[-1442,-1292],url:DM+'1343674/nivea-sun-sonnenfluid-gesicht-derma-skin-clear-uv-fluid-mit-niacinamid-lsf-50'},
+{c:'sens',img:'face_balea_med_ultra_sensitive_cream',n:'Balea med Gesichtscreme Ultra Sensitive',s:'৫০ মিলি',pr:'লালচে ভাব ও জ্বালাপ্রবণ সংবেদনশীল ত্বক',i:'সংবেদনশীল ত্বকের ফর্মুলা',u:'সকাল-রাতে মুখে',m:1,t:'কসমেটিক',w:'~৮০ গ্রাম',e:3.45,bd:'বাংলাদেশে পাওয়া যায়নি',sale:1100,p:[-76,74],url:DM+'1565294/balea-med-gesichtscreme-ultra-sensitive'},
+{c:'eye',img:'face_sebamed_q10_eye_cream',n:'sebamed Anti Aging Augencreme Q10',s:'১৫ মিলি',pr:'চোখের নিচের সূক্ষ্ম রেখা ও শুষ্কতা (ডার্ক সার্কেলের দাবি নেই)',i:'Q10',u:'সকাল-রাতে আলতো করে',m:1,mn:'কোম্পানির ঘোষণা: শুধু জার্মান কারখানা',t:'কসমেটিক',w:'~৪০ গ্রাম',e:8.45,bd:'বাংলাদেশে পাওয়া যায়নি',sale:2200,p:[-69,81],url:DM+'1168565/sebamed-anti-aging-augencreme-q10'},
+{c:'hyd',img:'face_balea_hyaluron_ampullen',n:'Balea Ampullen Beauty Hyaluron Lifting-Kur',s:'৭ × ১ মিলি',pr:'পানিশূন্য, নিষ্প্রভ ত্বক; ৭ দিনের গ্লো কোর্স',i:'৩ ধরনের হায়ালুরোনিক অ্যাসিড, শৈবাল নির্যাস',u:'প্রতিদিন একটি অ্যাম্পুল; কাচ ভাঙতে টিস্যু ব্যবহার করুন',m:1,t:'কসমেটিক',w:'~৩৫ গ্রাম (কাচ, ভাঙে)',e:4.95,bd:'বাংলাদেশে পাওয়া যায়নি',sale:1400,p:[-67,83],url:DM+'1681662/balea-ampullen-beauty-hyaluron-lifting-kur-7x1-ml'},
+{c:'hyd',img:'face_balea_hyaluron_7fach_serum',n:'Balea Gesichtsserum Beauty Hyaluron 7-fach',s:'৩০ মিলি',pr:'পানিশূন্যতা ও সূক্ষ্ম রেখা; তেলমুক্ত',i:'৭ ধরনের হায়ালুরোনিক অ্যাসিড',u:'সকাল-রাতে কয়েক ফোঁটা',m:1,t:'কসমেটিক',w:'~৯০ গ্রাম',e:4.95,bd:'বাংলাদেশে পাওয়া যায়নি (The Ordinary ৳1,321)',sale:1300,p:[-229,-79],url:DM+'1681963/balea-gesichtsserum-beauty-hyaluron-7-fach'},
+{c:'hyd',img:'face_balea_longevity_serum',n:'Balea Gesichtsserum Beauty Longevity',s:'৩০ মিলি',pr:'বয়সের ছাপ ও নিষ্প্রভ ত্বক (ট্রেন্ড পণ্য)',i:'উপাদান তালিকা সংগ্রহ করা হয়নি',u:'সকাল-রাতে',m:1,t:'কসমেটিক',w:'~৯০ গ্রাম',e:7.95,bd:'বাংলাদেশে পাওয়া যায়নি',sale:1500,p:[-712,-562],url:DM+'3160272/balea-gesichtsserum-beauty-longevity'}
+];
+const RANK=[['Balea Schrundensalbe 25% Urea','৳286–436',19],['Balea Hornhaut-Reduziercreme','৳286–436',18],['Balea Fußcreme 10% Urea','৳191–341',17],['sebamed Akut Lotion Urea 10%','৳245–395',15],['GEHWOL med Schrunden-Salbe','৳127–277',15],['GEHWOL med Hornhaut-Creme 18%','৳127–277',14],['Weleda Skin Food','৳149–299',13],['Balea Handcreme Urea','−৳9 থেকে ৳141',13],['alverde Anti-Pickel-SOS-Serum','−৳11 থেকে ৳139',13],['Herbacin Kamille Handcreme','−৳48 থেকে ৳102',12]];
+const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tk=n=>(n<0?'−':'')+'৳'+Math.abs(Math.round(n)).toLocaleString('en-IN');
+const landed=x=>{const w=parseFloat(x.w.replace(/[^\d০-৯.]/g,'').replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d)))/1000;return (x.e*140+w*700)*1.01*1.61};
+const profit=x=>{const[a,b]=x.p;const cls=b<0?'neg':a<0?'mid':'pos';const txt=b<0?'লোকসান: '+tk(a)+' থেকে '+tk(b):a<0?'শুধু বান্ডেলে লাভ: '+tk(a)+' থেকে '+tk(b):'লাভ: '+tk(a)+' (একক) থেকে '+tk(b)+' (বান্ডেল)';return `<div class="profit ${cls}">${esc(txt)}</div>`};
+const card=x=>`<article class="card"><div class="ph"><img loading="lazy" src="images/${esc(x.img)}.jpg" alt="${esc(x.n)}"></div><div class="body">
+<span class="cat">${esc(CATS[x.c])}</span><h3>${esc(x.n)}, ${esc(x.s)}</h3>
+<div class="badges">${x.m?'<span class="b ok">জার্মানিতে তৈরি নিশ্চিত</span>':'<span class="b warn">তৈরির দেশ নিশ্চিত নয়</span>'}<span class="b n">${esc(x.t)}</span></div>
+${x.mn?`<p class="note">${esc(x.mn)}${x.m?'':'। প্যাকের "Made in" লাইন দেখুন'}</p>`:''}
+<dl><dt>সমস্যা</dt><dd>${esc(x.pr)}</dd><dt>উপাদান</dt><dd>${esc(x.i)}</dd><dt>ব্যবহার</dt><dd>${esc(x.u)}</dd><dt>ওজন</dt><dd>${esc(x.w)}</dd><dt>বাংলাদেশে</dt><dd>${esc(x.bd)}</dd></dl>
+<div class="money"><div>জার্মানিতে<b>€${x.e.toFixed(2)} = ${tk(x.e*140)}</b></div><div>দেশে আনার খরচ<b>~${tk(landed(x))}</b></div><div>প্রস্তাবিত দাম<b>${tk(x.sale)}</b></div><div>সাইজ<b>${esc(x.s)}</b></div></div>
+${profit(x)}${x.x?`<p class="note">${esc(x.x)}</p>`:''}
+<a class="src" href="${esc(x.url)}" target="_blank" rel="noopener">জার্মান দোকানের পেজ দেখুন</a></div></article>`;
+const grid=document.getElementById('grid'),fl=document.getElementById('filters');
+const keys=Object.keys(CATS).filter(k=>k==='all'||P.some(x=>x.c===k));
+fl.innerHTML=keys.map(k=>`<button type="button" data-k="${k}" aria-pressed="${k==='all'}">${esc(CATS[k])} (${bn(k==='all'?P.length:P.filter(x=>x.c===k).length)})</button>`).join('');
+const show=k=>{grid.innerHTML=P.filter(x=>k==='all'||x.c===k).map(card).join('');fl.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))};
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
+show('all');
+document.getElementById('rank').innerHTML=RANK.map((r,i)=>`<div class="rrow"><span class="no">${bn(i+1)}</span><div class="rname">${esc(r[0])}<small>লাভ/পিস ${esc(r[1])}</small><div class="bar" role="img" aria-label="স্কোর ${r[2]}/20"><i style="width:${r[2]/20*100}%"></i></div></div><span class="score">${bn(r[2])}/${bn(20)}</span></div>`).join('');
+}
+</script>
+</body>
+</html>
