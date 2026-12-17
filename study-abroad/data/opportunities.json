@@ -192,6 +192,22 @@
   "verified": true
  },
  {
+  "id": "it-unimc-ife",
+  "country": "Italy",
+  "deadline": "2027-01-12",
+  "deadlineNote": "Course page lists a non-EU orientation interview on 12 Jan 2027, 17:00 (Teams), marked 'Strict deadline for non-EU international students'. Graduates below 95/110 (likely you at 3.21/4) are invited to the interview, so submit the pre-evaluation on apply.unimc.it well before it. Next interview 1 Feb 2027 is not marked for non-EU.",
+  "eligibility": "Bachelor's with at least 36 ECTS in business, economics, law and maths/statistics (6 each). English B2: an IELTS-type certificate OR a bachelor's taught in English confirmed by your university (NSU MOI letter works). Non-EU: pre-evaluation online, then pre-admission letter and Universitaly/visa.",
+  "field": "Finance, international economics",
+  "fit": "high",
+  "funding": "Very low fees for students from developing countries (about €156/yr reported for 2025/26, unverified); UniMC's own call gave 20 scholarships for 2026/27 (about €8,000 + fee exemption in earlier calls); the IFE programme is one of the three UniMC Master's eligible for Invest Your Talent in Italy (€10,800/yr).",
+  "kind": "program",
+  "link": "https://corsi.unimc.it/en/ife/how-to-enrol",
+  "name": "Macerata MSc International Finance and Economics (Finanza e Mercati, IFE curriculum)",
+  "notes": "Read the official how-to-enrol page and UniMC's international scholarships page (https://www.unimc.it/en/international/scholarships-for-international-students) on 2026-12-17. MOI-friendly. 2-year English-taught LM-16. Fee figure and scholarship amount come from earlier calls; the 2027/28 UniMC scholarship call is not out (last one closed 24 Apr 2026). Ask ife@unimc.it whether the pre-evaluation must be in before 12 Jan.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "emjm-glocal",
   "country": "EU (UK / Spain / Netherlands …)",
   "deadline": "2027-01-14",
@@ -1292,6 +1308,22 @@
   "link": "https://apply.unive.it/courses/course/262",
   "name": "Ca' Foscari Venice – MA Economics, Finance and Sustainability",
   "notes": "Official apply.unive.it page read 2026-11-14. English-taught, open admission (no fixed cap). Your 3.21/4 is about 80%, so you pass the 70% bar but likely miss the 85% needed for the €10,000 Honours Scholarship; rely on the Veneto ESU/DSU grant instead. Visa route needs Universitaly pre-enrolment (2026/27 cut-off was 30 Sep).",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "it-univpm-dsfe",
+  "country": "Italy",
+  "deadline": null,
+  "deadlineNote": "UNIVPM posted on 3 Dec 2026 that pre-evaluation for 2027/28 'starts soon'. Last cycle's 1st call ran 16 Dec 2025 – 30 Jan 2026 and the 2nd call 1 Mar – 30 Apr 2026, so expect a window opening around now.",
+  "eligibility": "Entirely English-taught, free access (no quota), open to non-EU visa applicants. English B2; accepted proofs differ by course, so check whether an MOI letter is accepted. Max 2 applications per student.",
+  "field": "Data science, finance, economics",
+  "fit": "medium",
+  "funding": "Public university fees (income-based); €10 application fee; university scholarships mentioned but amounts not published; regional DSU (ERDIS Marche) applies.",
+  "kind": "program",
+  "link": "https://www.international.univpm.it/",
+  "name": "Ancona (UNIVPM) MSc Data Science for Finance and Economics",
+  "notes": "Read UNIVPM's official admission guidelines for 2026/27 (May 2026 PDF) and the international site on 2026-12-17. A finance + data option for a BBA Finance graduate; ask whether a quantitative background in your transcript is enough and whether the NSU English-medium letter counts as B2.",
   "status": "to-check",
   "verified": true
  },

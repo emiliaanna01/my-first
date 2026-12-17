@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "Milano-Bicocca International Economics closes 22 Dec (6 days): apply with the NSU English-medium (MOI) letter.",
-    "Pavia MSc Finance opens 12 Jan and closes 20 Jan 2027 for non-EU applicants, and your English-taught degree counts as English proof; Bergamo (15 Jan) and Cattolica Round 1 (20 Jan) fall in the same week.",
-    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET, with 2 choices: pick from Corvinus Finance, Business Informatics or Accounting and Auditing (no IELTS), BME, Debrecen, Szeged or Sopron, and watch shed.gov.bd for the Ministry's nomination notice.",
-    "Enter your IELTS band in the tracker when it arrives (around 18 Dec): GrEnFIn (7 Jan), GLOCAL (14 Jan) and Cattolica (20 Jan) need the certificate."
+    "Milano-Bicocca International Economics closes 22 Dec (5 days): apply with the NSU English-medium (MOI) letter.",
+    "Macerata International Finance and Economics: send the pre-evaluation on apply.unimc.it now; the last non-EU interview is 12 Jan 2027 and your English-taught degree counts as B2.",
+    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET, with 2 choices (Corvinus Finance or Business Informatics, BME Finance, Debrecen): watch shed.gov.bd for the Ministry's nomination notice.",
+    "Pavia MSc Finance non-EU window 12–20 Jan, Bergamo 15 Jan, Cattolica Round 1 20 Jan; enter your IELTS band in the tracker when it arrives (around 18 Dec)."
    ]
   },
   "sch": {
@@ -241,8 +241,8 @@
     }
    ],
    "next": [
-    "Fix your 3 Erasmus Mundus choices today (15 Dec target slipped): EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
-    "Then tailor the GLOCAL SOP (14 Jan) and fill GrEnFIn's Studenti Online form, which needs your IELTS certificate by 7 Jan.",
+    "Fix your 3 Erasmus Mundus choices today (16 Dec target slipped): EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
+    "Today: draft the GrEnFIn SOP; its Studenti Online form needs your IELTS certificate by 7 Jan.",
     "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May)."
    ]
@@ -1330,6 +1330,30 @@
    "factor": "admission",
    "link": "https://apply.unipv.eu/en_GB/courses/course/163-masters-degree-finance",
    "verified": true
+  },
+  {
+   "id": "it-unimc-ife-moi",
+   "date": "2026-12-17",
+   "added": "2026-12-17",
+   "country": "it",
+   "title": "Macerata International Finance and Economics accepts an English-taught degree",
+   "detail": "The English-taught LM-16 at Macerata takes a bachelor's taught in English as B2 proof and is one of UniMC's Invest Your Talent programmes. Its last interview slot marked for non-EU applicants is 12 Jan 2027.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://corsi.unimc.it/en/ife/how-to-enrol",
+   "verified": true
+  },
+  {
+   "id": "de-dhaka-page-3dec",
+   "date": "2026-12-03",
+   "added": "2026-12-17",
+   "country": "de",
+   "title": "German embassy (3 Dec): old list ends with December slots, still no wait forecast",
+   "detail": "The updated study-visa page says the last old-list appointments were in December 2026, everyone else registers on the Consular Services Portal, and processing takes at least about 4 weeks once a file is taken up. Self-funded waits remain unpredictable, so Germany stays blocked for a self-funded start.",
+   "impact": "watch",
+   "factor": "visa",
+   "link": "https://dhaka.diplo.de/bd-en/service/2685884-2685884",
+   "verified": true
   }
  ],
  "picks": [
@@ -2163,6 +2187,32 @@
    "fit": "medium",
    "why": "A good economics-and-finance fit for your BBA, but it asks for excellent grades and only makes sense with a German or EU award that skips the Dhaka visa queue.",
    "link": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/economics-and-finance-master/",
+   "verified": true
+  },
+  {
+   "id": "it-unimc-ife",
+   "name": "Macerata MSc International Finance and Economics",
+   "country": "it",
+   "kind": "program",
+   "funding": "Low fees; UniMC scholarships and Invest Your Talent eligible",
+   "deadline": "2027-01-12",
+   "added": "2026-12-17",
+   "fit": "high",
+   "why": "English-taught finance Master's that accepts your NSU English-medium letter instead of IELTS, with a non-EU interview on 12 Jan 2027.",
+   "link": "https://corsi.unimc.it/en/ife/how-to-enrol",
+   "verified": true
+  },
+  {
+   "id": "it-univpm-dsfe",
+   "name": "Ancona (UNIVPM) MSc Data Science for Finance and Economics",
+   "country": "it",
+   "kind": "program",
+   "funding": "Public fees, regional DSU; €10 application",
+   "deadline": null,
+   "added": "2026-12-17",
+   "fit": "medium",
+   "why": "Free-access English Master's joining finance and data; 2027/28 pre-evaluation is about to open.",
+   "link": "https://www.international.univpm.it/",
    "verified": true
   }
  ]
