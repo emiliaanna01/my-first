@@ -448,6 +448,22 @@
   "verified": true
  },
  {
+  "id": "it-brescia-lmint",
+  "country": "Italy",
+  "deadline": "2027-02-01",
+  "deadlineNote": "2027/28 call published Dec 2026: apply by 1 Feb 2027, 12:00 Italian time, on PICA (pica.cineca.it/unibs/ammissionelaurea2027). One programme and one scholarship type per application; rankings by 15 Apr 2027; an admission interview is required for Analytics and Data Science.",
+  "eligibility": "Non-EU citizen and resident, 3-year+ non-EU bachelor's, final grade at least 80/100 or GPA 3.2/4, age 30 or under, English B2 OR an undergraduate degree taught in English (MOI accepted). €20 fee. 8 group-A awards; max 1 for International Business, 2 for Analytics & Data Science.",
+  "field": "Management / Business Analytics",
+  "fit": "high",
+  "funding": "LMINT €8,000/year value: €6,560 cash + tuition exemption (except ~€146 regional tax/stamp), free double room in university residence, reduced-price meals and transport, €500 health cover; renewable for year 2. 13 LMINT + 3 STAR awards.",
+  "kind": "scholarship",
+  "link": "https://www.unibs.it/sites/default/files/2026-12/Bando%20borse%20LMINT%20e%20STAR%20LM_def.pdf",
+  "name": "University of Brescia: LMINT scholarship for English-taught Master's (Management – International Business; Analytics and Data Science for Economics and Management)",
+  "notes": "Read the official 2027/28 call PDF on 18 Dec 2026. Same rules as last year: non-EU citizen and resident, age 30 or under, final grade 80/100 or GPA 3.2/4 (your 3.21 just clears it), English B2 OR an undergraduate degree taught in English (NSU MOI letter works). €20 fee. Per programme: Management–International Business max 1 ordinary + 1 network award; Management–Green Economy and Sustainability (new) 1 + 1; Analytics and Data Science for Economics and Management 2 + 1. Network awards favour Asea-Uninet/UNIMED universities, which NSU likely isn't. Very few awards, so treat it as a bonus.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "de-business-analytics",
   "country": "Germany",
   "deadline": "2027-02-15",
@@ -524,6 +540,22 @@
   "link": "https://apply.unipd.it/courses/course/223-accounting-finance-business-consulting",
   "name": "University of Padua: MSc Accounting, Finance & Business Consulting",
   "notes": "Re-read on the official apply.unipd.it page 2026-12-01: Call Two runs 1 Dec 2026 – 1 Mar 2027, closing 23:59:59 CET; fee €60; tuition €2,950/year; English B2, C1 a plus. Read on the official apply.unipd.it page 2026-11-11. Same call dates and fee apply to Padua's MSc Computational Finance (needs maths, probability and statistics): https://apply.unipd.it/courses/course/219-computational-finance . The excellence scholarships go mainly to Call One applicants, so Call Two (after your 5 Dec IELTS) is the realistic route but with lower scholarship odds. Ask the admissions office whether a degree taught in English replaces the certificate.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "it-padova-applied-econ",
+  "country": "Italy",
+  "deadline": "2027-03-01",
+  "deadlineNote": "Call Two for 2027/28 runs 1 Dec 2026 – 1 Mar 2027, 23:59 CET (non-EU applicants abroad). Call Three (Apr–Jun) is only for EU / Italy residents. Starts 1 Oct 2027. €60 application fee, one application per year.",
+  "eligibility": "3-year bachelor's in Economics or a closely related field 'with a major focus on Economics', strong economics, econometrics and maths; accounting viewed favourably. English B2 (C1 preferred); the page doesn't say whether an English-medium (MOI) letter counts. GRE/GMAT not mandatory but 'strongly encouraged'.",
+  "field": "Economics / Econometrics",
+  "fit": "medium",
+  "funding": "Tuition €2,950/year; English-taught Padua degrees are considered automatically for the Padua International Excellence Scholarship (€8,000/yr + fee waiver, mainly Call One applicants)",
+  "kind": "program",
+  "link": "https://apply.unipd.it/courses/course/222-applied-economics",
+  "name": "University of Padua: MSc Applied Economics (English)",
+  "notes": "Read the official apply.unipd.it page on 18 Dec 2026. Your BBA Finance may be judged light on economics/econometrics, so map your NSU economics, statistics and maths courses before paying the €60. Padua's other English Master's (Accounting, Finance & Business Consulting) is already in your tracker with the same 1 Mar deadline; you can apply to only one.",
   "status": "to-check",
   "verified": true
  },
@@ -928,6 +960,22 @@
   "verified": true
  },
  {
+  "id": "fr-tsm-m1-finance",
+  "country": "France",
+  "deadline": null,
+  "deadlineNote": "Applications for 2027/28 opened in December 2026 on TSM's eCandidatures platform, which is closed 19 Dec 2026 – 3 Jan 2027. As a Bangladeshi applicant you also go through Études en France (Master's file due 15 Jan 2027). Mandatory admission tests apply.",
+  "eligibility": "Bachelor's (3 years of higher education); pre-experience programme; 24% admission rate. English B2; the university's English-taught page mentions an exemption for some applicants with two years of full-time study in English, so ask whether NSU's MOI letter qualifies.",
+  "field": "Finance",
+  "fit": "medium",
+  "funding": "Public university; non-EU fees not stated on the page (French state rate is about €3,950/yr unless exempted)",
+  "kind": "program",
+  "link": "https://tsm-education.fr/en/programmes/masters/finance/track-finance-m1",
+  "name": "Toulouse School of Management (Univ. Toulouse Capitole): Master 1 Finance, 100% English",
+  "notes": "Read the official TSM page on 18 Dec 2026. Its claim: the only French public-university finance master in the FT 2026 ranking. TSM's Eiffel internal deadline (16 Nov) has passed, so this would be self-funded. Ask applications.master1finance@tsm-education.fr about non-EU fees, the MOI exemption and the Études en France link before 15 Jan.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "fr-ujm-eds",
   "country": "France",
   "deadline": null,
@@ -1036,22 +1084,6 @@
   "link": "https://apply.stipendiumhungaricum.hu/courses/course/1560",
   "name": "University of Szeged: MA International Economy and Business",
   "notes": "Read on the official Stipendium Hungaricum portal 2026-11-19. 4 semesters, 120 ECTS, in English; courses include international economics, finance and accounting. A backup SH choice behind Corvinus MSc Finance and Debrecen IEB; needs your IELTS result, unlike Debrecen.",
-  "status": "to-check",
-  "verified": true
- },
- {
-  "id": "it-brescia-lmint",
-  "country": "Italy",
-  "deadline": null,
-  "deadlineNote": "2027/28 call not published yet. The 2026/27 call was published 30 Jan 2026 and closed 15 Mar 2026 at 12:00 Italian time (non-EU pre-assessment round); expect similar dates.",
-  "eligibility": "Non-EU citizen and resident, 3-year+ non-EU bachelor's, final grade at least 80/100 or GPA 3.2/4, age 30 or under, English B2 OR an undergraduate degree taught in English (MOI accepted). €20 fee. 8 group-A awards; max 1 for International Business, 2 for Analytics & Data Science.",
-  "field": "Management / Business Analytics",
-  "fit": "high",
-  "funding": "€5,060/year + tuition exemption (except ~€156 regional tax), free double room in university residence, subsidised meals, €500 health cover; renewable for year 2",
-  "kind": "scholarship",
-  "link": "https://www.unibs.it/en/university/work-us/calls-and-notices/scholarships-applicants-non-eu-countries-star-lmint-ay-20262027",
-  "name": "University of Brescia: LMINT scholarship for English-taught Master's (Management – International Business; Analytics and Data Science for Economics and Management)",
-  "notes": "Read the official 2026/27 call PDF on 26 Nov 2026. Your CGPA 3.21 just clears the 3.2 cut-off, and NSU's English-medium letter can replace IELTS. Only one programme and one scholarship per application; you also map your NSU courses to required subject areas. Very few awards per programme, so it's a bonus, not a plan A.",
   "status": "to-check",
   "verified": true
  },

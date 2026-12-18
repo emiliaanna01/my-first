@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "Milano-Bicocca International Economics closes 22 Dec (5 days): apply with the NSU English-medium (MOI) letter.",
-    "Macerata International Finance and Economics: send the pre-evaluation on apply.unimc.it now; the last non-EU interview is 12 Jan 2027 and your English-taught degree counts as B2.",
-    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET, with 2 choices (Corvinus Finance or Business Informatics, BME Finance, Debrecen): watch shed.gov.bd for the Ministry's nomination notice.",
-    "Pavia MSc Finance non-EU window 12–20 Jan, Bergamo 15 Jan, Cattolica Round 1 20 Jan; enter your IELTS band in the tracker when it arrives (around 18 Dec)."
+    "Today: enter your IELTS band in the tracker as soon as it arrives; GrEnFIn, Bocconi and most Erasmus forms need the certificate.",
+    "Milano-Bicocca International Economics closes 22 Dec (4 days): apply with the NSU English-medium (MOI) letter.",
+    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET (2 choices: Corvinus Finance, BME Finance, Debrecen); Macerata's last non-EU interview is 12 Jan; Pavia 12–20 Jan, Bergamo 15 Jan, Cattolica 20 Jan.",
+    "Brescia LMINT scholarship (€8,000/yr, MOI accepted, GPA 3.2 cut-off) closes 1 Feb 2027, 12:00 CET on PICA; Padua Call Two closes 1 Mar."
    ]
   },
   "sch": {
@@ -241,9 +241,9 @@
     }
    ],
    "next": [
-    "Fix your 3 Erasmus Mundus choices today (16 Dec target slipped): EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
-    "Today: draft the GrEnFIn SOP; its Studenti Online form needs your IELTS certificate by 7 Jan.",
-    "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
+    "Fix your 3 Erasmus Mundus choices this weekend: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
+    "Tomorrow: fill the GrEnFIn form on Bologna's Studenti Online and save a draft; upload IELTS once you have it (deadline 7 Jan).",
+    "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE, TSM M1 Finance); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May)."
    ]
   },
@@ -1354,6 +1354,42 @@
    "factor": "visa",
    "link": "https://dhaka.diplo.de/bd-en/service/2685884-2685884",
    "verified": true
+  },
+  {
+   "id": "it-brescia-lmint-2027-call",
+   "date": "2026-12-01",
+   "added": "2026-12-18",
+   "country": "it",
+   "title": "Brescia LMINT 2027/28: €8,000/yr award, MOI accepted, apply by 1 Feb 2027",
+   "detail": "The official call offers 13 LMINT awards (€6,560 cash, fee waiver, free dorm room, €500 health) for English-taught Management and Analytics & Data Science Master's. GPA 3.2/4 cut-off (you have 3.21); an English-taught degree replaces IELTS.",
+   "impact": "up",
+   "factor": "funding",
+   "link": "https://www.unibs.it/sites/default/files/2026-12/Bando%20borse%20LMINT%20e%20STAR%20LM_def.pdf",
+   "verified": true
+  },
+  {
+   "id": "it-padova-applied-econ-1mar",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "country": "it",
+   "title": "Padua MSc Applied Economics: Call Two open until 1 Mar 2027",
+   "detail": "English-taught, €2,950/yr, €60 fee, B2 English. It asks for an economics-focused bachelor's, so a BBA Finance is a stretch; compare it with Padua's Accounting, Finance & Business Consulting.",
+   "impact": "watch",
+   "factor": "programmes",
+   "link": "https://apply.unipd.it/courses/course/222-applied-economics",
+   "verified": true
+  },
+  {
+   "id": "fr-tsm-m1-finance-open",
+   "date": "2026-12-18",
+   "added": "2026-12-18",
+   "country": "fr",
+   "title": "Toulouse School of Management M1 Finance (English) opens 2027/28 applications",
+   "detail": "Applications opened in December 2026; the eCandidatures platform is closed 19 Dec – 3 Jan. Admission rate 24%, mandatory tests; Bangladeshi applicants also need an Études en France file by 15 Jan.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://tsm-education.fr/en/programmes/masters/finance/track-finance-m1",
+   "verified": true
   }
  ],
  "picks": [
@@ -1814,15 +1850,15 @@
   },
   {
    "id": "it-brescia-lmint",
-   "name": "Brescia LMINT scholarship (Management – International Business / Analytics & Data Science)",
+   "name": "Brescia LMINT scholarship (Management – International Business / Green Economy; Analytics & Data Science)",
    "country": "it",
    "kind": "scholarship",
-   "funding": "€5,060/yr + tuition exemption + free dorm room + €500 health cover",
-   "deadline": null,
+   "funding": "€8,000/yr value: €6,560 cash + tuition exemption + free dorm room + €500 health cover",
+   "deadline": "2027-02-01",
    "added": "2026-11-26",
    "fit": "high",
    "why": "Your 3.21 CGPA clears its 3.2 cut-off and NSU's English-medium letter replaces IELTS; only 1–2 awards per programme, so treat it as a bonus.",
-   "link": "https://www.unibs.it/en/university/work-us/calls-and-notices/scholarships-applicants-non-eu-countries-star-lmint-ay-20262027",
+   "link": "https://www.unibs.it/sites/default/files/2026-12/Bando%20borse%20LMINT%20e%20STAR%20LM_def.pdf",
    "verified": true
   },
   {
@@ -2213,6 +2249,32 @@
    "fit": "medium",
    "why": "Free-access English Master's joining finance and data; 2027/28 pre-evaluation is about to open.",
    "link": "https://www.international.univpm.it/",
+   "verified": true
+  },
+  {
+   "id": "it-padova-applied-econ",
+   "name": "University of Padua: MSc Applied Economics (English)",
+   "country": "it",
+   "kind": "program",
+   "funding": "€2,950/yr; automatic Padua excellence scholarship consideration",
+   "deadline": "2027-03-01",
+   "added": "2026-12-18",
+   "fit": "medium",
+   "why": "Cheap English-taught Padua option open until 1 Mar, but it wants a strong economics/econometrics base, so check your NSU courses first.",
+   "link": "https://apply.unipd.it/courses/course/222-applied-economics",
+   "verified": true
+  },
+  {
+   "id": "fr-tsm-m1-finance",
+   "name": "Toulouse School of Management: Master 1 Finance (100% English)",
+   "country": "fr",
+   "kind": "program",
+   "funding": "Public university fees (about €3,950/yr state rate; not stated on page)",
+   "deadline": null,
+   "added": "2026-12-18",
+   "fit": "medium",
+   "why": "A ranked public-university finance master in English that takes BBA graduates; selective (24%), and ask whether your MOI letter waives the English test.",
+   "link": "https://tsm-education.fr/en/programmes/masters/finance/track-finance-m1",
    "verified": true
   }
  ]
