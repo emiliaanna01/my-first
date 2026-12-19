@@ -128,6 +128,22 @@
   "verified": true
  },
  {
+  "id": "it-univpm-dsfe",
+  "country": "Italy",
+  "deadline": "2026-12-22",
+  "deadlineNote": "UNIVPM's official 2027/28 pre-evaluation calendar: 1st call 3–22 Dec 2026, 2nd call 12 Feb – 12 Mar 2027, 3rd call 12 Apr – 17 May 2027. All three are open to non-EU visa applicants for every programme. Max 2 programmes per student.",
+  "eligibility": "Entirely English-taught, free access (no quota), open to non-EU visa applicants. English B2; accepted proofs differ by course, so check whether an MOI letter is accepted. Max 2 applications per student.",
+  "field": "Data science, finance, economics",
+  "fit": "medium",
+  "funding": "Public university fees (income-based); €10 application fee; university scholarships mentioned but amounts not published; regional DSU (ERDIS Marche) applies.",
+  "kind": "program",
+  "link": "https://www.international.univpm.it/",
+  "name": "Ancona (UNIVPM) MSc Data Science for Finance and Economics",
+  "notes": "Read UNIVPM's official admission guidelines for 2026/27 (May 2026 PDF) and the international site on 2026-12-17. Checked 2026-12-19 on https://www.international.univpm.it/?p=1689: the 2027/28 pre-evaluation calendar is published (1st call closes 22 Dec 2026; if you miss it, the 2nd call runs 12 Feb – 12 Mar 2027). A finance + data option for a BBA Finance graduate; ask whether a quantitative background in your transcript is enough and whether the NSU English-medium letter counts as B2.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "emjm-emle",
   "country": "EU (Germany / Italy / Netherlands and partners)",
   "deadline": "2026-12-31",
@@ -1340,22 +1356,6 @@
   "link": "https://apply.unive.it/courses/course/262",
   "name": "Ca' Foscari Venice – MA Economics, Finance and Sustainability",
   "notes": "Official apply.unive.it page read 2026-11-14. English-taught, open admission (no fixed cap). Your 3.21/4 is about 80%, so you pass the 70% bar but likely miss the 85% needed for the €10,000 Honours Scholarship; rely on the Veneto ESU/DSU grant instead. Visa route needs Universitaly pre-enrolment (2026/27 cut-off was 30 Sep).",
-  "status": "to-check",
-  "verified": true
- },
- {
-  "id": "it-univpm-dsfe",
-  "country": "Italy",
-  "deadline": null,
-  "deadlineNote": "UNIVPM posted on 3 Dec 2026 that pre-evaluation for 2027/28 'starts soon'. Last cycle's 1st call ran 16 Dec 2025 – 30 Jan 2026 and the 2nd call 1 Mar – 30 Apr 2026, so expect a window opening around now.",
-  "eligibility": "Entirely English-taught, free access (no quota), open to non-EU visa applicants. English B2; accepted proofs differ by course, so check whether an MOI letter is accepted. Max 2 applications per student.",
-  "field": "Data science, finance, economics",
-  "fit": "medium",
-  "funding": "Public university fees (income-based); €10 application fee; university scholarships mentioned but amounts not published; regional DSU (ERDIS Marche) applies.",
-  "kind": "program",
-  "link": "https://www.international.univpm.it/",
-  "name": "Ancona (UNIVPM) MSc Data Science for Finance and Economics",
-  "notes": "Read UNIVPM's official admission guidelines for 2026/27 (May 2026 PDF) and the international site on 2026-12-17. A finance + data option for a BBA Finance graduate; ask whether a quantitative background in your transcript is enough and whether the NSU English-medium letter counts as B2.",
   "status": "to-check",
   "verified": true
  },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "countries": [
   {
    "id": "de",
@@ -212,8 +212,8 @@
     }
    ],
    "next": [
-    "Today: enter your IELTS band in the tracker as soon as it arrives; GrEnFIn, Bocconi and most Erasmus forms need the certificate.",
-    "Milano-Bicocca International Economics closes 22 Dec (4 days): apply with the NSU English-medium (MOI) letter.",
+    "By Tue 22 Dec: Ancona (UNIVPM) 1st pre-evaluation call (Data Science for Finance and Economics; 2nd call 12 Feb – 12 Mar) and Milano-Bicocca International Economics, both with your NSU English-medium (MOI) letter.",
+    "Enter your IELTS band in the tracker as soon as you have it; GrEnFIn, Bocconi and most Erasmus forms need the certificate.",
     "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET (2 choices: Corvinus Finance, BME Finance, Debrecen); Macerata's last non-EU interview is 12 Jan; Pavia 12–20 Jan, Bergamo 15 Jan, Cattolica 20 Jan.",
     "Brescia LMINT scholarship (€8,000/yr, MOI accepted, GPA 3.2 cut-off) closes 1 Feb 2027, 12:00 CET on PICA; Padua Call Two closes 1 Mar."
    ]
@@ -241,8 +241,8 @@
     }
    ],
    "next": [
-    "Fix your 3 Erasmus Mundus choices this weekend: EMLE 31 Dec, GrEnFIn 7 Jan, DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
-    "Tomorrow: fill the GrEnFIn form on Bologna's Studenti Online and save a draft; upload IELTS once you have it (deadline 7 Jan).",
+    "Today: fill the GrEnFIn form on Bologna's Studenti Online and save a draft (deadline 7 Jan); EMLE closes 31 Dec.",
+    "Fix your 3 Erasmus Mundus choices: DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE, TSM M1 Finance); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May)."
    ]
@@ -1390,6 +1390,18 @@
    "factor": "programmes",
    "link": "https://tsm-education.fr/en/programmes/masters/finance/track-finance-m1",
    "verified": true
+  },
+  {
+   "id": "it-univpm-2027-calls",
+   "date": "2026-12-19",
+   "added": "2026-12-19",
+   "country": "it",
+   "title": "Ancona (UNIVPM) 2027/28 pre-evaluation: 1st call closes 22 Dec, next 12 Feb – 12 Mar",
+   "detail": "UNIVPM's official calendar lists three calls open to non-EU visa applicants for all programmes: 3–22 Dec 2026, 12 Feb – 12 Mar 2027 and 12 Apr – 17 May 2027, max 2 programmes. That gives Data Science for Finance and Economics a firm date and a fallback window.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://www.international.univpm.it/?p=1689",
+   "verified": true
   }
  ],
  "picks": [
@@ -1807,19 +1819,6 @@
    "fit": "low",
    "why": "Economics-heavy and needs 60 ECTS of economics plus IELTS 6.5 by 15 Jan, so only worth an EM slot if your NSU economics credits add up.",
    "link": "https://m3ep.eu/admission-scholarships/",
-   "verified": true
-  },
-  {
-   "id": "fr-um-eiffel",
-   "name": "Eiffel via Université de Montpellier (internal call)",
-   "country": "fr",
-   "kind": "scholarship",
-   "funding": "Eiffel ~€1,200/month + fees waived",
-   "deadline": "2026-12-11",
-   "added": "2026-11-25",
-   "fit": "medium",
-   "why": "Latest Eiffel door still open if Paris-Saclay and Bourgogne Europe don't work, but you need a programme director to back you.",
-   "link": "https://www.umontpellier.fr/en/international/etudier-a-letranger/financements-de-projets",
    "verified": true
   },
   {
@@ -2244,7 +2243,7 @@
    "country": "it",
    "kind": "program",
    "funding": "Public fees, regional DSU; €10 application",
-   "deadline": null,
+   "deadline": "2026-12-22",
    "added": "2026-12-17",
    "fit": "medium",
    "why": "Free-access English Master's joining finance and data; 2027/28 pre-evaluation is about to open.",
