@@ -407,6 +407,57 @@ for label, (r_, fmt) in ratio_rows.items():
     ch.add_chart(chart, f"{get_column_letter(col)}{rowpos}")
     i += 1
 
+# ------------------------------------------------------------ CAMELS sheet
+cm = wb.create_sheet("CAMELS")
+title(cm, "Dhaka Bank PLC — Indicative CAMELS Assessment (Bank Solo)",
+      "One public indicator per component. Official Bangladesh Bank CAMELS ratings are confidential; "
+      "ratings here are our indicative judgement (1 = strong, 5 = unsatisfactory).")
+header(cm, 3, [("A", "Component / indicator")] + [(c, str(y)) for c, y in zip(YC, YEARS)]
+       + [("G", "Indicative rating"), ("H", "Formula / source")])
+CAMELS = [
+    (4, "C – Capital: Equity ÷ Total assets", "=Data!{c}7/Data!{c}5", PCT, 3, "Data: Equity ÷ Total assets"),
+    (5, "A – Asset quality: NPL ratio", [0.0332, 0.0508, 0.0488, 0.0533, 0.0377], PCT, 2,
+     "AR 2025 'Five Years' Financial Progress': NPL to total loans and advances"),
+    (6, "M – Management: Cost-to-income ratio", "=Data!{c}41/(Data!{c}10+Data!{c}11)", PCT, 2,
+     "Operating expenses ÷ (Net interest income + Non-interest income)"),
+    (7, "E – Earnings: Return on assets", "=Ratios!{r}9", PCT, 3, "Ratios sheet: ROA"),
+    (8, "L – Liquidity: (Cash & dues + Govt securities) ÷ Total assets", "=(Data!{c}22+Data!{c}24)/Data!{c}5", PCT, 2,
+     "Data: liquid assets ÷ Total assets"),
+    (9, "S – Sensitivity to market risk: Net interest margin", "=Ratios!{r}10", PCT, 3,
+     "Ratios sheet: NIM (swings with interest rates); see also interest coverage"),
+]
+for r_, label, vals, fmt, rating, src in CAMELS:
+    cm[f"A{r_}"] = label
+    cm[f"A{r_}"].font = BLACK
+    for i, (c, rc) in enumerate(zip(YC, RC)):
+        cell = cm[f"{c}{r_}"]
+        if isinstance(vals, str):
+            cell.value = vals.format(c=c, r=rc)
+            cell.font = GREEN if vals.startswith("=Ratios!") else BLACK
+        else:
+            cell.value = vals[i]
+            cell.font = BLUE
+        cell.number_format = fmt
+        cell.border = BOX
+    cm[f"G{r_}"] = rating
+    cm[f"G{r_}"].font = BLUE
+    cm[f"G{r_}"].alignment = Alignment(horizontal="center")
+    cm[f"H{r_}"] = src
+    cm[f"H{r_}"].font = Font(name=FONT, size=9, color="595959")
+cm["A10"] = "Composite (average of the six ratings)"
+cm["A10"].font = BOLD
+cm["G10"] = "=AVERAGE(G4:G9)"
+cm["G10"].number_format = "0.0"
+cm["G10"].font = BOLD
+cm["G10"].alignment = Alignment(horizontal="center")
+cm["H10"] = "2.5 rounds conservatively to 3 (Fair). Scale: 1 Strong, 2 Satisfactory, 3 Fair, 4 Marginal, 5 Unsatisfactory."
+cm["H10"].font = Font(name=FONT, size=9, color="595959")
+cm.column_dimensions["A"].width = 52
+for c in YC:
+    cm.column_dimensions[c].width = 11
+cm.column_dimensions["G"].width = 16
+cm.column_dimensions["H"].width = 70
+
 # --------------------------------------------------------- Sources & Notes
 sn = wb.create_sheet("Sources & Notes")
 title(sn, "Sources, Assumptions and Colour Legend")
