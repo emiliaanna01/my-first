@@ -34,7 +34,7 @@ SPEC = {  # name: (fmt, reference value, reference label)
  "Leverage Ratio": ("pct", None, None), "Equity Multiplier": ("x", None, None),
  "Interest Coverage Ratio": ("x", 1.0, "1.0 = interest just covered"),
  "Internal Capital Growth Rate (ICGR)": ("pct", None, None),
- "Asset Utilization Ratio": ("pct", None, None), "Expense Control Efficiency Ratio": ("pct", None, None),
+ "Asset Utilization Ratio": ("pct", None, None), "Pre-tax Profit Margin": ("pct", None, None),
  "Operating Efficiency Ratio": ("pct", None, None), "Tax Management Efficiency Ratio": ("pct", None, None),
  "Employee Productivity Ratio": ("bdt", None, None), "Price-to-Earnings Ratio": ("x", None, None),
  "Market-to-Book Ratio": ("x", 1.0, "1.0 = book value"),

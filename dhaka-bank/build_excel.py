@@ -280,7 +280,7 @@ RATIOS = [
     ("Efficiency Ratios", [
         ("Asset Utilization Ratio", lambda d, r: f"=Data!{d}14/Data!{d}5", PCT,
          "Total operating revenue ÷ Total assets", "Higher"),
-        ("Expense Control Efficiency Ratio", lambda d, r: f"=Data!{d}16/Data!{d}14", PCT,
+        ("Pre-tax Profit Margin", lambda d, r: f"=Data!{d}16/Data!{d}14", PCT,
          "Net operating income (pre-tax profit) ÷ Total operating revenue (note 3)", "Higher"),
         ("Operating Efficiency Ratio", lambda d, r: f"=Data!{d}15/Data!{d}14", PCT,
          "Total operating expense ÷ Total operating revenue", "Lower"),
@@ -343,8 +343,8 @@ rs[f"A{row + 1}"].font = Font(name=FONT, size=9, italic=True, color="595959")
 NOTES_R = [
     "Methodology notes:",
     "1. All ratios use year-end balances, following Rose & Hudgins and the course sample workbook. Averages of opening and closing balances would smooth year-to-year swings; year-end figures are used consistently for all five years.",
-    "2. NIM is net interest income ÷ total assets, as defined by Rose & Hudgins (as are NNIM and Net Operating Margin). Many practitioners divide by average earning assets instead, which gives a higher figure; the trend is the same.",
-    "3. Expense Control Efficiency (Rose & Hudgins) = net operating income ÷ total operating revenue, i.e. the share of revenue left as pre-tax profit after all expenses and provisions (a pre-tax profit margin). Operating Efficiency (total operating expense ÷ revenue) is its complement.",
+    "2. NIM is net interest income ÷ total assets, as in Rose & Hudgins (NNIM and Net Operating Margin use the same base). It is a proxy for the conventional NIM on average earning assets, which gives higher values; the trend is the same.",
+    "3. Pre-tax Profit Margin = net operating income ÷ total operating revenue: the share of revenue left as pre-tax profit after interest, operating expenses and provisions. Rose & Hudgins call this ratio 'expense control efficiency'; it is named by what it measures here. Operating Efficiency (total operating expense ÷ revenue) is its complement.",
     "4. Interest expense is a bank's core funding cost, so interest coverage is close to 1 for most banks. Do not read it as a stand-alone measure of financial strength; interpret it together with NIM, the cost of deposits and the liquidity ratios.",
     "5. EPS: all share increases in 2021–2025 were bonus (stock-dividend) issues, so weighted-average shares under IAS 33 equal year-end shares and the workbook EPS equals the basic EPS each year's audited statements report (check: Data row 56). AR 2025 restates 2024 EPS to Tk 1.18 because the 5% bonus shares for 2024 (issued in 2025) are back-dated: Tk 1.24 ÷ 1.05 = Tk 1.18. The workbook keeps the as-reported basis so that EPS, DPS, P/E (year-end price), payout and retention all use the same share count; restated figures are shown for reference in Data row 52.",
     "6. All figures are bank solo (standalone); consolidated figures are not used anywhere.",
