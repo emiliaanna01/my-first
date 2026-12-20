@@ -337,7 +337,7 @@ page_break_before(E[idx_ref_head])
 ap_intro = E[idx_app_intro]
 ap_intro.remove(ap_intro.find(w("pPr")))
 ap_intro.insert(0, copy.deepcopy(tpl_body.find(w("pPr"))))
-set_text(ap_intro, "An Excel file (Dhaka_Bank_FIN464_Excel.xlsx) is included with this report. It contains the data used in the report, all ratios calculated as live formulas, the indicative CAMELS indicators, and the bank\u2019s solo balance sheets and profit and loss accounts, together with a chart for each ratio. The tables below are taken directly from the Data, Ratios and CAMELS sheets of that file.")
+set_text(ap_intro, "An Excel file (Dhaka_Bank_FIN464_Excel.xlsx) is included with this report. It contains the data used in the report, all ratios calculated as live formulas, and the bank\u2019s solo balance sheets and profit and loss accounts, together with a chart for each ratio. Appendix A and B are taken directly from the Data and Ratios sheets of that file.")
 
 d = xl["Data"]; rs = xl["Ratios"]
 dv = lambda r: [d[f"{c}{r}"].value for c in "BCDEF"]
@@ -413,7 +413,7 @@ for r, label in [(4, "C: Equity / total assets"), (5, "A: NPL ratio"), (6, "M: C
         set_cell(tc, pct(v))
     c_tbl.append(tr)
 src_tpl = E[idx_app_a_tbl + 1]
-c_src = clone_para(src_tpl, "Source: CAMELS sheet of the Excel file. NPL ratio from the Five Years\u2019 Financial Progress table in the 2025 Annual Report; other indicators calculated from the Data and Ratios sheets. Ratings in the CAMELS section are the group\u2019s indicative judgement, not Bangladesh Bank\u2019s official rating.")
+c_src = clone_para(src_tpl, "Source: calculated by the group for this report. NPL ratio from the Five Years\u2019 Financial Progress table in the 2025 Annual Report; the other indicators use figures from the Data and Ratios sheets of the Excel file. Ratings in the CAMELS section are the group\u2019s indicative judgement, not Bangladesh Bank\u2019s official rating.")
 sect = body.find(w("sectPr"))
 for el in (copy.deepcopy(tpl_pagebreak), c_head, c_tbl, c_src):
     sect.addprevious(el)

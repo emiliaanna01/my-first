@@ -10,8 +10,17 @@ os.makedirs(OUT, exist_ok=True)
 plt.rcParams.update({"font.family": "Liberation Serif", "font.size": 10})
 BLUE = "#5B9BD5"
 YEARS = ["2021", "2022", "2023", "2024", "2025"]
-ws = load_workbook(XLSX, data_only=True)["CAMELS"]
-rows = [(ws[f"A{r}"].value, [ws[f"{c}{r}"].value for c in "BCDEF"], ws[f"G{r}"].value) for r in range(4, 10)]
+wb = load_workbook(XLSX, data_only=True)
+d, rt = wb["Data"], wb["Ratios"]
+D = lambda r: [d[f"{c}{r}"].value for c in "BCDEF"]
+NPL = [0.0332, 0.0508, 0.0488, 0.0533, 0.0377]   # AR 2025 Five Years' Financial Progress
+cap = [e / a for e, a in zip(D(7), D(5))]
+cti = [o / (n + x) for o, n, x in zip(D(41), D(10), D(11))]
+roa = [rt.cell(9, c).value for c in range(3, 8)]
+liq = [(c + g) / a for c, g, a in zip(D(22), D(24), D(5))]
+nim = [rt.cell(10, c).value for c in range(3, 8)]
+RATINGS = [3, 2, 2, 3, 2, 3]   # group's indicative judgement (see report, CAMELS section)
+rows = [(n, v, r) for n, v, r in zip("CAMELS", [cap, NPL, cti, roa, liq, nim], RATINGS)]
 titles = ["C: Equity / Total Assets", "A: NPL Ratio (lower is better)", "M: Cost-to-Income (lower is better)",
           "E: Return on Assets", "L: Liquid Assets / Total Assets", "S: Net Interest Margin"]
 

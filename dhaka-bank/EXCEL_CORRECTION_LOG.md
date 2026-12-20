@@ -30,7 +30,7 @@ Notes under the Ratios table explain the year-end basis and the NIM definition. 
   - Tk 1.18 is the 2025 Annual Report restating 2024 for the 5% bonus shares issued in 2025: 1.24 ÷ 1.05 = 1.18.
   - The as-reported basis is kept so that EPS, DPS, P/E (year-end price), payout and retention all use the same share count. Restated values are shown for reference.
 - **Interest Coverage:** the formula is correct. A note now says it is not a stand-alone measure of strength and should be read together with NIM, funding costs and liquidity.
-- **CAMELS:** the six scores (3, 2, 2, 3, 2, 3) and the 2.5 average are verified, and they are unchanged after the ROA and NIM corrections.
+- **CAMELS:** removed from the Excel on request; it appears only in the Word report.
   - New cell: "Overall indicative rating" = `ROUND(2.5)` = **3 (Fair)**.
   - Stated rule: an average halfway between two ratings is rounded to the less favourable one.
   - Disclaimer added: indicative academic assessment, not an official Bangladesh Bank rating. Capital is measured by equity to assets only.
