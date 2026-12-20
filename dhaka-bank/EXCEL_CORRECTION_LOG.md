@@ -1,30 +1,27 @@
 # Correction Log: Dhaka_Bank_FIN464_Excel.xlsx
 
-All sheets, names, layout, charts and screenshots are kept: Data, Ratios, Balance Sheets, Income Statements, Charts, CAMELS, Sources & Notes. No original source figure was changed, and no capital adequacy (CAR, Tier 1/Tier 2, Basel) item was added. Every formula was recalculated: 323 formulas, 0 errors.
+All sheets, names, layout, charts and screenshots are kept: Data, Ratios, Balance Sheets, Income Statements, Charts, CAMELS, Sources & Notes. No original source figure was changed, and no capital adequacy (CAR, Tier 1/Tier 2, Basel) item was added. Every formula was recalculated: 296 formulas, 0 errors.
 
-## 1. Formulas corrected
+## 1. Methodology decision: Rose & Hudgins textbook basis
 
-| Ratio | Before | After | Effect, 2021 → 2025 |
-|---|---|---|---|
-| ROE | Net income ÷ year-end equity | Net income ÷ **average equity** | 10.16% → 11.09% becomes **10.53% → 11.62%** |
-| ROA | Net income ÷ year-end total assets | Net income ÷ **average total assets** | 0.61% → 0.60% becomes **0.65% → 0.61%** |
-| NIM | NII ÷ total assets | NII ÷ **average earning assets** (bank-reported) | 1.35% → 1.33% becomes **1.70% → 1.59%** (peak 2.21% in 2023) |
-| ICGR | (NI − dividend) ÷ year-end equity | **ROE × retention rate** (Rose & Hudgins) | 4.53% → 6.73% becomes **4.69% → 7.05%** |
-| Expense Control Efficiency | NOI ÷ revenue | **Renamed "Pre-tax Profit Margin"**; the formula is correct and unchanged | values unchanged (18.74% → 13.40%) |
+An interim version tried average-balance ROE/ROA, NIM on average earning assets, and renamed Expense Control Efficiency. It was **reverted** so the workbook follows the course textbook, matches the sample workbook, and agrees with the figures in the group's report:
 
-The chart titles update automatically with the new names and values.
+| Ratio | Formula used | 2021 → 2025 |
+|---|---|---|
+| ROE | Net income ÷ year-end equity | 10.16% → 11.09% |
+| ROA | Net income ÷ year-end total assets | 0.61% → 0.60% |
+| NIM | Net interest income ÷ total assets (Rose & Hudgins definition) | 1.35% → 1.33% |
+| ICGR | ROE × retention rate (= (NI − cash dividend) ÷ equity) | 4.53% → 6.73% |
+| Expense Control Efficiency | NOI ÷ total operating revenue (Rose & Hudgins name), with a note saying it is a pre-tax profit margin | 18.74% → 13.40% |
 
-## 2. New data added (all taken from the audited reports, nothing estimated)
+Notes under the Ratios table explain the year-end basis and the NIM definition. They also mention the earning-assets alternative used in practice.
 
-All on the Data sheet:
+## 2. Added (all from the audited reports)
 
 - **Rows 51–52: EPS reference rows.**
   - Row 51 is the basic EPS printed in each year's own P&L: 2.16, 1.75, 1.72, 1.24, 2.54. The old row was labelled "restated" but mixed bases.
   - Row 52 is the restated EPS from the following year's report: 2.16, 1.65, 1.72, 1.18, and blank for 2025.
-- **Row 56: new check.** Calculated EPS − reported EPS = 0 in all five years.
-- **Rows 58–64: average-balance inputs.**
-  - Opening (31 Dec 2020) total assets Tk 295,337,226,676 and equity Tk 18,792,153,885, from the AR 2021 solo comparatives.
-  - Bank-reported earning assets for 2020–2025 (Tk 247,418m to Tk 383,221m), from the five-year summaries.
+- **Row 56: EPS check.** Calculated − reported = 0 in all five years.
 
 ## 3. Reviewed and kept (with documentation)
 
@@ -44,11 +41,11 @@ All on the Data sheet:
 
 ## 4. Limitations that remain
 
-- Liquidity, leverage, equity multiplier, margins and market ratios use year-end balances, the standard course method. Only ROE, ROA and NIM use averages.
-- Earning assets are the bank's own reported totals. The annual reports don't publish a component breakdown, so the figure can't be rebuilt independently. AR 2021 prints the 2020 value as 247,417 and later reports as 247,418; the later figure is used.
+- All ratios use year-end balances, not averages: the course method, applied consistently.
+- NIM uses total assets as in the textbook, so it is lower than an earning-assets NIM would be.
 - 2025 has no restated EPS yet, because the 2026 Annual Report doesn't exist.
 - Bangladesh Bank's official CAMELS ratings are confidential, so the CAMELS ratings are the group's judgement.
 
-## 5. Knock-on effect on the report
+## 5. Effect on the report
 
-The report quotes the old ROE, ROA, NIM and ICGR values, and uses "Expense Control Efficiency" as a heading. Update those figures and the heading in the Word file to match the workbook.
+The ratio values are the same as those quoted in the group's report, so no report figures need to change.

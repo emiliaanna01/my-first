@@ -216,35 +216,6 @@ for row, label, f, note in checks:
     ws[f"G{row}"] = note
     ws[f"G{row}"].font = Font(name=FONT, size=9, color="595959")
 
-ws["A57"] = "Average-balance inputs (for ROE, ROA and NIM)"
-ws["A57"].font = BOLD
-for col in "ABCDEFG":
-    ws[f"{col}57"].fill = SEC_FILL
-AVG = [
-    (58, "Total Assets — opening (previous year-end)", 295337226676, 5, "2021 opening = 31.12.2020 total assets, AR 2021 solo Balance Sheet comparative"),
-    (59, "Average Total Assets", None, (5, 58), "Formula: (opening + closing) ÷ 2"),
-    (60, "Shareholders' Equity — opening (previous year-end)", 18792153885, 7, "2021 opening = 31.12.2020 equity, AR 2021 solo Balance Sheet comparative"),
-    (61, "Average Shareholders' Equity", None, (7, 60), "Formula: (opening + closing) ÷ 2"),
-    (62, "Earning Assets (bank-reported, year-end)", [283026e6, 292171e6, 313947e6, 360499e6, 383221e6], None,
-     "AR 2025 'Five Years' Financial Progress' (Tk million × 1,000,000)"),
-    (63, "Earning Assets — opening (previous year-end)", 247418e6, 62, "2020 = 247,418 million, AR 2022–2024 five-year tables (AR 2021 prints 247,417)"),
-    (64, "Average Earning Assets", None, (62, 63), "Formula: (opening + closing) ÷ 2"),
-]
-for r_, label, v, link, src in AVG:
-    ws[f"A{r_}"] = label; ws[f"A{r_}"].font = BLACK; ws[f"A{r_}"].border = BOX
-    for i, c in enumerate(YC):
-        cell = ws[f"{c}{r_}"]
-        if isinstance(v, list):
-            cell.value = v[i]; cell.font = BLUE
-        elif isinstance(link, tuple):
-            cell.value = f"=({c}{link[0]}+{c}{link[1]})/2"; cell.font = BLACK
-        elif i == 0:
-            cell.value = v; cell.font = BLUE
-        else:
-            cell.value = f"={YC[i - 1]}{link}"; cell.font = BLACK
-        cell.number_format = BDT; cell.border = BOX
-    ws[f"G{r_}"] = src; ws[f"G{r_}"].font = Font(name=FONT, size=9, color="595959"); ws[f"G{r_}"].border = BOX
-
 ws.column_dimensions["A"].width = 46
 for c in YC:
     ws.column_dimensions[c].width = 19
@@ -271,12 +242,12 @@ RATIOS = [
          "Money market assets ÷ Money market liabilities", "Higher"),
     ]),
     ("Profitability Ratios", [
-        ("Return on Equity (ROE)", lambda d, r: f"=Data!{d}4/Data!{d}61", PCT,
-         "Net income ÷ Average shareholders' equity (opening + closing) ÷ 2", "Higher"),
-        ("Return on Assets (ROA)", lambda d, r: f"=Data!{d}4/Data!{d}59", PCT,
-         "Net income ÷ Average total assets (opening + closing) ÷ 2", "Higher"),
-        ("Net Interest Margin (NIM)", lambda d, r: f"=Data!{d}10/Data!{d}64", PCT,
-         "(Interest income − Interest expense) ÷ Average earning assets (bank-reported)", "Higher"),
+        ("Return on Equity (ROE)", lambda d, r: f"=Data!{d}4/Data!{d}7", PCT,
+         "Net income ÷ Shareholders' equity (year-end)", "Higher"),
+        ("Return on Assets (ROA)", lambda d, r: f"=Data!{d}4/Data!{d}5", PCT,
+         "Net income ÷ Total assets (year-end)", "Higher"),
+        ("Net Interest Margin (NIM)", lambda d, r: f"=Data!{d}10/Data!{d}5", PCT,
+         "(Interest income − Interest expense) ÷ Total assets (Rose & Hudgins; note 2)", "Higher"),
         ("Net Non Interest Margin (NNIM)", lambda d, r: f"=Data!{d}13/Data!{d}5", PCT,
          "(Non-interest income − Non-interest expense) ÷ Total assets", "Higher"),
         ("Net Operating Margin", lambda d, r: f"=Data!{d}16/Data!{d}5", PCT,
@@ -304,12 +275,12 @@ RATIOS = [
         ("Interest Coverage Ratio", lambda d, r: f"=(Data!{d}16+Data!{d}9)/Data!{d}9", X2,
          "(Pre-tax profit + Interest expense) ÷ Interest expense — read with NIM, funding cost & liquidity (note 4)", "Higher"),
         ("Internal Capital Growth Rate (ICGR)", lambda d, r: f"={r}8*{r}17", PCT,
-         "ROE × Retention rate  (= Addition to retained earnings ÷ Average equity)", "Higher"),
+         "ROE × Retention rate (Rose & Hudgins) = Addition to retained earnings ÷ Equity", "Higher"),
     ]),
     ("Efficiency Ratios", [
         ("Asset Utilization Ratio", lambda d, r: f"=Data!{d}14/Data!{d}5", PCT,
          "Total operating revenue ÷ Total assets", "Higher"),
-        ("Pre-tax Profit Margin", lambda d, r: f"=Data!{d}16/Data!{d}14", PCT,
+        ("Expense Control Efficiency Ratio", lambda d, r: f"=Data!{d}16/Data!{d}14", PCT,
          "Net operating income (pre-tax profit) ÷ Total operating revenue (note 3)", "Higher"),
         ("Operating Efficiency Ratio", lambda d, r: f"=Data!{d}15/Data!{d}14", PCT,
          "Total operating expense ÷ Total operating revenue", "Lower"),
@@ -371,9 +342,9 @@ rs[f"A{row + 1}"] = ("'Better if' is the direction that counts as an improvement
 rs[f"A{row + 1}"].font = Font(name=FONT, size=9, italic=True, color="595959")
 NOTES_R = [
     "Methodology notes:",
-    "1. ROE and ROA use average balances: (opening + closing) ÷ 2. Opening 2021 balances are the 31 Dec 2020 figures in the AR 2021 comparatives (Data rows 58–61). All other balance-sheet ratios use year-end balances.",
-    "2. NIM uses average earning assets as reported by the bank in the Five Years' Financial Progress tables (Data rows 62–64), not total assets. NNIM and Net Operating Margin stay on total assets, as defined by Rose & Hudgins.",
-    "3. 'Pre-tax Profit Margin' (net operating income ÷ total operating revenue) was labelled 'Expense Control Efficiency' before. Rose & Hudgins use that name for this ratio in the ROA breakdown; it is renamed here so the label states what is measured. Operating Efficiency (total operating expense ÷ revenue) is its complement.",
+    "1. All ratios use year-end balances, following Rose & Hudgins and the course sample workbook. Averages of opening and closing balances would smooth year-to-year swings; year-end figures are used consistently for all five years.",
+    "2. NIM is net interest income ÷ total assets, as defined by Rose & Hudgins (as are NNIM and Net Operating Margin). Many practitioners divide by average earning assets instead, which gives a higher figure; the trend is the same.",
+    "3. Expense Control Efficiency (Rose & Hudgins) = net operating income ÷ total operating revenue, i.e. the share of revenue left as pre-tax profit after all expenses and provisions (a pre-tax profit margin). Operating Efficiency (total operating expense ÷ revenue) is its complement.",
     "4. Interest expense is a bank's core funding cost, so interest coverage is close to 1 for most banks. Do not read it as a stand-alone measure of financial strength; interpret it together with NIM, the cost of deposits and the liquidity ratios.",
     "5. EPS: all share increases in 2021–2025 were bonus (stock-dividend) issues, so weighted-average shares under IAS 33 equal year-end shares and the workbook EPS equals the basic EPS each year's audited statements report (check: Data row 56). AR 2025 restates 2024 EPS to Tk 1.18 because the 5% bonus shares for 2024 (issued in 2025) are back-dated: Tk 1.24 ÷ 1.05 = Tk 1.18. The workbook keeps the as-reported basis so that EPS, DPS, P/E (year-end price), payout and retention all use the same share count; restated figures are shown for reference in Data row 52.",
     "6. All figures are bank solo (standalone); consolidated figures are not used anywhere.",
@@ -552,8 +523,8 @@ lines += [
     ("6. Dividend", "Cash dividend declared for each year × year-end paid-up capital. "
                     "Stock dividends (6% for 2022, 5% for 2024) add shares, not cash."),
     ("7. EPS", "Basic EPS = net income ÷ weighted-average shares. Only bonus issues occurred, so this equals year-end shares and the EPS printed in each year's audited P&L (2024: Tk 1.24). AR 2025 restates 2024 to Tk 1.18 for the 5% bonus shares issued in 2025; see Data row 52 and Ratios note 5."),
-    ("8. ICGR", "Internal capital growth rate = ROE × retention rate (Rose & Hudgins), with ROE on average equity."),
-    ("9. Ratios", "ROE and ROA use average equity and average total assets; NIM uses average earning assets. All other ratios use year-end balances. See the methodology notes under the Ratios table."),
+    ("8. ICGR", "Internal capital growth rate = ROE × retention rate (Rose & Hudgins) = (Net income − Cash dividend) ÷ Equity."),
+    ("9. Ratios", "Year-end balances for all ratios, as in Rose & Hudgins and the sample workbook. See the methodology notes under the Ratios table."),
 ]
 for i, (k, v) in enumerate(lines, start=3):
     sn[f"A{i}"] = k
