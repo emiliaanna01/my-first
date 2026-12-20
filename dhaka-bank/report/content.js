@@ -2,14 +2,14 @@
 // Ratio entries: [chart/index name, display heading, definition paragraph, trend paragraph(s)].
 
 exports.execSummary = [
-  "This report analyses the financial performance of Dhaka Bank PLC from 2021 to 2025 using ratio analysis. It covers liquidity, profitability, financial risk, efficiency, market position, capital adequacy and the investor's point of view. All figures come from the bank's audited solo financial statements and Basel III capital disclosures.",
+  "This report analyses the financial performance of Dhaka Bank PLC from 2021 to 2025 using ratio analysis. It covers liquidity, financial risk, efficiency, profitability, market position and the investor's point of view. All figures come from the bank's audited solo financial statements.",
   "Dhaka Bank's performance weakened from 2021 to a low point in 2024 and recovered strongly in 2025. Return on equity fell from 10.16% to 5.68% in 2024, when loan-loss provisions rose 80% to Tk 6.89 billion, then rose to 11.09% in 2025. EPS reached a five-year high of Tk 2.54 in 2025, and the NPL ratio fell from 5.33% to 3.77%. Revenue per taka of assets rose from 6.55% to 10.08% as interest rates climbed.",
-  "The recovery has three weak spots. First, interest costs rose faster than interest income, so the net interest margin fell back to 1.33% and interest coverage thinned to 1.24 times. Second, the bank became more leveraged: its equity multiplier rose from 16.57 to 18.37 times and its capital adequacy ratio (CRAR) fell from 14.65% to 13.39%, less than one percentage point above the 12.5% requirement. Third, liquidity shifted from cash and interbank placements into government securities, and the hot money ratio stayed below 1.0 in four of the five years.",
+  "The recovery has three weak spots. First, interest costs rose faster than interest income, so the net interest margin fell back to 1.33% and interest coverage thinned to 1.24 times. Second, the bank became more leveraged: assets grew 33% but equity only 20%, so its equity multiplier rose from 16.57 to 18.37 times. Third, liquidity shifted from cash and interbank placements into government securities, and the hot money ratio stayed below 1.0 in four of the five years.",
   "The market has not rewarded the recovery. The share price fell from Tk 14.00 to Tk 11.30, the P/E ratio fell to 4.44 and the share traded at 0.49 times book value in 2025. The bank should rebuild capital through retained earnings, grow low-cost deposits to protect its margin and reduce its reliance on interbank borrowing. For investors, the share is a value case to monitor rather than a clear buy.",
 ];
 
 exports.introduction = [
-  "This report evaluates the financial performance of Dhaka Bank PLC, a conventional commercial bank listed on the Dhaka Stock Exchange, over the five years from 2021 to 2025. It uses ratios calculated from the bank's annual reports to assess six aspects of performance: liquidity, financial risk, efficiency, profitability, market position and the investor's point of view. Capital adequacy under Basel III is also assessed, because it is central to a bank's solvency.",
+  "This report evaluates the financial performance of Dhaka Bank PLC, a conventional commercial bank listed on the Dhaka Stock Exchange, over the five years from 2021 to 2025. It uses ratios calculated from the bank's annual reports to assess six aspects of performance: liquidity, financial risk, efficiency, profitability, market position and the investor's point of view.",
   "The aim is to show whether the bank's performance improved or deteriorated during the period and to explain why. The report first describes the bank and the method used. It then presents each ratio with a five-year table and chart, followed by its interpretation and the reasons behind its trend. It ends with recommendations for the bank's management and for investors, and an overall conclusion.",
 ];
 
@@ -23,7 +23,7 @@ exports.methodology = {
   intro: "This section describes the research design, data sources and analytical framework used to evaluate Dhaka Bank PLC.",
   parts: [
     ["Research Design", "The study is descriptive and uses time-series analysis. It presents the bank's performance through financial ratios and follows each ratio over five years (2021 to 2025) to identify trends, improvements and concerns."],
-    ["Data Collection", "The analysis uses secondary data only. Financial figures come from the bank's audited solo (bank-only) financial statements in its Annual Reports for 2021 to 2025. Capital adequacy figures come from the bank's Disclosures on Risk Based Capital (Basel III). Year-end market prices, employee numbers and non-performing loan ratios come from the Five Years' Financial Progress table in the 2025 Annual Report. All documents were downloaded from the bank's official website."],
+    ["Data Collection", "The analysis uses secondary data only. Financial figures come from the bank's audited solo (bank-only) financial statements in its Annual Reports for 2021 to 2025. Year-end market prices and employee numbers come from the Five Years' Financial Progress table in the 2025 Annual Report. All documents were downloaded from the bank's official website."],
     ["Analytical Framework", "The ratios follow the bank performance framework of Rose and Hudgins (2013) used in this course, grouped as follows:"],
   ],
   bullets: [
@@ -32,7 +32,6 @@ exports.methodology = {
     "Financial risk ratios: the bank's reliance on debt and its ability to service it.",
     "Efficiency ratios: how well the bank uses its assets and controls its costs.",
     "Market ratios: how investors value the bank's earnings and equity.",
-    "Capital adequacy ratios: capital strength relative to risk-weighted assets under Basel III.",
   ],
   closing: [
     "All ratios use year-end balances and were calculated in Microsoft Excel; the workbook is submitted with this report. Non-interest expense includes operating expenses and all provisions, so that net operating income equals the bank's reported profit before tax. Money market assets are money at call plus balances with other banks, and money market liabilities are borrowings from banks and financial institutions. Liquid securities are government treasury bills and bonds. Dividends are the cash dividends declared for each year. For 2023, interest income and expense are the restated figures shown in the 2024 Annual Report.",
@@ -91,13 +90,13 @@ exports.groups = [
         ["The cash dividend moved with profits. It was cut from 12% (Tk 1.20) for 2021 to 6% for 2022 and 5% for 2024; in both of those weaker years part of the dividend was paid in shares instead. It was 10% (Tk 1.00) for 2023 and again for 2025. Paying stock dividends in weak years let the bank conserve cash and capital while still rewarding shareholders."]],
       ["Retained Earnings Per Share (REPS)", "Retained Earnings Per Share (REPS)",
         "REPS is EPS minus DPS: the part of each share's earnings that the bank keeps to build capital.",
-        ["REPS ranged between Tk 0.72 and Tk 1.15 from 2021 to 2024 and then jumped to Tk 1.54 in 2025. This rise is the main reason equity grew by Tk 2.19 billion in 2025. Retained profit is the bank's cheapest source of new capital, which matters given its thin capital adequacy margin."]],
+        ["REPS ranged between Tk 0.72 and Tk 1.15 from 2021 to 2024 and then jumped to Tk 1.54 in 2025. This rise is the main reason equity grew by Tk 2.19 billion in 2025. Retained profit is the bank's cheapest source of new capital, which matters because its equity grew much more slowly than its assets."]],
       ["Dividend Payout Ratio", "Dividend Payout Ratio",
         "The dividend payout ratio is DPS divided by EPS. It shows the share of earnings paid out to shareholders in cash.",
         ["The payout ratio ranged from 34% to 58%. It was lowest in 2022, when half of the dividend was paid in shares, and highest in 2023, when the whole dividend was paid in cash. It fell from 55.43% in 2021 to 39.32% in 2025 because earnings grew faster than the dividend."]],
       ["Retention Rate", "Retention Rate",
         "The retention rate is one minus the payout ratio: the share of earnings kept in the business.",
-        ["The retention rate rose from 44.57% in 2021 to 60.68% in 2025, mirroring the fall in payout. Keeping more profit is a sensible choice for a bank whose capital ratio is close to the regulatory minimum."]],
+        ["The retention rate rose from 44.57% in 2021 to 60.68% in 2025, mirroring the fall in payout. Keeping more profit is a sensible choice for a bank whose leverage has been rising."]],
       ["Dividend Yield Ratio", "Dividend Yield Ratio",
         "The dividend yield is DPS divided by the year-end market price per share. It is the cash return an investor buying at that price would receive.",
         ["The yield was high throughout, between 4.55% and 8.85%, because the share price is low relative to the dividend. It reached 8.85% in 2025, when a Tk 1.00 dividend was declared on a share priced at Tk 11.30. A high yield caused by a falling share price signals low market confidence rather than generous payouts."]],
@@ -120,11 +119,8 @@ exports.groups = [
         "The interest coverage ratio is net operating income plus interest expense, divided by interest expense. It shows how many times the bank's earnings before interest and tax cover its interest bill.",
         ["Coverage fell from 1.40 in 2021 to 1.17 in 2024 and recovered only to 1.24 in 2025. Interest expense rose 2.4 times, from Tk 10.39 billion to Tk 25.20 billion, as the bank paid more for deposits in a rising-rate environment, while pre-tax profit grew only 46%. The cushion is thin: a further rise in deposit costs that loan yields do not match could push coverage close to 1.0."]],
       ["Internal Capital Growth Rate (ICGR)", "Internal Capital Growth Rate (ICGR)",
-        "The internal capital growth rate is measured here, as in the course framework, as retained earnings divided by shareholders' equity. It indicates how much of the bank's capital is generated internally from undistributed profit.",
-        ["The ratio stayed between 7.2% and 8.3% from 2021 to 2024 and rose to 10.52% in 2025, as retained earnings increased from Tk 1.59 billion to Tk 2.55 billion. Retained profit is the only way to add capital without issuing new shares or bonds. The 2025 improvement helped, but it was not enough to stop the capital adequacy ratio from falling."]],
-      ["NPL to Total Loans", "Supplementary: Non-Performing Loan (NPL) Ratio",
-        "The NPL ratio is classified (non-performing) loans divided by total loans and advances, as reported by the bank. It is not one of the core ratios but helps explain the provisioning that drove the profitability trend.",
-        ["The NPL ratio rose from 3.32% in 2021 to 5.33% in 2024, when non-performing loans reached Tk 14.34 billion, and fell to 3.77% in 2025 as non-performing loans dropped 27% to Tk 10.40 billion. This explains both the heavy provisions of 2024 and their reduction in 2025. The 2025 Annual Report notes that this ratio is well below the industry average."]],
+        "The internal capital growth rate is net income minus cash dividends, divided by shareholders' equity; it equals ROE multiplied by the retention rate. It shows how fast the bank can grow its equity from its own profits, without raising new capital.",
+        ["ICGR ranged from 3.33% to 5.25% between 2021 and 2024, with its lowest values in 2023 and 2024, when profits were weak and a 10% cash dividend was paid for 2023. It rose to 6.73% in 2025, when the bank added Tk 1.63 billion to retained earnings. Total assets grew by about 7.3% a year over the period, faster than equity could grow internally, which is why the equity multiplier rose."]],
     ],
   },
   {
@@ -157,29 +153,14 @@ exports.groups = [
         ["P/E rose from 6.47 to 8.77 in 2024, but not because investors became more optimistic: EPS fell faster than the share price. In 2025 EPS doubled while the price rose only 3.7%, from Tk 10.90 to Tk 11.30, so P/E fell to 4.44. A P/E this low suggests investors doubt that the 2025 profit level will last."]],
       ["Market-to-Book Ratio", "Market-to-Book Ratio (M/B)",
         "The market-to-book ratio is the market price per share divided by book value per share (equity per share). A ratio below 1.0 means the market values the bank at less than the accounting value of its equity.",
-        ["The ratio was below 1.0 in every year and fell from 0.66 to 0.49, while book value per share rose from Tk 21.32 to Tk 22.93. Investors are discounting the bank's reported equity. Likely reasons include the sector-wide loss of confidence in private banks during 2024 and 2025, when several weak banks were merged into a state-overseen institution under the Bank Resolution Ordinance, the provision shortfall the bank deferred in 2024, and its thin capital margin."]],
+        ["The ratio was below 1.0 in every year and fell from 0.66 to 0.49, while book value per share rose from Tk 21.32 to Tk 22.93. Investors are discounting the bank's reported equity. Likely reasons include the sector-wide loss of confidence in private banks during 2024 and 2025, when several weak banks were merged into a state-overseen institution under the Bank Resolution Ordinance, the provision shortfall the bank deferred in 2024, and its rising leverage."]],
     ],
   },
 ];
 
-exports.car = {
-  intro: "Capital adequacy ratios measure the bank's capital strength relative to its risk-weighted assets (RWA), and therefore its ability to absorb losses and remain solvent. Bangladesh Bank requires a minimum CRAR of 10% plus a capital conservation buffer of 2.5%, a total of 12.5%. Dhaka Bank met the requirement every year, but its margin narrowed: RWA grew 36% while regulatory capital grew 24%.",
-  ratios: [
-    ["Total Capital to RWA (CRAR)", "Total Capital to Risk-Weighted Assets Ratio (CRAR)",
-      "CRAR is total regulatory capital (Tier-1 plus Tier-2) divided by risk-weighted assets. It measures the bank's ability to absorb losses arising from credit, market and operational risk.",
-      ["CRAR rose to a peak of 15.04% in 2023, when capital grew 10% against RWA growth of 3.5%. It then fell to 13.41% in 2024, when RWA grew 13.8% but capital grew only 1.5% because profit was low, and to 13.39% in 2025. The 2025 surplus over the 12.5% requirement was only about Tk 259 crore. The 2024 figure was also helped by Bangladesh Bank allowing the bank to defer a provision shortfall of Tk 499.98 crore; the 2025 Annual Report states that no shortfall remained at the end of 2025."]],
-    ["Tier-1 Capital to RWA", "Tier-1 Capital to RWA",
-      "Tier-1 (core) capital consists of paid-up capital, statutory reserve and retained earnings, plus Additional Tier-1 instruments such as perpetual bonds. It is the capital that absorbs losses while the bank continues operating.",
-      ["Tier-1 rose from 9.08% in 2021 to 9.91% in 2023, then fell to 8.63% in 2024 and 8.59% in 2025. Additional Tier-1 perpetual bonds of Tk 142 crore (2022) and Tk 200 crore (from 2023) supported the ratio; without them, common equity alone covered 7.90% of RWA in 2025. Tier-1 remains above the 6% minimum, but core capital is not keeping pace with the growth in risk assets."]],
-    ["Tier-2 Capital to RWA", "Tier-2 Capital to RWA",
-      "Tier-2 (supplementary) capital consists mainly of general provisions and subordinated bonds. It absorbs losses only in liquidation, so it is regarded as lower-quality capital.",
-      ["Tier-2 fell from 5.56% to 4.80%. Tier-2 capital grew 17%, from Tk 1,190 crore to Tk 1,394 crore, while RWA grew 36%. A smaller Tier-2 share means a higher-quality capital mix, but here it also means a thinner total cushion, because Tier-1 did not grow enough to replace it."]],
-  ],
-};
-
 exports.investors = [
   "From an investor's perspective, the key measures are ROE, ROA, EPS and P/E. ROE and EPS reached their best levels of the period in 2025 (11.09% and Tk 2.54), and ROA returned to its 2021 level of about 0.60%. On these measures the bank's earning power has recovered. Yet the share traded at only 4.44 times earnings and 0.49 times book value at the end of 2025, with a dividend yield of 8.85%.",
-  "On paper the share looks cheap, but the discount reflects real risks. Capital is close to the regulatory floor, which may lead to further stock dividends or new capital that dilutes existing shareholders. Rising deposit costs are squeezing the lending margin, and interest coverage is thin. The 2024 provisioning shows how quickly loan problems can erase profit, although the fall in the NPL ratio to 3.77% in 2025 is encouraging. An investor should treat Dhaka Bank as a value case to monitor rather than a clear buy, and watch for two signals: stable provisions and a rising CRAR.",
+  "On paper the share looks cheap, but the discount reflects real risks. Equity has grown slowly while leverage rose, which may lead to further stock dividends or new capital that dilutes existing shareholders. Rising deposit costs are squeezing the lending margin, and interest coverage is thin. The 2024 provisioning shows how quickly loan problems can erase profit, although the fall in the NPL ratio to 3.77% in 2025 is encouraging. An investor should treat Dhaka Bank as a value case to monitor rather than a clear buy, and watch for two signals: stable provisions and a recovering net interest margin.",
 ];
 
 exports.summaryTable = [
@@ -188,7 +169,7 @@ exports.summaryTable = [
   ["Financial risk", "Internal capital growth rate", "Leverage, equity multiplier, interest coverage", "Deteriorating"],
   ["Efficiency", "Asset utilization, employee productivity", "Operating efficiency, expense control, tax management", "Mixed"],
   ["Market position", "Dividend yield", "P/E, market-to-book", "Deteriorating"],
-  ["Capital adequacy", "None", "CRAR, Tier-1, Tier-2", "Deteriorating"],
+  ["Investors' view point", "ROE, EPS", "ROA (flat), P/E", "Mixed"],
 ];
 
 exports.recommendations = {
@@ -197,7 +178,7 @@ exports.recommendations = {
     ["Liquidity", "The bank should reduce its reliance on interbank borrowing, which left the hot money ratio at 0.27 in 2025, by matching short-term placements more closely with short-term borrowings. The large holding of government securities is a useful buffer, but it should be kept within limits that protect the bank from losses if interest rates rise."],
     ["Profitability", "The net interest margin is under pressure from deposit costs. Low-cost current and savings deposits fell from 27.3% of total deposits in 2021 to 24.9% in 2025, so the bank should grow these deposits through its branch, digital and payroll channels. It should also price loans fully under the market-based lending rate and grow fee income, which was flat in 2025."],
     ["Asset Quality", "The fall in the NPL ratio from 5.33% to 3.77% should be protected through strict credit appraisal, early monitoring of stressed loans and active recovery. Another year like 2024 would erase most of the bank's profit."],
-    ["Capital Adequacy", "With CRAR only 0.89 percentage points above the requirement, the bank should strengthen capital before expanding risk assets further. It can retain more earnings, issue further subordinated or perpetual bonds, and reduce risk weights by improving collateral and lending more to rated corporate borrowers."],
+    ["Financial Risk", "The equity multiplier rose from 16.57 to 18.37 and interest coverage fell to 1.24. The bank should rebuild equity before expanding its balance sheet further, by retaining more of its earnings and keeping cash dividends moderate until leverage falls. Lower funding costs would also strengthen interest coverage."],
     ["Efficiency", "The bank controlled its operating costs well; operating expenses fell from 22.5% to 17.7% of revenue. It should continue this discipline and focus on reducing funding costs, which are now the main source of inefficiency."],
     ["Market Position", "The share trades at half its book value. Clear communication with investors about asset quality, capital plans and a consistent dividend policy could help close part of this gap."],
   ],
@@ -205,13 +186,11 @@ exports.recommendations = {
 
 exports.conclusion = [
   "Dhaka Bank PLC's performance between 2021 and 2025 was uneven. Profitability weakened steadily until 2024, when an 80% rise in loan-loss provisions cut profit after tax to Tk 1.25 billion, and then recovered strongly in 2025, when ROE reached 11.09%, EPS Tk 2.54 and the NPL ratio fell to 3.77%. Revenue generation improved throughout, and the bank controlled its overheads well.",
-  "However, the recovery rests on lower provisions and high treasury yields rather than a stronger lending margin. Interest costs grew faster than interest income, leverage increased, and capital adequacy fell to 13.39%, close to the 12.5% requirement. Liquidity moved from cash into government securities, and the bank remained dependent on interbank borrowing. The market has responded by valuing the bank at half its book value.",
-  "Overall, Dhaka Bank is a mid-sized, profitable bank whose earning power has recovered but whose risk profile has risen. Its priorities should be to rebuild capital, protect its margin through cheaper funding and keep asset quality under control. If it succeeds, the market's low valuation leaves room for a re-rating.",
+  "However, the recovery rests on lower provisions and high treasury yields rather than a stronger lending margin. Interest costs grew faster than interest income, interest coverage thinned to 1.24, and leverage increased as the equity multiplier rose to 18.37. Liquidity moved from cash into government securities, and the bank remained dependent on interbank borrowing. The market has responded by valuing the bank at half its book value.",
+  "Overall, Dhaka Bank is a mid-sized, profitable bank whose earning power has recovered but whose risk profile has risen. Its priorities should be to rebuild equity, protect its margin through cheaper funding and keep asset quality under control. If it succeeds, the market's low valuation leaves room for a re-rating.",
 ];
 
 exports.references = [
-  ["Bangladesh Bank. (2014). ", "Guidelines on risk based capital adequacy: Revised regulatory capital framework for banks in line with Basel III", ". Bangladesh Bank.", null],
   ["Dhaka Bank PLC. (2022–2026). ", "Annual reports 2021–2025", ". ", "https://dhakabank.com.bd/financial-statements-reports/"],
-  ["Dhaka Bank PLC. (2022–2026). ", "Disclosures on risk based capital (Basel III), 2021–2025", ". ", "https://dhakabank.com.bd/disclosures-on-risk-based-capital/"],
   ["Rose, P. S., & Hudgins, S. C. (2013). ", "Bank management & financial services", " (9th ed.). McGraw-Hill.", null],
 ];

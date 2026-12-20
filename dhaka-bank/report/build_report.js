@@ -1,6 +1,6 @@
 // Build the Dhaka Bank PLC FIN464 report (.docx).
 // Usage: node build_report.js <assets_dir> <out.docx> [toc_pages.json]
-// assets_dir holds: charts/ (c00.png.., index.json), car/CAR<year>.png, logo/nsu_logo.png
+// assets_dir holds: charts/ (c00.png.., index.json), logo/nsu_logo.png
 const fs = require("fs");
 const path = require("path");
 const {
@@ -111,7 +111,7 @@ const title = [
 const TOC = [
   ["Introduction", 0], ["Overview of the Bank", 0], ["Methodology", 0], ["Limitations", 0],
   ["Findings and Analysis", 0], ["Liquidity Ratios", 1], ["Profitability Ratios", 1], ["Financial Risk Ratios", 1],
-  ["Efficiency Ratios", 1], ["Market Ratios", 1], ["Capital Adequacy Ratio (CAR)", 1],
+  ["Efficiency Ratios", 1], ["Market Ratios", 1],
   ["Investors' View Point", 1], ["Summary of Findings", 1],
   ["Recommendations", 0], ["Conclusion", 0], ["References", 0], ["Appendix", 0],
 ];
@@ -146,14 +146,12 @@ C.groups.forEach((g, gi) => {
   body.push(h2(g.title), para(g.intro));
   for (const r of g.ratios) body.push(...ratioBlock(r));
 });
-body.push(pageBreak(), h2("Capital Adequacy Ratio (CAR)"), para(C.car.intro));
-for (const r of C.car.ratios) body.push(...ratioBlock(r));
-body.push(h2("Investors' View Point"), ...C.investors.map((t) => para(t)));
+body.push(pageBreak(), h2("Investors' View Point"), ...C.investors.map((t) => para(t)));
 
 // summary table
 const sw = [1700, 2830, 2930, 1900];
 body.push(h2("Summary of Findings"),
-  para("The table below summarises the direction of each area between 2021 and 2025. Three of the six areas deteriorated and three were mixed; none improved clearly."),
+  para("The table below summarises the direction of each area between 2021 and 2025. Two of the six areas deteriorated and four were mixed; none improved clearly."),
   new Table({
     width: { size: TEXT_W, type: WidthType.DXA }, columnWidths: sw,
     rows: [
@@ -179,7 +177,7 @@ for (const [a, t, b, url] of C.references) {
 
 // --------------------------------------------------------------- Appendix
 const app = [pageBreak(), h1("Appendix"),
-  para("An Excel file (Dhaka_Bank_FIN464_Excel.xlsx) is submitted with this report. It contains the input data with sources, every ratio calculation as a live formula, the capital adequacy workings, screenshots of the solo balance sheets, profit and loss accounts and capital adequacy tables, and a chart for each ratio."),
+  para("An Excel file (Dhaka_Bank_FIN464_Excel.xlsx) is submitted with this report. It contains the input data with sources, every ratio calculation as a live formula, screenshots of the solo balance sheets and profit and loss accounts, and a chart for each ratio."),
   h2("Appendix A: Input Data (Bank Solo, Tk million)")];
 const D = require("./appendix_data.json");
 const aw = [3360, 1200, 1200, 1200, 1200, 1200];
@@ -195,7 +193,7 @@ app.push(new Table({ width: { size: TEXT_W, type: WidthType.DXA }, columnWidths:
   para([run("Source: Dhaka Bank Annual Reports 2021–2025 (solo financial statements and Five Years' Financial Progress). 2023 interest income and expense as restated in the 2024 Annual Report.", { size: 18, italics: true })], { spacing: { before: 80, after: 200 } }));
 
 app.push(pageBreak(), h2("Appendix B: Summary of Ratios"));
-const order = [...C.groups.flatMap((g) => g.ratios.map((r) => [g.title, r])), ...C.car.ratios.map((r) => ["Capital Adequacy", r])];
+const order = C.groups.flatMap((g) => g.ratios.map((r) => [g.title, r]));
 const bw = [2000, 2960, 880, 880, 880, 880, 880];
 app.push(new Table({ width: { size: TEXT_W, type: WidthType.DXA }, columnWidths: bw, rows: [
   new TableRow({ tableHeader: true, children: ["Category", "Ratio", ...YEARS].map((h, i) => cell(h, bw[i], { fill: BLUE_DARK, bold: true, color: "FFFFFF", size: 18 })) }),
@@ -205,16 +203,6 @@ app.push(new Table({ width: { size: TEXT_W, type: WidthType.DXA }, columnWidths:
     ...charts[r[0]].values.map((v, i) => cell(v, bw[i + 2], { align: AlignmentType.RIGHT, size: 18, pad: 25 })),
   ] })),
 ] }));
-
-app.push(pageBreak(), h2("Appendix C: Capital Adequacy Disclosures (Basel III)"),
-  para("The tables below are taken from the Capital Adequacy section of each year's Annual Report. This analysis uses the Solo column."));
-for (const y of [2025, 2024, 2023, 2022, 2021]) {
-  const f = path.join(ASSETS, "car", `CAR${y}.png`);
-  const [w, h] = pngSize(f);
-  const wIn = 5.6, hIn = wIn * h / w;
-  app.push(para([run(`${y} CAR information:`, { bold: true })], { keepNext: true, spacing: { before: 200, after: 80 } }),
-    new Paragraph({ alignment: AlignmentType.CENTER, children: [img(f, wIn, hIn)] }));
-}
 
 // --------------------------------------------------------------- Document
 const footer = (fmt) => new Footer({ children: [new Paragraph({ alignment: AlignmentType.RIGHT,

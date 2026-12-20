@@ -17,8 +17,6 @@ vals = {}
 for row in rs.iter_rows(min_row=4, max_row=33):
     if row[1].value:
         vals[row[1].value] = [row[i].value for i in range(2, 7)]
-# supplementary: NPL ratio from AR 2025 five-year summary (not in workbook ratios)
-vals["NPL to Total Loans"] = [0.0332, 0.0508, 0.0488, 0.0533, 0.0377]
 
 FMT = {"pct": lambda v: f"{v*100:.2f}%", "x": lambda v: f"{v:.2f}", "tk": lambda v: f"Tk {v:.2f}",
        "bdt": lambda v: f"Tk {v/1e6:.2f}m"}
@@ -40,9 +38,6 @@ SPEC = {  # name: (fmt, reference value, reference label)
  "Operating Efficiency Ratio": ("pct", None, None), "Tax Management Efficiency Ratio": ("pct", None, None),
  "Employee Productivity Ratio": ("bdt", None, None), "Price-to-Earnings Ratio": ("x", None, None),
  "Market-to-Book Ratio": ("x", 1.0, "1.0 = book value"),
- "Total Capital to RWA (CRAR)": ("pct", 0.125, "Minimum incl. buffer = 12.5%"),
- "Tier-1 Capital to RWA": ("pct", 0.06, "Minimum = 6.0%"), "Tier-2 Capital to RWA": ("pct", None, None),
- "NPL to Total Loans": ("pct", None, None),
 }
 index = {}
 for i, (name, (fmt, ref, rlab)) in enumerate(SPEC.items()):

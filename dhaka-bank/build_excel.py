@@ -2,7 +2,7 @@
 
 Usage: python build_excel.py <screenshots_dir> <output.xlsx>
 Screenshots are PNG renders of the annual-report pages named BS<year>.png,
-PL<year>.png and CAR<year>.png.
+PL<year>.png.
 """
 import os
 import sys
@@ -17,7 +17,7 @@ from openpyxl.utils import get_column_letter
 
 SHOTS, OUT = sys.argv[1], sys.argv[2]
 YEARS = [2021, 2022, 2023, 2024, 2025]
-YC = ["B", "C", "D", "E", "F"]          # year columns on Data / CAR
+YC = ["B", "C", "D", "E", "F"]          # year columns on Data
 RC = ["C", "D", "E", "F", "G"]          # year columns on Ratios
 FONT = "Times New Roman"
 
@@ -47,13 +47,6 @@ AR = {
     2023: "https://dhakabank.com.bd/wp-content/uploads/2024/06/Dhaka-Bank-Annual-Report-2023.pdf",
     2024: "https://dhakabank.com.bd/wp-content/uploads/2025/07/Dhaka-Bank-Annual-Report-2024-v2.pdf",
     2025: "https://dhakabank.com.bd/wp-content/uploads/2026/06/Dhaka-Bank-Annual-Report-2025.pdf",
-}
-BASEL = {
-    2021: "https://dhakabank.com.bd/wp-content/uploads/2022/04/Disclosure-on-Risk-Based-Capital-Adequacy-Basel-III_2021.pdf",
-    2022: "https://dhakabank.com.bd/wp-content/uploads/2023/05/Disclosure-on-Risk-Based-Capital-Basel-III-for-the-year-ended-December-2022-Updated.pdf",
-    2023: "https://dhakabank.com.bd/wp-content/uploads/2024/05/DISCLOSURES-ON-RISK-BASED-CAPITAL-ADEQUACY-BASEL-III-FOR-THE-YEAR-ENDED-DEC-2023-v2.pdf",
-    2024: "https://dhakabank.com.bd/wp-content/uploads/2025/07/DISCLOSURES-ON-RISK-BASED-CAPITAL-ADEQUACY-BASEL-III-FOR-THE-YEAR-ENDE.pdf",
-    2025: "https://dhakabank.com.bd/wp-content/uploads/2026/05/Disclosures-on-Risk-Based-Capital-Adequacy-Basel-III-for-the-year-2025.pdf",
 }
 PAGES = {  # PDF page numbers in each year's Annual Report (solo statements)
     2021: (145, 147, 304), 2022: (202, 204, 348), 2023: (245, 247, 387),
@@ -141,8 +134,8 @@ DATA = [
      "Formula: Money at call on short notice + Balance with other banks & FIs"),
     (28, "Money Market Liabilities", [44565190826, 35385087024, 23473817095, 50164399998, 33074335223], BDT,
      "Balance Sheet Note 12: Borrowings from other banks, FIs and agents"),
-    (29, "Retained Earnings", [1631778599, 1725490083, 1587997681, 1591305480, 2549011496], BDT,
-     "Balance Sheet Note 19: Surplus in profit and loss account"),
+    (29, "Addition to Retained Earnings (Net Income − Cash Dividend)", "={c}4-{c}18", BDT,
+     "Formula: Net income − Cash dividend declared (feeds ICGR)"),
     (30, "Book Value Per Share", "={c}7/{c}21", TK, "Formula: Equity ÷ Shares outstanding"),
     (31, "Total Deposits", [230417348446, 243427305558, 282079254245, 299530946326, 338844369587], BDT,
      "Balance Sheet Note 13: Deposits and other accounts"),
@@ -228,7 +221,7 @@ ws.freeze_panes = "B4"
 # ------------------------------------------------------------- Ratios sheet
 rs = wb.create_sheet("Ratios")
 title(rs, "Dhaka Bank PLC — Ratio Analysis 2021–2025 (Bank Solo)",
-      "All ratios are live formulas on the Data and CAR sheets. Green = link to another sheet.")
+      "All ratios are live formulas on the Data sheet.")
 header(rs, 3, [("A", "Category"), ("B", "Ratio")] + [(c, str(y)) for c, y in zip(RC, YEARS)]
        + [("H", "Formula"), ("I", "Better if"), ("J", "Change 2021→2025"), ("K", "Verdict")])
 
@@ -278,7 +271,7 @@ RATIOS = [
         ("Interest Coverage Ratio", lambda d, r: f"=(Data!{d}16+Data!{d}9)/Data!{d}9", X2,
          "(Net operating income + Interest expense) ÷ Interest expense", "Higher"),
         ("Internal Capital Growth Rate (ICGR)", lambda d, r: f"=Data!{d}29/Data!{d}7", PCT,
-         "Retained earnings ÷ Equity", "Higher"),
+         "(Net income − Cash dividend) ÷ Equity  (= ROE × Retention rate)", "Higher"),
     ]),
     ("Efficiency Ratios", [
         ("Asset Utilization Ratio", lambda d, r: f"=Data!{d}14/Data!{d}5", PCT,
@@ -298,14 +291,6 @@ RATIOS = [
         ("Market-to-Book Ratio", lambda d, r: f"=Data!{d}19/Data!{d}30", X2,
          "Market price per share ÷ Book value per share", "Higher"),
     ]),
-    ("Capital Adequacy", [
-        ("Total Capital to RWA (CRAR)", lambda d, r: f"=CAR!{d}12", PCT,
-         "Total regulatory capital ÷ Risk-weighted assets", "Higher"),
-        ("Tier-1 Capital to RWA", lambda d, r: f"=CAR!{d}10", PCT,
-         "Tier-1 capital (CET-1 + AT-1) ÷ RWA", "Higher"),
-        ("Tier-2 Capital to RWA", lambda d, r: f"=CAR!{d}11", PCT,
-         "Tier-2 capital ÷ RWA", "Context"),
-    ]),
 ]
 
 row = 4
@@ -319,7 +304,7 @@ for group, items in RATIOS:
             cell = rs[f"{r}{row}"]
             cell.value = fn(d, r)
             cell.number_format = fmt
-            cell.font = GREEN if ("Data!" in cell.value or "CAR!" in cell.value) and \
+            cell.font = GREEN if "Data!" in cell.value and \
                 not any(x in cell.value for x in ("+", "-", "/")) else BLACK
             cell.alignment = Alignment(horizontal="center")
         rs[f"H{row}"] = ftext
@@ -348,8 +333,8 @@ for group, items in RATIOS:
         rs[f"A{r_}"].border = BOX
 
 rs[f"A{row + 1}"] = ("'Better if' is the direction that counts as an improvement (blue = our judgement). "
-                     "'Context': payout/retention and Tier-2 have no single good direction. "
-                     "The verdict compares 2021 with 2025 only; see Analysis Notes for the path in between.")
+                     "'Context': payout and retention have no single good direction. "
+                     "The verdict compares 2021 with 2025 only; the report explains the path in between.")
 rs[f"A{row + 1}"].font = Font(name=FONT, size=9, italic=True, color="595959")
 rs.column_dimensions["A"].width = 16
 rs.column_dimensions["B"].width = 36
@@ -360,67 +345,6 @@ rs.column_dimensions["I"].width = 10
 rs.column_dimensions["J"].width = 15
 rs.column_dimensions["K"].width = 16
 rs.freeze_panes = "C4"
-
-# ---------------------------------------------------------------- CAR sheet
-cs = wb.create_sheet("CAR")
-title(cs, "Dhaka Bank PLC — Capital Adequacy (Basel III, Bank Solo, BDT crore)",
-      "Amounts from 'Disclosures on Risk Based Capital (Basel III)', section 3.2 Quantitative Disclosure, "
-      "Solo column. Ratios are formulas; reported ratios are kept to check them.")
-header(cs, 3, [("A", "Particulars (৳ crore)")] + [(c, str(y)) for c, y in zip(YC, YEARS)]
-       + [("G", "Source / Note")])
-CAR = [
-    (4, "Common Equity Tier-1 (CET-1) Capital", [1943.26, 1997.46, 2106.42, 2085.50, 2293.35], CR,
-     "Tier-1 Capital/Core Capital"),
-    (5, "Additional Tier-1 Capital (AT-1)", [0, 142.00, 200.00, 200.00, 200.00], CR,
-     "Perpetual bond counted as AT-1 (none in 2021)"),
-    (6, "Total Tier-1 Capital", "={c}4+{c}5", CR, "Formula"),
-    (7, "Tier-2 Capital", [1190.18, 1036.98, 1193.41, 1265.20, 1393.56], CR,
-     "Total Tier-2 Capital. 2024: AR p.466 prints 2,285.50 (typo); 1,265.20 is from the "
-     "Basel III 2024 capital-structure table and reconciles to 4.78%"),
-    (8, "Total Regulatory Capital", "={c}6+{c}7", CR, "Formula"),
-    (9, "Total Risk-Weighted Assets (RWA)", [21389.86, 22490.67, 23274.96, 26486.11, 29023.74], CR,
-     "Credit + Market + Operational risk RWA"),
-    (10, "Tier-1 Capital to RWA", "={c}6/{c}9", PCT, "Formula"),
-    (11, "Tier-2 Capital to RWA", "={c}7/{c}9", PCT, "Formula"),
-    (12, "Total Capital to RWA (CRAR)", "={c}8/{c}9", PCT, "Formula"),
-    (13, "Minimum CRAR incl. Conservation Buffer", [0.125] * 5, PCT,
-     "Bangladesh Bank: 10% minimum + 2.5% capital conservation buffer"),
-    (14, "Surplus over Requirement (percentage points)", "={c}12-{c}13", PCT, "Formula"),
-    (15, "Minimum Capital Required (10% of RWA)", [2138.99, 2249.07, 2327.50, 2648.61, 2902.37], CR,
-     "As reported"),
-    (17, "Reported Tier-1 Capital to RWA", [0.0909, 0.0951, 0.0991, 0.0863, 0.0859], PCT, "As reported"),
-    (18, "Reported Tier-2 Capital to RWA", [0.0556, 0.0461, 0.0513, 0.0478, 0.0480], PCT, "As reported"),
-    (19, "Reported CRAR", [0.1465, 0.1412, 0.1504, 0.1341, 0.1339], PCT, "As reported"),
-    (20, "Check: Calculated CRAR − Reported (should be ≈0)", "={c}12-{c}19", '0.00%;-0.00%;"-"',
-     "Differences under 0.01% are rounding"),
-]
-for r_, label, vals, fmt, src in CAR:
-    cs[f"A{r_}"] = label
-    cs[f"A{r_}"].font = BOLD if r_ in (12,) else BLACK
-    cs[f"A{r_}"].border = BOX
-    for i, c in enumerate(YC):
-        cell = cs[f"{c}{r_}"]
-        if isinstance(vals, str):
-            cell.value = vals.format(c=c)
-            cell.font = BLACK
-        else:
-            cell.value = vals[i]
-            cell.font = BLUE
-        cell.number_format = fmt
-        cell.border = BOX
-    cs[f"G{r_}"] = src
-    cs[f"G{r_}"].font = Font(name=FONT, size=9, color="595959")
-    cs[f"G{r_}"].border = BOX
-for c in YC:
-    cs[f"{c}20"].fill = CHK_FILL
-for i, (c, y) in enumerate(zip(YC, YEARS)):
-    cs[f"{c}3"].comment = Comment(f"Source: Annual Report {y}, PDF p.{PAGES[y][2]}; "
-                                  f"Basel III disclosure {y}: {BASEL[y]}", "Source")
-cs.column_dimensions["A"].width = 46
-for c in YC:
-    cs.column_dimensions[c].width = 14
-cs.column_dimensions["G"].width = 70
-
 
 # ------------------------------------------------------- screenshot sheets
 def picture_sheet(name, prefix, page_idx, caption):
@@ -442,18 +366,6 @@ def picture_sheet(name, prefix, page_idx, caption):
 
 picture_sheet("Balance Sheets", "BS", 0, "Balance Sheets")
 picture_sheet("Income Statements", "PL", 1, "Profit & Loss Accounts")
-cs_img_row = 23
-cs[f"A{cs_img_row}"] = "Source tables (Annual Report, Capital Adequacy disclosure, Solo column):"
-cs[f"A{cs_img_row}"].font = BOLD
-r_ = cs_img_row + 1
-for y in reversed(YEARS):
-    cs[f"A{r_}"] = f"For the year {y}  (Annual Report {y}, PDF p.{PAGES[y][2]})"
-    cs[f"A{r_}"].font = BOLD
-    img = XLImage(os.path.join(SHOTS, f"CAR{y}.png"))
-    img.width, img.height = int(img.width * 0.6), int(img.height * 0.6)
-    cs.add_image(img, f"A{r_ + 1}")
-    r_ += 42
-
 # ------------------------------------------------------------- Charts sheet
 ch = wb.create_sheet("Charts")
 title(ch, "Dhaka Bank PLC — Ratio Charts 2021–2025",
@@ -495,108 +407,6 @@ for label, (r_, fmt) in ratio_rows.items():
     ch.add_chart(chart, f"{get_column_letter(col)}{rowpos}")
     i += 1
 
-# ------------------------------------------------------ Analysis Notes sheet
-an = wb.create_sheet("Analysis Notes")
-title(an, "Dhaka Bank PLC — Trend & Reason per Ratio (for Findings and Analysis)",
-      "2021, 2025 and verdict link to the Ratios sheet. The 'What happened & why' text is our reading "
-      "of the statements; check the figures against the Ratios sheet before writing.")
-header(an, 3, [("A", "Ratio"), ("B", "2021"), ("C", "2025"), ("D", "Verdict"), ("E", "What happened & why")])
-NOTES = {
-    "Cash Position Indicator": "Fell from 12.5% to 6.1%. Cash and bank balances dropped from ৳42.0bn to ৳27.1bn "
-        "while total assets grew 33%. The big drop was in 2024: balances with other banks fell from ৳27.7bn "
-        "to ৳5.4bn as funds moved into government securities.",
-    "Liquid Securities Indicator": "More than doubled (11.5% → 24.4%). Government securities rose from ৳38.6bn "
-        "to ৳108.5bn, jumping in 2024 (৳42.7bn → ৳91.7bn) when treasury yields were high. A safer, "
-        "more liquid asset mix.",
-    "Capacity Ratio": "Peaked at 69.2% in 2022, then eased to 62.0%. Loan growth slowed sharply (+2.7% in 2025) "
-        "as the bank put new deposits into securities instead of loans. Lower = more liquid.",
-    "Hot Money Ratio": "Below 1.0 in four of five years (only 2023 = 1.20), so money-market borrowings exceed "
-        "short-term placements. 2024 was weakest (0.19): interbank borrowing doubled to ৳50.2bn "
-        "while placements with other banks fell.",
-    "Return on Equity (ROE)": "U-shaped: 10.2% → low of 5.7% in 2024 → 11.1% in 2025. 2024 was hit by a "
-        "৳6.9bn loan-loss provision (+80%). In 2025 provisions fell and investment income rose 50%, "
-        "so profit after tax rose 115%.",
-    "Return on Assets (ROA)": "Same U-shape: 0.61% → 0.29% (2024) → 0.60%. Profit recovered in 2025 but assets "
-        "had grown 33% since 2021, so ROA only returned to its 2021 level.",
-    "Net Interest Margin (NIM)": "Weak in 2022 (0.98%), when deposit costs rose under the 9% lending-rate cap. "
-        "Best in 2023 (1.77%) after the cap was removed in mid-2023. Squeezed again in 2025 (1.33%) as "
-        "interest expense rose 22% vs income +12%.",
-    "Net Non Interest Margin (NNIM)": "Negative in 2021, 2023 and 2024: operating costs plus provisions exceeded "
-        "fee and investment income. 2022 was positive thanks to a jump in commission & exchange income (৳5.9bn). 2025 just positive "
-        "on ৳8.9bn investment income.",
-    "Net Operating Margin": "Slid from 1.23% to 0.80% in 2024 because of heavy provisioning, then reached a "
-        "5-year high of 1.35% in 2025.",
-    "Earnings Per Share (EPS)": "৳2.16 → ৳1.24 (2024) → ৳2.54 (2025), the highest of the period, even though "
-        "the share count grew 11% from stock dividends.",
-    "Dividend Per Share (DPS)": "Cash dividend cut from 12% (৳1.20) to 6% and 5% in weak years (with stock "
-        "dividends instead), then restored to 10% (৳1.00) in 2025.",
-    "Retained Earnings Per Share (REPS)": "Follows EPS minus DPS: lowest in 2024 and highest in 2025, as "
-        "2025's profit was well above the ৳1.00 cash dividend.",
-    "Dividend Payout Ratio": "Ranged between 34% and 58%. Lower in 2022 and 2025: in 2022 the bank kept "
-        "capital by paying half in stock; in 2025 earnings rose faster than the dividend.",
-    "Retention Rate": "Mirror of payout: 45% → 61%. More profit is now kept to build capital, which matters "
-        "because CRAR is close to the minimum.",
-    "Dividend Yield Ratio": "High (4.5%–8.9%) because the share price is low. 2025's 8.85% is driven by the "
-        "10% cash dividend on a ৳11.30 share price.",
-    "Net Profit Margin": "Fell from 9.4% to 6.0% (3.2% in 2024). Revenue doubled (৳22.0bn → ৳44.9bn) mainly "
-        "from higher interest rates, but interest costs, provisions and tax absorbed most of it.",
-    "Leverage Ratio": "Edged up from 93.96% to 94.56% (peak 94.89% in 2024): liabilities grew faster than "
-        "equity.",
-    "Equity Multiplier": "16.6x → 19.6x (2024) → 18.4x. Assets grew 33% but equity only 20%, as low profits "
-        "and dividends limited capital building. 2025's retained profit pulled it back down.",
-    "Interest Coverage Ratio": "Weakened from 1.40x to 1.24x (1.17x in 2024). Interest expense rose 2.4x "
-        "(৳10.4bn → ৳25.2bn) as deposit rates climbed; thin cushion.",
-    "Internal Capital Growth Rate (ICGR)": "Steady at 7%–8% until 2025, when it rose to 10.5% as retained "
-        "earnings jumped to ৳2.5bn.",
-    "Asset Utilization Ratio": "Rose steadily from 6.6% to 10.1%: higher loan and treasury yields plus "
-        "investment income doubled revenue per taka of assets.",
-    "Expense Control Efficiency Ratio": "Fell from 18.7% to 13.4% (8.9% in 2024): a smaller share of revenue "
-        "is left as profit, mainly because interest costs rose faster than revenue.",
-    "Operating Efficiency Ratio": "Worsened from 81.3% to 86.6% (91.1% in 2024). Lower is better; the "
-        "increase comes from interest expense and loan-loss provisions, not staff or admin costs.",
-    "Tax Management Efficiency Ratio": "Bank keeps 36%–50% of pre-tax profit. 2024 was worst (36%): tax of "
-        "৳2.2bn on ৳3.45bn PBT, likely because part of the provisions is not tax-deductible. Improved to 44.7% in 2025.",
-    "Employee Productivity Ratio": "Pre-tax profit per employee ৳2.04m → ৳1.74m (2024) → ৳2.80m (2025), "
-        "even with 166 more staff in 2025.",
-    "Price-to-Earnings Ratio": "Fell from 6.5x to 4.4x: EPS rose 17% while the share price fell from ৳14.00 "
-        "to ৳11.30. The market has not rewarded the 2025 recovery.",
-    "Market-to-Book Ratio": "Below 1.0 throughout and falling (0.66x → 0.49x): shares trade at about half of "
-        "book value (BVPS ≈ ৳22.9), reflecting concerns over asset quality and capital.",
-    "Total Capital to RWA (CRAR)": "Fell from 14.65% to 13.39%, under 1pp above the 12.5% requirement. "
-        "RWA grew 36% vs capital 24%. 2024 also deferred a ৳500 crore provision shortfall under a "
-        "Bangladesh Bank NOC.",
-    "Tier-1 Capital to RWA": "Fell from 9.09% to 8.59% even after adding ৳200 crore of AT-1 perpetual bonds. "
-        "Core capital grew more slowly than risk assets.",
-    "Tier-2 Capital to RWA": "Declined from 5.56% to 4.80%: Tier-2 capital grew only 17% (৳1,190 → ৳1,394 crore) while RWA "
-        "grew 36%. A lower Tier-2 share means a higher-quality mix but less total cushion.",
-}
-r_ = 4
-for label, (rr, fmt) in ratio_rows.items():
-    an[f"A{r_}"] = label
-    an[f"B{r_}"] = f"=Ratios!C{rr}"
-    an[f"C{r_}"] = f"=Ratios!G{rr}"
-    an[f"D{r_}"] = f"=Ratios!K{rr}"
-    an[f"E{r_}"] = NOTES[label]
-    for col in "BCD":
-        an[f"{col}{r_}"].font = GREEN
-        an[f"{col}{r_}"].alignment = Alignment(horizontal="center", vertical="top")
-    an[f"B{r_}"].number_format = fmt
-    an[f"C{r_}"].number_format = fmt
-    an[f"A{r_}"].font = BOLD
-    an[f"A{r_}"].alignment = WRAP
-    an[f"E{r_}"].font = BLACK
-    an[f"E{r_}"].alignment = WRAP
-    for col in "ABCDE":
-        an[f"{col}{r_}"].border = BOX
-    an.row_dimensions[r_].height = 48
-    r_ += 1
-an.column_dimensions["A"].width = 30
-an.column_dimensions["B"].width = 12
-an.column_dimensions["C"].width = 12
-an.column_dimensions["D"].width = 16
-an.column_dimensions["E"].width = 110
-an.freeze_panes = "B4"
-
 # --------------------------------------------------------- Sources & Notes
 sn = wb.create_sheet("Sources & Notes")
 title(sn, "Sources, Assumptions and Colour Legend")
@@ -610,10 +420,7 @@ lines = [
 ]
 for y in YEARS:
     bs, pl, car = PAGES[y]
-    lines.append((f"Annual Report {y}", f"{AR[y]}  — solo Balance Sheet PDF p.{bs}, P&L p.{pl}, "
-                                        f"Capital Adequacy p.{car}"))
-for y in YEARS:
-    lines.append((f"Basel III disclosure {y}", BASEL[y]))
+    lines.append((f"Annual Report {y}", f"{AR[y]}  — solo Balance Sheet PDF p.{bs}, P&L p.{pl}"))
 lines += [
     ("Market price, employees", "Annual Report 2025, 'Five Years' Financial Progress', PDF p.64 "
                                 "(matches earlier reports)."),
@@ -632,8 +439,7 @@ lines += [
                     "Stock dividends (6% for 2022, 5% for 2024) add shares, not cash."),
     ("7. EPS", "Net income ÷ year-end shares, like the sample. The bank's own EPS is restated for later "
                "bonus shares (e.g. 2024: ৳1.18 vs our ৳1.24)."),
-    ("8. 2024 Tier-2 capital", "AR 2024 p.466 prints ৳2,285.50 crore (typo). Basel III 2024 table gives "
-                               "৳1,265.20 crore, which matches the 4.78% ratio."),
+    ("8. ICGR", "Internal capital growth rate = (Net income − Cash dividend) ÷ Equity, i.e. ROE × retention rate."),
     ("9. Ratios", "Year-end balances (not averages), same as the sample workbook."),
 ]
 for i, (k, v) in enumerate(lines, start=3):
