@@ -480,4 +480,5 @@ for p in body.iter(w("p")):
 
 tree.write(path, xml_declaration=True, encoding="UTF-8", standalone=True)
 shutil.copy(CHART, f"{DOC}/word/media/image23.png")
+shutil.copy(CHART.replace("c21.png", "c19.png"), f"{DOC}/word/media/image20.png")  # ICGR chart: was the old definition (8.06%…10.52%)
 print("\n".join(log))
