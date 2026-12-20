@@ -273,6 +273,10 @@ p = find("Net Operating Margin represents")
 for s in ["The greater the Net Operating Margin, the more efficiently the bank produces operating profits from the assets.",
           "This bank\u2019s net operating margin is 1.12%.", "This means that 1.12% of the total assets produced operating profit."]:
     del_text(p, s)
+replace_text(find("Net Operating Margin represents"),
+             "It is calculated by dividing the difference between total operating expenses and total operating revenue by the total assets.",
+             "It is calculated as total operating revenue minus total operating expenses (that is, profit before tax), divided by total assets.")
+log.append("Net Operating Margin: definition corrected (revenue minus expenses, divided by total assets)")
 p = find("EPS shows the profit per share")
 for s in ["This is important as it relates to the value for the shareholder in regard to the profitability of the bank and the value returned to the shareholders.",
           "The larger this number, the more the value returned to the shareholders and the more the bank maximizes the profit of the bank.",
@@ -347,6 +351,10 @@ replace_para(find("This ratio shows the efficiency with which a bank manages its
 del_text(find("This ratio decreased from 18.74% in 2021"), "The margin was also decreased due to decreased investment income and provisions but was made up in 2025.")
 del_text(find("This ratio shows the efficiency with which a bank manages its operating costs"),
          "An operating efficiency ratio of 81.26% shows that for every Tk 100 of operating income the bank spends Tk 81.26 on operating costs. 18.74% of the operating income represents the pre-tax income.")
+p = find("This ratio shows the efficiency with which a bank manages its operating costs")
+replace_text(p, "This ratio shows the efficiency with which a bank manages its operating costs with respect to its operating income. This ratio is smaller is preferred because it shows that the operating costs represent a smaller portion of the operating income for the bank.",
+             "The operating efficiency ratio is total operating expense (interest expense, operating expenses and provisions) divided by total operating revenue (interest income plus non-interest income). It shows how many taka the bank spends to earn each taka of revenue, so a lower ratio is better. It is not the same as the cost-to-income ratio, which uses operating expenses only.")
+log.append("Operating Efficiency Ratio: definition now matches the Excel formula; broken sentence fixed")
 replace_para(find("The operating efficiency ratio decreased from 81.26%"),
              "The operating efficiency ratio rose from 81.26% in 2021 to 91.07% in 2024 and then fell to 86.60% in 2025. Since a lower ratio is better, efficiency became weaker until 2024 and improved in 2025. Operating costs rose from Tk 4.93 billion to Tk 7.93 billion between 2021 and 2025, but they fell from 22.5% to 17.7% of total revenue. The main problem was interest expense, which rose from 47.4% to 56.2% of total revenue. So the weaker ratio comes from higher funding costs, not from poor cost control.")
 p = find("This ratio shows the efficiency with which a bank manages its taxes")

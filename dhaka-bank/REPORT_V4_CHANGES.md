@@ -42,3 +42,11 @@
 **Not verified from a primary source:**
 - The policy-rate statement is general ("raised several times during 2022–2024") and is cited to Bangladesh Bank's monetary policy statements; no specific rates are quoted.
 - The 37.5% corporate tax rate for listed banks was not checked against a source.
+
+## Follow-up fixes (second review)
+
+| Item | Issue found | Fix |
+|---|---|---|
+| ICGR chart (page 17) | The chart image showed the old ICGR definition (8.06% → 10.52%); the table and Excel show 4.53% → 6.73% | Image replaced with the chart from the final Excel. All 27 charts re-checked against their tables: all match |
+| Net Operating Margin definition (page 10/11) | Said "the difference between total operating expenses and total operating revenue", which has the order reversed | Now: total operating revenue minus total operating expenses (profit before tax), divided by total assets, as in the Excel formula |
+| Operating Efficiency Ratio (page 20) | Definition said "operating costs ÷ operating income", which doesn't match the Excel formula. "This ratio is smaller is preferred" was a broken sentence | Now: total operating expense (interest expense, operating expenses and provisions) ÷ total operating revenue. Lower is better. Added a note that it is not the cost-to-income ratio. The name is kept (Rose & Hudgins term) |
