@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "By Tue 22 Dec (2 days): Ancona (UNIVPM) 1st pre-evaluation call (Data Science for Finance and Economics; 2nd call 12 Feb – 12 Mar) and Milano-Bicocca International Economics, both with your NSU English-medium (MOI) letter.",
-    "Enter your IELTS band in the tracker as soon as you have it; GrEnFIn, Bocconi and most Erasmus forms need the certificate.",
+    "Tomorrow, Tue 22 Dec: last day for Ancona (UNIVPM) Data Science for Finance and Economics (1st call; 2nd call 12 Feb – 12 Mar) and Milano-Bicocca International Economics; both take your NSU English-medium (MOI) letter.",
+    "Enter your 5 Dec IELTS band in the tracker; GrEnFIn (7 Jan), Bocconi and most Erasmus forms need the certificate.",
     "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET (2 choices: Corvinus Finance, BME Finance, Debrecen); Macerata's last non-EU interview is 12 Jan; Pavia 12–20 Jan, Bergamo 15 Jan, Cattolica 20 Jan.",
-    "Brescia LMINT scholarship (€8,000/yr, MOI accepted, GPA 3.2 cut-off) closes 1 Feb 2027, 12:00 CET on PICA; Padua Call Two closes 1 Mar."
+    "Then: Brescia LMINT (€8,000/yr, MOI accepted) by 1 Feb on PICA; Padua Call Two by 1 Mar; unibz Bolzano Data Analytics (MOI accepted) 1 Mar – 28 Apr."
    ]
   },
   "sch": {
@@ -241,7 +241,7 @@
     }
    ],
    "next": [
-    "Today: chase your two referees so their letters reach the GrEnFIn portal before 7 Jan; EMLE closes 31 Dec.",
+    "This week: EPOG SOP draft and confirm both referees have the GrEnFIn portal emails (deadline 7 Jan); EMLE closes 31 Dec.",
     "Fix your 3 Erasmus Mundus choices: DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE, TSM M1 Finance); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May)."
@@ -1402,6 +1402,18 @@
    "factor": "admission",
    "link": "https://www.international.univpm.it/?p=1689",
    "verified": true
+  },
+  {
+   "id": "it-unibz-dataanalytics-moi",
+   "date": "2026-12-21",
+   "added": "2026-12-21",
+   "country": "it",
+   "title": "unibz Bolzano Data Analytics MSc: English-taught degree counts as C1, ~€1,200/yr",
+   "detail": "The 2027/28 admission rules accept a bachelor taught in English as C1 proof, so no IELTS is needed. Non-EU applicants get one window, 1 Mar – 28 Apr 2027, for just 10 places ranked mostly on grades.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://www.unibz.it/assets/CoursesPDF/master-in-data-analytics-for-economics-and-management_admission-information_en_GB.pdf",
+   "verified": true
   }
  ],
  "picks": [
@@ -2274,6 +2286,19 @@
    "fit": "medium",
    "why": "A ranked public-university finance master in English that takes BBA graduates; selective (24%), and ask whether your MOI letter waives the English test.",
    "link": "https://tsm-education.fr/en/programmes/masters/finance/track-finance-m1",
+   "verified": true
+  },
+  {
+   "id": "it-unibz-data-analytics",
+   "name": "unibz Bolzano: Master in Data Analytics for Economics and Management",
+   "country": "it",
+   "kind": "program",
+   "funding": "Tuition about €1,200/yr; provincial grants possible",
+   "deadline": "2027-04-28",
+   "added": "2026-12-21",
+   "fit": "medium",
+   "why": "English-taught business analytics MSc that takes your NSU English-medium degree instead of IELTS, at low tuition; only 10 non-EU places, so a backup.",
+   "link": "https://www.unibz.it/en/faculties/economics-management/master-data-analytics-economics-management",
    "verified": true
   }
  ]

@@ -624,6 +624,22 @@
   "verified": true
  },
  {
+  "id": "it-unibz-data-analytics",
+  "country": "Italy",
+  "deadline": "2027-04-28",
+  "deadlineNote": "2027/28 non-EU (living abroad) applicants get ONE window only: Early Bird 1 Mar – 28 Apr 2027, noon Italian time. Ranking by 26 May 2027; then pay the 1st instalment and do Universitaly.",
+  "eligibility": "3-year+ bachelor with at least 12 ECTS in Economics/Business and 12 ECTS in Statistics-Maths and/or Computer Science (at least 2 ECTS computing). Can apply before graduating with 140+ ECTS. English B2; a bachelor taught in English counts as C1 (upload an MOI letter if the transcript doesn't say so). Only 10 non-EU places; ranking is mostly by grade average (max 88 of ~100 points, minimum 55 to be ranked). Fee €50.",
+  "field": "Business Analytics / Data",
+  "fit": "medium",
+  "funding": "Tuition about €1,200/year; DSU-style grants from the Province of Bozen-Bolzano possible",
+  "kind": "program",
+  "link": "https://www.unibz.it/en/faculties/economics-management/master-data-analytics-economics-management",
+  "name": "Free University of Bozen-Bolzano (unibz): Master in Data Analytics for Economics and Management (English)",
+  "notes": "Read the official 2027/28 admission information PDF (https://www.unibz.it/assets/CoursesPDF/master-in-data-analytics-for-economics-and-management_admission-information_en_GB.pdf) on 2026-12-21. Two tracks: Data Analytics for Economics and Business Analytics. No IELTS needed if NSU confirms English-medium teaching (+5 points for C1). Check your NSU transcript has enough statistics/maths and at least one computing course. Small intake (10 non-EU), so treat as a backup alongside Padua/Pavia.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "it-unipi-economics",
   "country": "Italy",
   "deadline": "2027-04-30",
