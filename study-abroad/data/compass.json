@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "Tomorrow, Tue 22 Dec: last day for Ancona (UNIVPM) Data Science for Finance and Economics (1st call; 2nd call 12 Feb – 12 Mar) and Milano-Bicocca International Economics; both take your NSU English-medium (MOI) letter.",
-    "Enter your 5 Dec IELTS band in the tracker; GrEnFIn (7 Jan), Bocconi and most Erasmus forms need the certificate.",
-    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET (2 choices: Corvinus Finance, BME Finance, Debrecen); Macerata's last non-EU interview is 12 Jan; Pavia 12–20 Jan, Bergamo 15 Jan, Cattolica 20 Jan.",
-    "Then: Brescia LMINT (€8,000/yr, MOI accepted) by 1 Feb on PICA; Padua Call Two by 1 Mar; unibz Bolzano Data Analytics (MOI accepted) 1 Mar – 28 Apr."
+    "Today, Tue 22 Dec: last day for Milano-Bicocca International Economics and Ancona (UNIVPM) Data Science for Finance and Economics (1st call; 2nd call 12 Feb – 12 Mar); both take your NSU English-medium (MOI) letter.",
+    "Enter your 5 Dec IELTS band in the tracker, and ask NSU for your graduation month: Brescia needs the degree by 15 June 2027, Genoa by 15 Aug.",
+    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET (2 choices: Corvinus Finance, BME Finance, Debrecen); Macerata's last non-EU interview is 12 Jan; Pavia 12–20 Jan, Bergamo 15 Jan (second window to 31 Jan), Cattolica 20 Jan.",
+    "Then: Brescia LMINT (€8,000/yr, MOI accepted) by 1 Feb on PICA; Padua Call Two by 1 Mar; Genoa (open now, MOI accepted) pay by 25 Mar; unibz Bolzano Data Analytics 1 Mar – 28 Apr."
    ]
   },
   "sch": {
@@ -241,7 +241,7 @@
     }
    ],
    "next": [
-    "This week: EPOG SOP draft and confirm both referees have the GrEnFIn portal emails (deadline 7 Jan); EMLE closes 31 Dec.",
+    "This week: EMLE closes 31 Dec for non-Europeans; finish the GrEnFIn draft and confirm both referees have the portal emails (deadline 7 Jan, 11:00 CET).",
     "Fix your 3 Erasmus Mundus choices: DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE, TSM M1 Finance); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May)."
@@ -363,8 +363,8 @@
    "id": "hu-sh-2027-deadline",
    "date": "2026-10-25",
    "country": "hu",
-   "title": "Stipendium Hungaricum 2027/28: deadline expected 15 Jan 2027",
-   "detail": "The official 2027/28 call (published 11 Dec 2026) confirms the deadline: 15 Jan 2027, 2 p.m. CET. Apply online and get nominated by Bangladesh's Ministry of Education, which may set an earlier date.",
+   "title": "Stipendium Hungaricum 2027/28: deadline is 15 Jan 2027",
+   "detail": "The official 2027/28 call (published 11 Dec 2026) confirms the deadline: 15 Jan 2027, 2 p.m. CET. Apply online and get nominated by Bangladesh's Ministry of Education; the official Bangladesh page says the ministry's deadline is the same.",
    "impact": "up",
    "factor": "funding",
    "link": "https://stipendiumhungaricum.hu/apply/",
@@ -1193,7 +1193,7 @@
    "added": "2026-12-10",
    "country": "it",
    "title": "Genoa MSc Economics and Data Science (English) accepts an English-medium letter",
-   "detail": "UniGe's pre-assessment page for English-taught Master's accepts a certificate that your bachelor's was taught in English instead of IELTS; foreign degrees need 75% of the maximum grade plus an online interview. 2027/28 dates not out yet; no score change.",
+   "detail": "UniGe's pre-assessment page for English-taught Master's accepts a certificate that your bachelor's was taught in English instead of IELTS; foreign degrees need 75% of the maximum grade plus an online interview. The 2027/28 session opened 14 Dec 2026; no score change.",
    "impact": "up",
    "factor": "admission",
    "link": "https://unige.it/en/internazionale/pre-assessment-procedure-master-degrees-taught-english-only-non-eu-students-living",
@@ -1413,6 +1413,42 @@
    "impact": "up",
    "factor": "admission",
    "link": "https://www.unibz.it/assets/CoursesPDF/master-in-data-analytics-for-economics-and-management_admission-information_en_GB.pdf",
+   "verified": true
+  },
+  {
+   "id": "it-unige-2027-open",
+   "date": "2026-12-14",
+   "added": "2026-12-22",
+   "country": "it",
+   "title": "Genoa 2027/28 is open for visa applicants until late March; MOI letter accepted",
+   "detail": "The visa-applicant session opened 14 Dec; the €30 fee (covers two courses) must be paid by 26 Mar 2027, 12:00 a.m. Rome time, and results come by 28 May. Economics and Data Science and MEET both take an English-medium certificate and need 75%. Scores unchanged.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://unige.it/en/internazionale/iscrizioni-internazionali/unigeapply",
+   "verified": true
+  },
+  {
+   "id": "hu-sh-bd-same-deadline",
+   "date": "2026-12-22",
+   "added": "2026-12-22",
+   "country": "hu",
+   "title": "Stipendium Hungaricum: Bangladesh ministry's deadline is the same as Tempus's",
+   "detail": "The official Bangladesh page names the Secondary and Higher Education Division as Sending Partner and says its deadline matches Tempus's (15 Jan 2027). It has no 2027/28-specific notice, so confirm the nomination step with ds_stp@moedu.gov.bd.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://stipendiumhungaricum.hu/partners/bangladesh/",
+   "verified": true
+  },
+  {
+   "id": "it-brescia-degree-15jun",
+   "date": "2026-12-14",
+   "added": "2026-12-22",
+   "country": "it",
+   "title": "Brescia 2027/28: your bachelor's must be finished by 15 June 2027",
+   "detail": "Brescia's admission notice sets 15 June 2027 as the last date to obtain the degree, with original documents sent by 30 June. Confirm your NSU graduation month before using your one application there (closes 1 Feb).",
+   "impact": "watch",
+   "factor": "admission",
+   "link": "https://www.unibs.it/sites/default/files/2026-12/Notice%2027%2028_ENG.pdf",
    "verified": true
   }
  ],
@@ -2137,8 +2173,8 @@
    "name": "University of Genoa: MSc Economics and Data Science",
    "country": "it",
    "kind": "program",
-   "funding": "Public fees, income-based; Liguria DSU grant possible",
-   "deadline": null,
+   "funding": "Public fees, income-based; €30 fee covers two courses; Liguria DSU grant possible",
+   "deadline": "2027-03-25",
    "added": "2026-12-10",
    "fit": "high",
    "why": "An English economics-and-data Master's that accepts your NSU English-medium letter, with a 75% grade bar you clear (about 80%).",
@@ -2299,6 +2335,19 @@
    "fit": "medium",
    "why": "English-taught business analytics MSc that takes your NSU English-medium degree instead of IELTS, at low tuition; only 10 non-EU places, so a backup.",
    "link": "https://www.unibz.it/en/faculties/economics-management/master-data-analytics-economics-management",
+   "verified": true
+  },
+  {
+   "id": "it-unige-meet",
+   "name": "University of Genoa: MSc Management for Energy and Environmental Transition",
+   "country": "it",
+   "kind": "program",
+   "funding": "Fees €0–3,000/yr by income; €30 fee covers two Genoa courses",
+   "deadline": "2027-03-25",
+   "added": "2026-12-22",
+   "fit": "medium",
+   "why": "A management Master's with sustainable finance that takes your NSU English-medium letter; teaching is mostly remote, so check the visa position first.",
+   "link": "https://corsi.unige.it/en/corsi/11939",
    "verified": true
   }
  ]
