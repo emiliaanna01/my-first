@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "Today, Tue 22 Dec: last day for Milano-Bicocca International Economics and Ancona (UNIVPM) Data Science for Finance and Economics (1st call; 2nd call 12 Feb – 12 Mar); both take your NSU English-medium (MOI) letter.",
-    "Enter your 5 Dec IELTS band in the tracker, and ask NSU for your graduation month: Brescia needs the degree by 15 June 2027, Genoa by 15 Aug.",
-    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET (2 choices: Corvinus Finance, BME Finance, Debrecen); Macerata's last non-EU interview is 12 Jan; Pavia 12–20 Jan, Bergamo 15 Jan (second window to 31 Jan), Cattolica 20 Jan.",
-    "Then: Brescia LMINT (€8,000/yr, MOI accepted) by 1 Feb on PICA; Padua Call Two by 1 Mar; Genoa (open now, MOI accepted) pay by 25 Mar; unibz Bolzano Data Analytics 1 Mar – 28 Apr."
+    "This week: enter your 5 Dec IELTS band in the tracker, and ask NSU for your graduation month: Brescia needs the degree by 15 June 2027, Genoa by 15 Aug.",
+    "Email Calabria (unicaladmission@unical.it) to ask if a final-year student can apply for Finance and Insurance; its scholarship call is expected in January.",
+    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET (2 choices). Italy in January: Macerata's last non-EU interview 12 Jan, Pavia 12–20 Jan, Bergamo 15 Jan (second window to 31 Jan), Cattolica 20 Jan.",
+    "Then: Brescia LMINT (€8,000/yr, MOI accepted) by 1 Feb; Padua Call Two by 1 Mar; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa (open now, MOI accepted) pay by 25 Mar."
    ]
   },
   "sch": {
@@ -241,7 +241,7 @@
     }
    ],
    "next": [
-    "This week: EMLE closes 31 Dec for non-Europeans; finish the GrEnFIn draft and confirm both referees have the portal emails (deadline 7 Jan, 11:00 CET).",
+    "By 31 Dec: EMLE closes for non-Europeans. Finish the GrEnFIn draft and confirm both referees have the portal emails (deadline 7 Jan, 11:00 CET).",
     "Fix your 3 Erasmus Mundus choices: DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE, TSM M1 Finance); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May)."
@@ -569,8 +569,8 @@
    "added": "2026-11-13",
    "country": "it",
    "title": "Turin Quantitative Finance checks English at the interview, no certificate listed",
-   "detail": "The University of Turin's application page says B2 English is verified during the admission interview. It lists tuition of €2,800/year before income-based reductions and a €70 fee; 2027/28 is not open yet.",
-   "impact": "up",
+   "detail": "The University of Turin checks B2 English by certificate or at the admission interview. Tuition is listed at €2,800/year before reductions, plus a €70 fee. Correction: entry needs a 9.5/10 final grade or a top-ranked university, and the 2027/28 call closes 29 Jan 2027.",
+   "impact": "watch",
    "factor": "admission",
    "link": "https://apply.unito.it/it_IT/courses/course/288-quantitative-finance-and-insurance",
    "verified": true
@@ -1450,6 +1450,54 @@
    "factor": "admission",
    "link": "https://www.unibs.it/sites/default/files/2026-12/Notice%2027%2028_ENG.pdf",
    "verified": true
+  },
+  {
+   "id": "it-unical-fi-2027-january",
+   "date": "2026-12-23",
+   "added": "2026-12-23",
+   "country": "it",
+   "title": "Calabria finance Master's: housing, meals and ~€3,600/yr, new call due January",
+   "detail": "The official page expects the 2027/28 UnicalAdmission call in January 2027. Last year Finance and Insurance had 9 scholarship places for non-EU students, and English was tested by interview with no certificate required.",
+   "impact": "up",
+   "factor": "funding",
+   "link": "https://www.unical.it/internazionale/intenational-students/unical-admission/",
+   "verified": true
+  },
+  {
+   "id": "it-unito-qfi-grade-rule",
+   "date": "2026-11-11",
+   "added": "2026-12-23",
+   "country": "it",
+   "title": "Turin Quantitative Finance needs a 9.5/10 grade; visa applications are now capped",
+   "detail": "The programme only considers a final grade of 9.5/10 or a top-12.5% RePEc university, so a 3.21 CGPA most likely misses it. Turin's call closes 29 Jan 2027 and stops early once applications reach four times the quota.",
+   "impact": "down",
+   "factor": "admission",
+   "link": "https://apply.unito.it/en_GB/news/new/26-can-i-apply",
+   "verified": true
+  },
+  {
+   "id": "it-palermo-1st-call-2027",
+   "date": "2026-12-23",
+   "added": "2026-12-23",
+   "country": "it",
+   "title": "Palermo opens its non-EU Master's call 15 Jan – 15 Mar, fees €211–378 a year",
+   "detail": "The English-taught Economic and Financial Analysis track is on its list. IELTS 5.5 is enough, but the university does not list an English-medium letter as proof.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://www.unipa.it/mobilita/en/new-students/new-students---enrolment/enrolment-procedures-for-extra-eu-foreign-students/",
+   "verified": true
+  },
+  {
+   "id": "it-messina-no-moi-2027",
+   "date": "2026-12-23",
+   "added": "2026-12-23",
+   "country": "it",
+   "title": "Messina: next non-EU window 2 Feb – 19 Mar; NSU English-medium letter not accepted",
+   "detail": "An English-taught degree only waives the B2 certificate if it comes from a listed native-English country. The English finance curriculum is still open to you with an IELTS result.",
+   "impact": "watch",
+   "factor": "language",
+   "link": "https://international.unime.it/study-us/application-and-admission/english-language-requirements",
+   "verified": true
   }
  ],
  "picks": [
@@ -1480,19 +1528,6 @@
    "added": "2026-10-25"
   },
   {
-   "id": "emjm-catalogue",
-   "name": "Erasmus Mundus catalogue: finance, data, management",
-   "country": "eu",
-   "kind": "search",
-   "funding": "Full: fees + €1,400/month",
-   "deadline": "2026-12-15",
-   "fit": "high",
-   "why": "Finish a shortlist of 3 by this date.",
-   "link": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-   "verified": true,
-   "added": "2026-10-25"
-  },
-  {
    "id": "it-unibo-qf",
    "name": "University of Bologna: MSc Quantitative Finance",
    "country": "it",
@@ -1511,9 +1546,9 @@
    "country": "it",
    "kind": "program",
    "funding": "Listed €2,800/yr before income-based reductions; EDISU DSU",
-   "deadline": null,
-   "fit": "high",
-   "why": "English B2 is checked at the interview with no certificate listed; Turin is cheaper than Milan.",
+   "deadline": "2027-01-29",
+   "fit": "low",
+   "why": "Entry needs a 9.5/10 final grade or a top-ranked university, so a 3.21 CGPA most likely misses it; ask Turin before paying.",
    "link": "https://apply.unito.it/it_IT/courses/course/288-quantitative-finance-and-insurance",
    "verified": true,
    "added": "2026-10-25"
@@ -2291,10 +2326,10 @@
    "country": "it",
    "kind": "program",
    "funding": "Public fees, regional DSU; €10 application",
-   "deadline": "2026-12-22",
+   "deadline": "2027-03-12",
    "added": "2026-12-17",
    "fit": "medium",
-   "why": "Free-access English Master's joining finance and data; 2027/28 pre-evaluation is about to open.",
+   "why": "Free-access English Master's joining finance and data; the next pre-evaluation call runs 12 Feb – 12 Mar 2027.",
    "link": "https://www.international.univpm.it/",
    "verified": true
   },
@@ -2348,6 +2383,58 @@
    "fit": "medium",
    "why": "A management Master's with sustainable finance that takes your NSU English-medium letter; teaching is mostly remote, so check the visa position first.",
    "link": "https://corsi.unige.it/en/corsi/11939",
+   "verified": true
+  },
+  {
+   "id": "it-unical-finance-insurance",
+   "name": "University of Calabria: MSc Finance and Insurance with UnicalAdmission scholarship",
+   "country": "it",
+   "kind": "scholarship",
+   "funding": "2026/27: fee, housing and meals + about €3,600/yr cash (9 places)",
+   "deadline": null,
+   "added": "2026-12-23",
+   "fit": "high",
+   "why": "Close to a full ride in your own field, and English is checked by interview instead of IELTS.",
+   "link": "https://www.unical.it/internazionale/intenational-students/unical-admission/",
+   "verified": true
+  },
+  {
+   "id": "it-palermo-efa",
+   "name": "University of Palermo: Economic and Financial Analysis (LM-56, English-taught)",
+   "country": "it",
+   "kind": "program",
+   "funding": "Fixed fee €211–378/yr; DSU separate",
+   "deadline": "2027-03-15",
+   "added": "2026-12-23",
+   "fit": "medium",
+   "why": "Among the cheapest English-taught finance options in Italy, and IELTS 5.5 is enough.",
+   "link": "https://www.unipa.it/mobilita/en/new-students/new-students---enrolment/enrolment-procedures-for-extra-eu-foreign-students/",
+   "verified": true
+  },
+  {
+   "id": "it-messina-qmf",
+   "name": "University of Messina: Quantitative Methods for Economics and Finance (English curriculum: Quantitative Methods for Finance)",
+   "country": "it",
+   "kind": "program",
+   "funding": "€40 application fee; tuition not checked",
+   "deadline": "2027-03-19",
+   "added": "2026-12-23",
+   "fit": "medium",
+   "why": "An English finance curriculum with two windows left, but it needs your IELTS certificate, not the NSU letter.",
+   "link": "https://international.unime.it/study-us/application-and-admission",
+   "verified": true
+  },
+  {
+   "id": "it-unisa-scholarship",
+   "name": "University of Salerno: UNISA scholarship for non-EU Master's students (e.g. Business Innovation and Informatics, English-taught)",
+   "country": "it",
+   "kind": "scholarship",
+   "funding": "2026/27: €8,000/yr value (€1,800 cash + room and board)",
+   "deadline": null,
+   "added": "2026-12-23",
+   "fit": "medium",
+   "why": "Covers room and board, and your AKIJ internship may earn selection points; a backup until the 2027/28 call appears.",
+   "link": "https://web.unisa.it/uploads/rescue/167/14294/call-for-applications-unisa-scholarship-2026-2027.pdf",
    "verified": true
   }
  ]
