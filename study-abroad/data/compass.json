@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "countries": [
   {
    "id": "de",
@@ -36,7 +36,7 @@
     "fr": 7
    },
    "note": {
-    "self": "Germany: old list closed 22 Nov; new portal list with no predicted wait (was 27+ months). Italy: VFS via Universitaly, summer rush. Hungary: D visa at the embassy's Dhaka Office (no trip to Delhi), fairly quick. France: Campus France, 3 interviews, about 3 months.",
+    "self": "Germany: old list closed 22 Nov; new portal list with no predicted wait (was 27+ months). Italy: VFS via Universitaly, summer rush; Dhaka lists only IELTS 6+ as English proof unless the university verifies it, plus 12 months of bank statements. Hungary: D visa at the embassy's Dhaka Office (no trip to Delhi), fairly quick. France: Campus France, 3 interviews, about 3 months.",
     "sch": "German-gov / EU-funded scholars skip Germany's queue. Stipendium Hungaricum and Eiffel holders get priority handling."
    }
   },
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "This week: enter your 5 Dec IELTS band in the tracker, and ask NSU for your graduation month: Brescia needs the degree by 15 June 2027, Genoa by 15 Aug.",
-    "Email Calabria (unicaladmission@unical.it) to ask if a final-year student can apply for Finance and Insurance; its scholarship call is expected in January.",
-    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET (2 choices). Italy in January: Macerata's last non-EU interview 12 Jan, Pavia 12–20 Jan, Bergamo 15 Jan (second window to 31 Jan), Cattolica 20 Jan.",
-    "Then: Brescia LMINT (€8,000/yr, MOI accepted) by 1 Feb; Padua Call Two by 1 Mar; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa (open now, MOI accepted) pay by 25 Mar."
+    "This week: enter your 5 Dec IELTS result in the tracker. Italy's Dhaka visa checklist lists only IELTS 6 or higher unless the university verifies your English, so an MOI letter alone is a risk.",
+    "Macerata: submit the pre-admission by 8 Jan (€20, final-year students accepted) for the 12 Jan non-EU interview.",
+    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET (2 choices). Italy in January: Bergamo 15 Jan (second window to 31 Jan), Pavia 12–20 Jan, Cattolica 20 Jan, Siena early round 13 Jan.",
+    "Then: Brescia LMINT (€8,000/yr) by 1 Feb with your degree finished by 15 June; Padua by 1 Mar; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa by 25 Mar; Sapienza by 30 Apr. Calabria's scholarship call is expected in January."
    ]
   },
   "sch": {
@@ -241,9 +241,9 @@
     }
    ],
    "next": [
-    "By 31 Dec: EMLE closes for non-Europeans. Finish the GrEnFIn draft and confirm both referees have the portal emails (deadline 7 Jan, 11:00 CET).",
+    "By 31 Dec: EMLE closes for non-Europeans. Then GrEnFIn closes 7 Jan, 11:00 CET: finish the draft and confirm both referees have the portal emails.",
     "Fix your 3 Erasmus Mundus choices: DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
-    "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE, TSM M1 Finance); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
+    "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE, TSM M1 Finance, Lille International Economics); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May)."
    ]
   },
@@ -1498,6 +1498,54 @@
    "factor": "language",
    "link": "https://international.unime.it/study-us/application-and-admission/english-language-requirements",
    "verified": true
+  },
+  {
+   "id": "it-dhaka-visa-ielts6",
+   "date": "2026-07-15",
+   "added": "2026-12-24",
+   "country": "it",
+   "title": "Italy visa in Dhaka: IELTS 6 is the only English proof listed, not an MOI letter",
+   "detail": "The embassy's 2026/27 checklist asks for IELTS 6 or higher, less than 2 years old, unless the university has already verified your English on Universitaly. It also wants 12 months of bank statements. The visa note is updated; the score stays because you planned to take IELTS.",
+   "impact": "down",
+   "factor": "visa",
+   "link": "https://ambdhaka.esteri.it/wp-content/uploads/2026/07/Study-University-pre-enrolment.pdf",
+   "verified": true
+  },
+  {
+   "id": "it-sapienza-2027-open",
+   "date": "2026-12-15",
+   "added": "2026-12-24",
+   "country": "it",
+   "title": "Sapienza Rome 2027/28 pre-selection is open until 30 Apr; finance MSc waives IELTS",
+   "detail": "MSc Finance and Insurance accepts a degree taught mainly in English and costs €300–1,500 a year. It asks for a minimum 85/100 grade, so ask how they convert 3.21/4 before paying the €30 fee.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://www.uniroma1.it/en/admissions",
+   "verified": true
+  },
+  {
+   "id": "it-siena-no-moi-2027",
+   "date": "2026-12-24",
+   "added": "2026-12-24",
+   "country": "it",
+   "title": "Siena MSc Finance: apply by 5 May 2027, but MOI letters no longer count",
+   "detail": "Siena stopped accepting English-medium letters from visa applicants because embassies reject them, so you need an IELTS result. Applying by 13 Jan gets an answer within four weeks.",
+   "impact": "watch",
+   "factor": "language",
+   "link": "https://admission.unisi.it/?p=1944",
+   "verified": true
+  },
+  {
+   "id": "it-unimc-intakes-2027",
+   "date": "2026-10-07",
+   "added": "2026-12-24",
+   "country": "it",
+   "title": "Macerata finance MSc: intake closes 8 Jan, and final-year students can apply",
+   "detail": "More intakes run to 30 Apr, but the course page marks the 12 Jan interview as the strict one for non-EU students. The fee is €20 and you can apply to only one programme.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://apply.unimc.it/en_GB/news/new/95-and-complete-your-pre-admission-application-unimc-20272028",
+   "verified": true
   }
  ],
  "picks": [
@@ -1884,7 +1932,7 @@
    "country": "it",
    "kind": "program",
    "funding": "€6,000/yr scholarship (1 award for the area) or Tuscany DSU",
-   "deadline": null,
+   "deadline": "2027-05-05",
    "added": "2026-11-23",
    "fit": "medium",
    "why": "An English-taught finance MSc in a cheap city that fits your BBA Finance; your IELTS result is the English proof.",
@@ -2000,13 +2048,13 @@
    "name": "Sapienza Rome: MSc Finance and Insurance",
    "country": "it",
    "kind": "program",
-   "funding": "Income-based fees (reported max ~€2,821/yr); Lazio DSU possible",
-   "deadline": null,
+   "funding": "€300–1,500/yr tuition; Lazio DSU possible",
+   "deadline": "2027-04-30",
    "added": "2026-11-28",
    "fit": "medium",
-   "why": "Large public university in Rome with an English finance and risk track; the 2027/28 pre-selection is expected to open in late December.",
+   "why": "English finance and risk track that waives IELTS for English-taught degrees; check first how they convert 3.21/4 against their 85/100 minimum.",
    "link": "https://www.uniroma1.it/en/admissions",
-   "verified": false
+   "verified": true
   },
   {
    "id": "de-mannheim-mmfact",
@@ -2313,10 +2361,10 @@
    "country": "it",
    "kind": "program",
    "funding": "Low fees; UniMC scholarships and Invest Your Talent eligible",
-   "deadline": "2027-01-12",
+   "deadline": "2027-01-08",
    "added": "2026-12-17",
    "fit": "high",
-   "why": "English-taught finance Master's that accepts your NSU English-medium letter instead of IELTS, with a non-EU interview on 12 Jan 2027.",
+   "why": "English-taught finance Master's that accepts your NSU English-medium letter for admission and takes final-year students; apply by 8 Jan for the 12 Jan non-EU interview.",
    "link": "https://corsi.unimc.it/en/ife/how-to-enrol",
    "verified": true
   },
@@ -2435,6 +2483,19 @@
    "fit": "medium",
    "why": "Covers room and board, and your AKIJ internship may earn selection points; a backup until the 2027/28 call appears.",
    "link": "https://web.unisa.it/uploads/rescue/167/14294/call-for-applications-unisa-scholarship-2026-2027.pdf",
+   "verified": true
+  },
+  {
+   "id": "fr-lille-intl-econ",
+   "name": "University of Lille: Master International Economics",
+   "country": "fr",
+   "kind": "program",
+   "funding": "Partial waiver of the higher non-EU fee possible",
+   "deadline": "2027-01-15",
+   "added": "2026-12-24",
+   "fit": "medium",
+   "why": "English-taught economics Master's open on Études en France that accepts other evidence of B2 English, though it wants an excellent record.",
+   "link": "https://formation.univ-lille.fr/fr/offre-de-formation/master-lmd-XB/master-economie-internationale-MG002403/international-economics-MX002404.html",
    "verified": true
   }
  ]
