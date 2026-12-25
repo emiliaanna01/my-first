@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "countries": [
   {
    "id": "de",
@@ -202,7 +202,7 @@
      "country": "eu",
      "title": "Erasmus Mundus + Stipendium Hungaricum, in parallel",
      "status": "watch",
-     "detail": "Both are free to apply and close in January. Hungary is fully funded, but your wife can't join on family reunification while you study."
+     "detail": "Both are free to apply. Stipendium Hungaricum now closes 1 Feb; most of your Erasmus Mundus choices close in January. Hungary is fully funded, but your wife can't join on family reunification while you study."
     },
     {
      "country": "de",
@@ -214,8 +214,8 @@
    "next": [
     "This week: enter your 5 Dec IELTS result in the tracker. Italy's Dhaka visa checklist lists only IELTS 6 or higher unless the university verifies your English, so an MOI letter alone is a risk.",
     "Macerata: submit the pre-admission by 8 Jan (€20, final-year students accepted) for the 12 Jan non-EU interview.",
-    "Stipendium Hungaricum closes 15 Jan 2027, 2 p.m. CET (2 choices). Italy in January: Bergamo 15 Jan (second window to 31 Jan), Pavia 12–20 Jan, Cattolica 20 Jan, Siena early round 13 Jan.",
-    "Then: Brescia LMINT (€8,000/yr) by 1 Feb with your degree finished by 15 June; Padua by 1 Mar; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa by 25 Mar; Sapienza by 30 Apr. Calabria's scholarship call is expected in January."
+    "Stipendium Hungaricum is extended to 1 Feb 2027, 2 p.m. CET (2 choices), but aim for 15 Jan until the Bangladesh ministry confirms its date. Italy in January: Siena early round 13 Jan, Bergamo 15 Jan (second window to 31 Jan), Pavia 12–20 Jan, Cattolica 20 Jan.",
+    "Then: Brescia LMINT (€8,000/yr) by 1 Feb with your degree finished by 15 June; Padua by 1 Mar; Tor Vergata Finance and Banking 11 Jan – 11 Mar; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa by 25 Mar; Sapienza by 30 Apr. Calabria's scholarship call is expected in January."
    ]
   },
   "sch": {
@@ -247,8 +247,8 @@
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May)."
    ]
   },
-  "changedOn": "2026-11-24",
-  "changeNote": "Germany's self-funded route now reflects the embassy's 22 Nov update (new portal waiting list, no predicted wait); still blocked, ranking unchanged."
+  "changedOn": "2026-12-25",
+  "changeNote": "Stipendium Hungaricum's deadline moved from 15 Jan to 1 Feb 2027, so the Hungary route has more time; the country ranking is unchanged."
  },
  "signals": [
   {
@@ -363,11 +363,11 @@
    "id": "hu-sh-2027-deadline",
    "date": "2026-10-25",
    "country": "hu",
-   "title": "Stipendium Hungaricum 2027/28: deadline is 15 Jan 2027",
-   "detail": "The official 2027/28 call (published 11 Dec 2026) confirms the deadline: 15 Jan 2027, 2 p.m. CET. Apply online and get nominated by Bangladesh's Ministry of Education; the official Bangladesh page says the ministry's deadline is the same.",
+   "title": "Stipendium Hungaricum 2027/28: deadline is now 1 Feb 2027",
+   "detail": "Extended on 22 Dec from 15 Jan to 1 Feb 2027, 2 p.m. CET. Apply online and get nominated by Bangladesh's Ministry of Education; confirm the ministry's own date with them.",
    "impact": "up",
    "factor": "funding",
-   "link": "https://stipendiumhungaricum.hu/apply/",
+   "link": "https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants",
    "verified": true,
    "added": "2026-10-25"
   },
@@ -1228,7 +1228,7 @@
    "date": "2026-12-11",
    "added": "2026-12-12",
    "country": "hu",
-   "title": "Stipendium Hungaricum 2027/28 call is out: 15 Jan deadline, only 2 programmes",
+   "title": "Stipendium Hungaricum 2027/28 call is out: only 2 programmes, now due 1 Feb",
    "detail": "The official call published 11 Dec lists Bangladesh as a Sending Partner and allows up to two programmes in order of preference, fixed after the deadline. Put your strongest fit (e.g. Corvinus or BME Finance) first.",
    "impact": "up",
    "factor": "funding",
@@ -1253,7 +1253,7 @@
    "added": "2026-12-13",
    "country": "hu",
    "title": "Corvinus MSc Business Informatics: an SH data-analytics option without IELTS",
-   "detail": "The official SH listing tests English in Corvinus's own online exam; the programme has a Data Analytics specialisation and costs €4,000 a semester self-funded. SH deadline 15 Jan 2027.",
+   "detail": "The official SH listing tests English in Corvinus's own online exam; the programme has a Data Analytics specialisation and costs €4,000 a semester self-funded. SH deadline 1 Feb 2027 (extended).",
    "impact": "up",
    "factor": "programmes",
    "link": "https://apply.stipendiumhungaricum.hu/courses/course/369",
@@ -1265,7 +1265,7 @@
    "added": "2026-12-14",
    "country": "hu",
    "title": "Sopron MSc International Economy and Business: another SH option, needs IELTS 6.5",
-   "detail": "The official SH listing shows a 4-semester English MSc with corporate finance, accounting and international finance, open to Bangladeshi applicants; it asks for IELTS 6.5 or TOEFL 90 and lists no MOI option. SH deadline 15 Jan 2027.",
+   "detail": "The official SH listing shows a 4-semester English MSc with corporate finance, accounting and international finance, open to Bangladeshi applicants; it asks for IELTS 6.5 or TOEFL 90 and lists no MOI option. SH deadline 1 Feb 2027 (extended).",
    "impact": "up",
    "factor": "programmes",
    "link": "https://apply.stipendiumhungaricum.hu/courses/course/1659",
@@ -1433,7 +1433,7 @@
    "added": "2026-12-22",
    "country": "hu",
    "title": "Stipendium Hungaricum: Bangladesh ministry's deadline is the same as Tempus's",
-   "detail": "The official Bangladesh page names the Secondary and Higher Education Division as Sending Partner and says its deadline matches Tempus's (15 Jan 2027). It has no 2027/28-specific notice, so confirm the nomination step with ds_stp@moedu.gov.bd.",
+   "detail": "The official Bangladesh page names the Secondary and Higher Education Division as Sending Partner and says its deadline matches Tempus's. Tempus has since moved to 1 Feb 2027, so confirm the ministry's date and nomination step with ds_stp@moedu.gov.bd.",
    "impact": "up",
    "factor": "admission",
    "link": "https://stipendiumhungaricum.hu/partners/bangladesh/",
@@ -1545,6 +1545,42 @@
    "impact": "up",
    "factor": "admission",
    "link": "https://apply.unimc.it/en_GB/news/new/95-and-complete-your-pre-admission-application-unimc-20272028",
+   "verified": true
+  },
+  {
+   "id": "hu-sh-extended-1feb",
+   "date": "2026-12-22",
+   "added": "2026-12-25",
+   "country": "hu",
+   "title": "Stipendium Hungaricum extended: apply until 1 Feb 2027, 2 p.m. CET",
+   "detail": "You get 17 more days, but it isn't confirmed that the Bangladesh ministry's nomination date moved too, so aim for 15 Jan. The main website is offline until 4 Jan; the application portal still works.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants",
+   "verified": true
+  },
+  {
+   "id": "it-torvergata-fb-2027-call",
+   "date": "2026-12-10",
+   "added": "2026-12-25",
+   "country": "it",
+   "title": "Tor Vergata Finance and Banking 2027/28: next window 11 Jan – 11 Mar",
+   "detail": "The official call takes final-year students and an MOI letter, with no GMAT and a €30 fee; a last visa-applicant window runs 22 Mar – 28 May. It warns that the MOI letter doesn't replace the visa's own English rule, so you still need IELTS for Dhaka.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://economia.uniroma2.it/master-science/financeandbanking/call-for-applications-a-y-2027-2028",
+   "verified": true
+  },
+  {
+   "id": "de-koeln-bae-7pct",
+   "date": "2026-12-25",
+   "added": "2026-12-25",
+   "country": "de",
+   "title": "Cologne Business Analytics keeps only 7% of about 40 places for non-EU",
+   "detail": "It is tuition-free and accepts an English-taught degree, but ranks applicants by grade plus an optional GMAT or GTEBS test. Without a test the maximum is 68 of 100 points, so it is unrealistic for you without a GMAT.",
+   "impact": "down",
+   "factor": "admission",
+   "link": "https://wiso.uni-koeln.de/en/studies/application/master/master-business-analytics-and-econometrics",
    "verified": true
   }
  ],
@@ -1659,10 +1695,10 @@
    "country": "hu",
    "kind": "scholarship",
    "funding": "Full tuition + HUF 43,700/month + dorm or HUF 40,000 housing + insurance",
-   "deadline": "2027-01-15",
+   "deadline": "2027-02-01",
    "fit": "high",
    "why": "Bangladesh is a partner country; you also need the Ministry of Education's nomination.",
-   "link": "https://stipendiumhungaricum.hu/apply/",
+   "link": "https://apply.stipendiumhungaricum.hu/",
    "verified": true,
    "added": "2026-10-25"
   },
@@ -1906,11 +1942,11 @@
    "country": "it",
    "kind": "program",
    "funding": "Public; fees about €200–400/month by income; LazioDisco grant possible",
-   "deadline": null,
+   "deadline": "2027-03-11",
    "added": "2026-11-21",
    "fit": "high",
    "why": "A finance MSc that needs no IELTS or GRE: English is checked at the interview, and your BBA Finance meets the maths/economics/statistics prerequisites.",
-   "link": "https://economia.uniroma2.it/master-science/financeandbanking/f-a-q/",
+   "link": "https://economia.uniroma2.it/master-science/financeandbanking/call-for-applications-a-y-2027-2028",
    "verified": true
   },
   {
@@ -2296,7 +2332,7 @@
    "country": "hu",
    "kind": "program",
    "funding": "Stipendium Hungaricum: free tuition, stipend, dorm",
-   "deadline": "2027-01-15",
+   "deadline": "2027-02-01",
    "added": "2026-12-13",
    "fit": "medium",
    "why": "A business-analytics option for one of your two SH choices, with no IELTS needed; confirm a BBA qualifies.",
@@ -2309,7 +2345,7 @@
    "country": "hu",
    "kind": "program",
    "funding": "Stipendium Hungaricum: free tuition, stipend, dorm",
-   "deadline": "2027-01-15",
+   "deadline": "2027-02-01",
    "added": "2026-12-14",
    "fit": "medium",
    "why": "A broader business-economics SH option with finance courses near Vienna; only worth one of your 2 SH choices if your IELTS is 6.5 or higher.",
@@ -2335,7 +2371,7 @@
    "country": "hu",
    "kind": "program",
    "funding": "Stipendium Hungaricum: free tuition, stipend, dorm",
-   "deadline": "2027-01-15",
+   "deadline": "2027-02-01",
    "added": "2026-12-15",
    "fit": "medium",
    "why": "A one-year, no-IELTS SH option close to your BBA Finance; only pick it over Corvinus MSc Finance if a shorter, cheaper year abroad matters more than a broad finance degree.",
@@ -2496,6 +2532,19 @@
    "fit": "medium",
    "why": "English-taught economics Master's open on Études en France that accepts other evidence of B2 English, though it wants an excellent record.",
    "link": "https://formation.univ-lille.fr/fr/offre-de-formation/master-lmd-XB/master-economie-internationale-MG002403/international-economics-MX002404.html",
+   "verified": true
+  },
+  {
+   "id": "de-goettingen-intl-econ",
+   "name": "Göttingen: MSc International Economics (English)",
+   "country": "de",
+   "kind": "program",
+   "funding": "Public university; confirm fees, no scholarship attached",
+   "deadline": "2027-05-15",
+   "added": "2026-12-25",
+   "fit": "low",
+   "why": "Accepts your English-taught degree instead of IELTS, but needs 60 ECTS of economics, which a BBA Finance may not reach.",
+   "link": "https://www.uni-goettingen.de/de/655731.html",
    "verified": true
   }
  ]
