@@ -937,11 +937,11 @@
   "fit": "medium",
   "funding": "No tuition; semester fee only",
   "kind": "program",
-  "link": "https://www.mygermanuniversity.com/subjects/masters-in-finance/universities",
+  "link": "https://www.wiwiss.fu-berlin.de/en/studium-lehre/master/facts/zulassungsvor/index.html",
   "name": "Freie Universität Berlin: MSc Finance",
-  "notes": "Berlin has many jobs but high rent. FU also runs the Deutschlandstipendium.",
+  "notes": "Checked on the official pages 2026-12-26: FU's finance Master's is 'Finance, Accounting and Taxation' (FACTS), taught in English and German. A degree taught in English covers the English requirement, but applicants whose degree was not taught in German must also prove German at DSH-2 level (or equivalent), which is far above A1. Not realistic for the 2027 intake. The official page gives no 2027 deadline; 31 May is still unconfirmed. Berlin has many jobs but high rent. FU also runs the Deutschlandstipendium.",
   "status": "to-check",
-  "verified": false
+  "verified": true
  },
  {
   "id": "kiel-qf",
@@ -960,20 +960,20 @@
   "verified": true
  },
  {
-  "id": "magdeburg-imf",
-  "country": "Germany (Saxony-Anhalt, tuition-free)",
-  "deadline": "2027-05-31",
-  "deadlineNote": "Winter deadline 31 May (aggregator figure)",
-  "eligibility": "Business bachelor; IELTS",
-  "field": "Finance, Management",
-  "fit": "high",
-  "funding": "No tuition; semester fee only",
+  "id": "magdeburg-orba",
+  "country": "Germany",
+  "deadline": "2027-06-15",
+  "deadlineNote": "International bachelor's: 15 Apr – 15 Jun via uni-assist, winter intake only. Page read 26 Dec 2026 gives day and month, not the year.",
+  "eligibility": "Bachelor's with German grade 2.9 or better (you: about 1.79); for non-EU degrees, at least 9 economics/business modules plus 4 quantitative modules; English at C1; compulsory interview; ranked admission with limited places",
+  "field": "Business Analytics, Operations Research",
+  "fit": "medium",
+  "funding": "No scholarship attached; the programme page does not state fees, so confirm the semester fee with OVGU",
   "kind": "program",
-  "link": "https://www.mygermanuniversity.com/subjects/international-finance/application-deadlines",
-  "name": "Univ. of Magdeburg: International Management and Finance (MSc)",
-  "notes": "Low living costs in eastern Germany. Check 2026-10-25: no programme called 'International Management and Finance' found on OVGU's official pages; the closest are FINEC (https://www.isp.ovgu.de/Master/FINEC/Application.html) and IMME (international deadline 15 Jun / 15 Jul via uni-assist). Re-confirm the exact programme name before relying on this entry.",
+  "link": "https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Master/Operations+Research+and+Business+Analytics-p-55760.html",
+  "name": "Univ. of Magdeburg (OVGU): MSc Operations Research and Business Analytics (ORBA)",
+  "notes": "Taught in English. An MOI letter will not do: the faculty FAQ says no waiver of the English test is available for its Master's (https://www.isp.ovgu.de/en/-p-550). An older OVGU list put C1 at IELTS 7.0; confirm the current score. Early entry before the degree is finished is described only for European bachelor's students, so ask whether a final-year NSU student can apply. A self-funded start still faces the Dhaka visa queue.",
   "status": "to-check",
-  "verified": false
+  "verified": true
  },
  {
   "id": "magdeburg-finec",
@@ -1502,5 +1502,21 @@
   "notes": "Read univr.it international programmes page 2026-12-06: only the 2026/27 call is listed (call page https://www.univr.it/en/job-vacancies/studenti-e-laureati/international-degree-seeking-students/0/15723). No finance-titled Master's in English, but Economics and Data Analysis fits his Business Analytics goal. Check again in January.",
   "status": "to-check",
   "verified": true
+ },
+ {
+  "id": "magdeburg-imf",
+  "country": "Germany (Saxony-Anhalt, tuition-free)",
+  "deadline": null,
+  "deadlineNote": "No deadline: this programme name is not on OVGU's official Master's list (checked 26 Dec 2026). The earlier 31 May date came from an aggregator.",
+  "eligibility": "Business bachelor; IELTS",
+  "field": "Finance, Management",
+  "fit": "high",
+  "funding": "No tuition; semester fee only",
+  "kind": "program",
+  "link": "https://www.ovgu.de/unimagdeburg/en/Master-p-48820.html",
+  "name": "Univ. of Magdeburg: International Management and Finance (MSc)",
+  "notes": "Checked again 2026-12-26: OVGU's official Master's list has no 'International Management and Finance'. Use the real English-taught options instead: Financial Economics / FINEC (15 Apr – 15 Jul, https://www.isp.ovgu.de/Master/FINEC/Application.html), Operations Research and Business Analytics / ORBA (by 15 Jun, separate entry) or International Management, Marketing, Entrepreneurship / IMME (by 15 Jun, https://ovgu.de/en/-p-55758). All need English at C1 and the faculty gives no waiver for an MOI letter. You can mark this entry as dropped.",
+  "status": "to-check",
+  "verified": false
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "countries": [
   {
    "id": "de",
@@ -141,7 +141,7 @@
     "fr": 7
    },
    "note": {
-    "self": "Germany: Frankfurt, Magdeburg, FU Berlin. Italy: Bologna, Turin, Milan, Pavia. Hungary: Corvinus, Debrecen. France: strong but many English finance MSc are at fee-charging schools.",
+    "self": "Germany: Frankfurt, Magdeburg, HWR Berlin. Italy: Bologna, Turin, Milan, Pavia. Hungary: Corvinus, Debrecen. France: strong but many English finance MSc are at fee-charging schools.",
     "sch": "Unchanged by funding."
    }
   },
@@ -212,9 +212,9 @@
     }
    ],
    "next": [
-    "This week: enter your 5 Dec IELTS result in the tracker. Italy's Dhaka visa checklist lists only IELTS 6 or higher unless the university verifies your English, so an MOI letter alone is a risk.",
+    "Today: choose your 3 Erasmus Mundus programmes, and enter your 5 Dec IELTS result in the tracker. Italy's Dhaka visa checklist lists only IELTS 6 or higher unless the university verifies your English, so an MOI letter alone is a risk.",
     "Macerata: submit the pre-admission by 8 Jan (€20, final-year students accepted) for the 12 Jan non-EU interview.",
-    "Stipendium Hungaricum is extended to 1 Feb 2027, 2 p.m. CET (2 choices), but aim for 15 Jan until the Bangladesh ministry confirms its date. Italy in January: Siena early round 13 Jan, Bergamo 15 Jan (second window to 31 Jan), Pavia 12–20 Jan, Cattolica 20 Jan.",
+    "Stipendium Hungaricum is extended to 1 Feb 2027, 2 p.m. CET (2 choices), but aim for 15 Jan until the Bangladesh ministry confirms its date. Italy in January: Siena early round 13 Jan, Bergamo 15 Jan (second window 1–31 Jan), Pavia 12–20 Jan, Cattolica 20 Jan.",
     "Then: Brescia LMINT (€8,000/yr) by 1 Feb with your degree finished by 15 June; Padua by 1 Mar; Tor Vergata Finance and Banking 11 Jan – 11 Mar; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa by 25 Mar; Sapienza by 30 Apr. Calabria's scholarship call is expected in January."
    ]
   },
@@ -241,10 +241,10 @@
     }
    ],
    "next": [
-    "By 31 Dec: EMLE closes for non-Europeans. Then GrEnFIn closes 7 Jan, 11:00 CET: finish the draft and confirm both referees have the portal emails.",
+    "By 31 Dec: EMLE closes for non-Europeans. GrEnFIn closes 7 Jan, 11:00 CET, 12 days away: finish the draft and confirm both referees have the portal emails.",
     "Fix your 3 Erasmus Mundus choices: DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE, TSM M1 Finance, Lille International Economics); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
-    "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May)."
+    "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May), Magdeburg Business Analytics (15 Jun)."
    ]
   },
   "changedOn": "2026-12-25",
@@ -1582,6 +1582,30 @@
    "factor": "admission",
    "link": "https://wiso.uni-koeln.de/en/studies/application/master/master-business-analytics-and-econometrics",
    "verified": true
+  },
+  {
+   "id": "de-fu-facts-german-dsh2",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "country": "de",
+   "title": "FU Berlin's finance Master's needs German at DSH-2, not only English",
+   "detail": "The programme is Finance, Accounting and Taxation, taught in English and German. Your English-taught degree covers the English rule, but applicants without a German-taught degree must also prove German at DSH-2 level, so it is not realistic for 2027.",
+   "impact": "down",
+   "factor": "language",
+   "link": "https://www.wiwiss.fu-berlin.de/en/studium-lehre/master/facts/zulassungsvor/index.html",
+   "verified": true
+  },
+  {
+   "id": "de-magdeburg-imf-not-listed",
+   "date": "2026-12-26",
+   "added": "2026-12-26",
+   "country": "de",
+   "title": "Magdeburg lists no 'International Management and Finance' Master's",
+   "detail": "The name came from an aggregator. The university's real English-taught options are Financial Economics (by 15 July) and Operations Research and Business Analytics (by 15 June); both need C1 English. The programme note now names these and drops FU Berlin; Germany's score is unchanged.",
+   "impact": "watch",
+   "factor": "programmes",
+   "link": "https://www.ovgu.de/unimagdeburg/en/Master-p-48820.html",
+   "verified": true
   }
  ],
  "picks": [
@@ -1769,28 +1793,28 @@
   },
   {
    "id": "de-magdeburg-imf",
-   "name": "Univ. of Magdeburg: International Management and Finance",
+   "name": "Magdeburg: 'International Management and Finance' (not on the university's list)",
    "country": "de",
    "kind": "program",
    "funding": "No tuition; low living costs",
-   "deadline": "2027-05-31",
-   "fit": "high",
-   "why": "Good fit for your grades; pair it with an Erasmus or DAAD award.",
-   "link": "https://www.fww.ovgu.de/",
-   "verified": false,
+   "deadline": null,
+   "fit": "low",
+   "why": "No Master’s with this name is on the official list; look at Operations Research and Business Analytics or Financial Economics instead.",
+   "link": "https://www.ovgu.de/unimagdeburg/en/Master-p-48820.html",
+   "verified": true,
    "added": "2026-10-25"
   },
   {
    "id": "de-fu-finance",
-   "name": "Freie Universität Berlin: MSc Finance",
+   "name": "Freie Universität Berlin: MSc Finance, Accounting and Taxation",
    "country": "de",
    "kind": "program",
    "funding": "No tuition; semester fee only",
-   "deadline": "2027-05-31",
-   "fit": "medium",
-   "why": "Berlin jobs but high rent. Confirm the 2027 date.",
-   "link": "https://www.wiwiss.fu-berlin.de/",
-   "verified": false,
+   "deadline": null,
+   "fit": "low",
+   "why": "Needs German at DSH-2 level as well as English, so it is not realistic for 2027.",
+   "link": "https://www.wiwiss.fu-berlin.de/en/studium-lehre/master/facts/zulassungsvor/index.html",
+   "verified": true,
    "added": "2026-10-25"
   },
   {
@@ -2545,6 +2569,19 @@
    "fit": "low",
    "why": "Accepts your English-taught degree instead of IELTS, but needs 60 ECTS of economics, which a BBA Finance may not reach.",
    "link": "https://www.uni-goettingen.de/de/655731.html",
+   "verified": true
+  },
+  {
+   "id": "magdeburg-orba",
+   "name": "Univ. of Magdeburg: MSc Operations Research and Business Analytics",
+   "country": "de",
+   "kind": "program",
+   "funding": "No scholarship attached; confirm the semester fee",
+   "deadline": "2027-06-15",
+   "added": "2026-12-26",
+   "fit": "medium",
+   "why": "English-taught analytics degree your grade qualifies for, if you have 4 quantitative modules and a C1 English score; an MOI letter is not accepted.",
+   "link": "https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Master/Operations+Research+and+Business+Analytics-p-55760.html",
    "verified": true
   }
  ]
