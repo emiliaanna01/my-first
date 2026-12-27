@@ -117,10 +117,10 @@ test("orders reach the Google Sheet once each, and failures are sent later", asy
   assert.equal(JSON.parse(t.sheet.post(JSON.stringify({ secret: "wrong", orders: [] }))).ok, false);
   const r = await t.api("setup", "PATCH", { sheetUrl: "https://script.google.com/macros/s/abc/exec" }); assert.equal(r.code, 200, JSON.stringify(r.body));
   const rows = () => t.sheet.tabs.Orders.slice(1), count = rows().length; assert.equal(count, 7); assert.equal(t.sheet.tabs.formulas.length, 2);
-  const o = order({ id: "sheet-order", phone: "+8801700555013", note: "=IMPORTXML(1)", items: [{ id: "roll", name: "Chicken roll", price: 120, qty: 2 }, { id: "tea", name: "Tea", price: 20, qty: 3 }] });
+  const o = order({ id: "sheet-order", phone: "+8801700555013", note: "=IMPORTXML(1)", meal: "Lunch", items: [{ id: "roll", name: "Chicken roll", price: 120, qty: 2 }, { id: "tea", name: "Tea", price: 20, qty: 3 }] });
   await t.api("orders", "POST", o); await t.settle(); assert.equal(rows().length, count + 1);
   const row = () => rows().find((x) => x.at(-1) === "sheet-order"), its = () => t.sheet.tabs.Items.filter((x) => x.at(-1) === "sheet-order");
-  assert.equal(row()[7], 5); assert.equal(row()[9], 300); assert.equal(its().length, 2);
+  assert.equal(row()[17], "Lunch"); assert.equal(t.sheet.tabs.Orders[0][17], "Meal"); assert.equal(row()[7], 5); assert.equal(row()[9], 300); assert.equal(its().length, 2);
   t.sheetDown = true; await t.api("orders/sheet-order", "PATCH", { status: "cooking" }); await t.settle(); assert.equal(row()[5], "New");
   t.sheetDown = false; await t.sql("UPDATE orders SET updated_at = updated_at - 100000 WHERE id = 'sheet-order'"); await state(); await t.settle();
   assert.equal(row()[5], "Cooking"); assert.equal(rows().length, count + 1); assert.equal(its().length, 2);

@@ -31,9 +31,10 @@ async function deepSeek(system: string, user: string, json: boolean) {
 const Found = z.object({
   kind: z.enum(["order", "change", "cancel", "look", "none"]),
   summary: z.string(),
-  items: z.array(z.object({ menu_id: z.string(), qty: z.number().int() })),
+  items: z.array(z.object({ menu_id: z.string(), qty: z.number().int(), options: z.array(z.string()) })),
   not_on_menu: z.array(z.string()),
-  type: z.enum(["delivery", "stand"]),
+  asks: z.array(z.enum(["menu", "open", "delivery_price", "other"])), meal: z.string(), other_day: z.boolean(),
+  type: z.enum(["delivery", "stand", "unknown"]),
   name: z.string(), phone: z.string(), address: z.string(), due: z.string(), note: z.string(),
   unclear: z.array(z.string()),
 });
@@ -42,14 +43,16 @@ const Found = z.object({
 const word = z.string().nullish().transform((v) => v ?? "");
 const words = z.array(z.string()).nullish().transform((v) => v ?? []);
 const Loose = z.object({
-  kind: Found.shape.kind, type: Found.shape.type.nullish().transform((v) => v ?? "stand"),
-  items: z.array(z.object({ menu_id: z.string(), qty: z.coerce.number().int() })).nullish().transform((v) => v ?? []),
+  kind: Found.shape.kind, type: Found.shape.type.nullish().transform((v) => v ?? "unknown"),
+  items: z.array(z.object({ menu_id: z.string(), qty: z.coerce.number().int(), options: words })).nullish().transform((v) => v ?? []),
+  asks: z.array(z.string()).nullish().transform((v) => (v ?? []).filter((x) => Found.shape.asks.element.safeParse(x).success) as z.infer<typeof Found>["asks"]),
+  meal: word, other_day: z.boolean().nullish().transform((v) => v ?? false),
   summary: word, name: word, phone: word, address: word, due: word, note: word, not_on_menu: words, unclear: words,
 });
 const JSON_RULE = `
 
 Answer with one JSON object and nothing else, with all of these fields, like this example:
-{"kind":"order","summary":"Wants 2 of one item, delivered at 7 pm.","items":[{"menu_id":"id-from-the-menu","qty":2}],"not_on_menu":[],"type":"delivery","name":"","phone":"","address":"","due":"19:00","note":"","unclear":[]}`;
+{"kind":"order","summary":"Wants 2 of one item, delivered at 7 pm.","items":[{"menu_id":"id-from-the-menu","qty":2,"options":[]}],"not_on_menu":[],"asks":[],"meal":"","other_day":false,"type":"delivery","name":"","phone":"","address":"","due":"19:00","note":"","unclear":[]}`;
 
 async function find(input: string): Promise<z.infer<typeof Found>> {
   if (useDeepSeek()) {
@@ -76,37 +79,51 @@ kind:
 - "change": there is a confirmed order, and the new messages change it. Give the full item list as it should now be, not only the difference.
 - "cancel": the customer no longer wants the confirmed order.
 - "look": a person should read this, but you cannot make an order from it. For example a voice message or photo that may hold an order, a complaint, or someone who took back an order that was never confirmed.
-- "none": greetings, thanks, questions about price or opening hours, anything else. Asking about an item is not ordering it.
+- "none": greetings, thanks, questions about the menu, price, delivery or opening hours, anything else. Asking about an item is not ordering it.
+
+asks: what the new messages ask that still needs an answer. Can be empty, and can go with any kind.
+- "menu": what food there is, or its price. A greeting with nothing else in the new messages also counts.
+- "open": whether or until when the shop takes orders, or whether there is pickup or delivery.
+- "delivery_price": the delivery price, or whether the shop delivers to a place.
+- "other": any other real question that needs an answer. Thanks and small talk are not questions.
 
 Fields:
 - items: only ids from the menu. One line per item, with the final quantity after any corrections. If no quantity is given, use 1 and say so in unclear.
+- items.options: only choice names listed for that item, written exactly the same. Any other wish, such as "no onion", goes in note.
 - not_on_menu: things they asked for that match nothing on the menu, or that could match several items. Do not guess.
-- type: "delivery" if food should be brought to them, else "stand". If they did not say and gave no address, use "stand" and say so in unclear.
+- type: "delivery" if food should be brought to them, or they gave an address or a map place for it. "stand" if they will pick it up. Otherwise "unknown".
+- meal: the id of the meal from meals_today they want, only if they said so or their time makes it clear. Otherwise "".
+- other_day: true only if they want food on another day than today.
+- [location ...] and map links are places on a map. Do not copy them into address.
 - name, phone, address, note: only what is written, otherwise "". Keep phone digits as normal digits 0-9. If you take an address or phone from an older message, say so in unclear.
 - due: the time as 24-hour HH:MM, otherwise "". Read a bare hour as the next sensible time after now. If it is for another day, start note with the day, such as "For Monday 4 May."
 - unclear: short points for the owner to check with the customer. Empty if nothing is in doubt.
 - summary: one short sentence for the owner.
 Write summary, note and unclear in simple English, but keep addresses and names as written.`;
 
-type Line = { from: "customer" | "shop"; at: string; new: boolean; text: string };
-type MenuItem = { id: string; name: string; price: number; on: boolean };
+export type Line = { from: "customer" | "shop"; at: string; new: boolean; text: string };
+type MenuItem = { id: string; name: string; price: number; on: boolean; options: { name: string; price: number }[] };
 
-export async function readChat(input: { menu: MenuItem[]; chat: Line[]; now: string; confirmed: null | { no: number; status: string; type: string; items: { id: string; name: string; qty: number }[] } }) {
-  const list = input.menu.map((m) => ({ id: m.id, name: m.name, sold_out: !m.on }));
-  const a = await find(JSON.stringify({ now: input.now, menu: list, confirmed_order: input.confirmed, chat: input.chat })), lines = new Map<string, { id: string; name: string; price: number; qty: number }>(), unclear = [...a.unclear], missing = [...a.not_on_menu];
+export async function readChat(input: { menu: MenuItem[]; meals: { id: string; name: string }[]; chat: Line[]; now: string; confirmed: null | { no: number; status: string; type: string; items: { id: string; name: string; qty: number }[] } }) {
+  const list = input.menu.map((m) => ({ id: m.id, name: m.name, sold_out: !m.on, options: m.options.map((o) => o.name) }));
+  const a = await find(JSON.stringify({ now: input.now, menu: list, meals_today: input.meals.map((m) => ({ id: m.id, name: m.name })), confirmed_order: input.confirmed, chat: input.chat })), lines = new Map<string, { id: string; name: string; price: number; qty: number }>(), unclear = [...a.unclear], missing = [...a.not_on_menu];
   for (const i of a.items) {
     const m = input.menu.find((x) => x.id === i.menu_id);
     if (!m || i.qty < 1) continue;
     if (i.qty > 200) unclear.push(`${m.name}: the quantity looks very large.`);
     if (!m.on) unclear.push(`${m.name} is marked sold out.`);
-    const had = lines.get(m.id);
-    lines.set(m.id, { id: m.id, name: m.name, price: m.price, qty: Math.min(1000, i.qty + (had?.qty ?? 0)) });
+    const low = i.options.map((o) => o.trim().toLowerCase()), picked = m.options.filter((o) => low.includes(o.name.toLowerCase()));
+    for (const o of i.options) if (!picked.some((x) => x.name.toLowerCase() === o.trim().toLowerCase())) unclear.push(`Asked for "${o.slice(0, 40)}" with ${m.name}, which isn't one of its choices.`);
+    const id = [m.id, ...picked.map((o) => o.name)].join("|"), name = m.name + (picked.length ? ` (${picked.map((o) => o.name).join(", ")})` : "");
+    const had = lines.get(id);
+    lines.set(id, { id, name, price: Math.round((m.price + picked.reduce((s, o) => s + o.price, 0)) * 100) / 100, qty: Math.min(1000, i.qty + (had?.qty ?? 0)) });
   }
   let kind = a.kind;
   if ((kind === "change" || kind === "cancel") && !input.confirmed) kind = kind === "change" ? "order" : "look";
   if ((kind === "order" || kind === "change") && !lines.size) kind = "look";
   const cut = (s: string, n: number) => s.trim().slice(0, n);
   return {
+    said: a.kind === "change" && !input.confirmed ? "order" as const : a.kind, asks: a.asks, other_day: a.other_day, meal: a.meal,
     kind, summary: cut(a.summary, 300), items: [...lines.values()], missing: missing.map((s) => cut(s, 80)).slice(0, 20), unclear: unclear.map((s) => cut(s, 200)).slice(0, 12),
     type: a.type, name: cut(a.name, 80), phone: cut(a.phone, 30), address: cut(a.address, 300), note: cut(a.note, 300), due: /^([01]\d|2[0-3]):[0-5]\d$/.test(a.due) ? a.due : "",
   };

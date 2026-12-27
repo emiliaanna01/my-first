@@ -1,7 +1,8 @@
 import { randomUUID } from "node:crypto";
 import { env, q, setting, tx } from "./db.mts";
-import { readChat } from "./ai.mts";
-import { menu, openFor } from "./orders.mts";
+import { understand } from "./intake.mts";
+import { openFor } from "./orders.mts";
+import { answer, replySettings } from "./send.mts";
 import { innerSign } from "./auth.mts";
 
 const KEEP_DAYS = 90;
@@ -45,20 +46,22 @@ async function readOnce(psid: string) {
   const upto = Math.max(c.last_in, ...msgs.map((m) => m.ts)), { tz = "UTC" } = await setting<{ tz: string }>("shop");
   const time = (t: number) => new Date(t).toLocaleString("en-GB", { timeZone: tz, weekday: "long", day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit" });
   const before = await openFor(psid);
-  const [a, name] = await Promise.all([
-    readChat({
-      menu: await menu(), now: time(Date.now()),
-      confirmed: before && { no: before.no, status: before.status, type: before.type, items: before.items.map((i: any) => ({ id: i.id, name: i.name, qty: i.qty })) },
+  const [{ data: a, ...u }, name, { mode }] = await Promise.all([
+    understand({
+      now: time(Date.now()),
+      confirmed: before && { no: before.no, status: before.status, type: before.type, meal: before.meal, address: before.address, phone: before.phone, fee: before.fee, items: before.items.map((i: any) => ({ id: i.id, name: i.name, qty: i.qty })) },
       chat: msgs.map((m) => ({ from: m.from_shop ? "shop" : "customer", at: time(m.ts), new: m.ts > c.handled_ts, text: m.body })),
     }),
-    c.name || customerName(psid),
+    c.name || customerName(psid), replySettings(),
   ]);
-  await tx(async (run) => {
+  // When the bot has told the customer that a person will reply, the owner has to see the chat.
+  if (mode === "auto" && a.kind === "none" && u.asks.length && (u.unset || u.asks.includes("other"))) a.kind = "look";
+  const done = await tx(async (run) => {
     const now = (await run("SELECT handled_ts FROM conversations WHERE psid = $1 FOR UPDATE", [psid])).rows[0];
-    if (!now) return;
+    if (!now) return false;
     // tries goes back to 0 so that a message that came in meanwhile gets its own reading.
     await run("UPDATE conversations SET read_ts = GREATEST(read_ts, $2), tries = 0, name = CASE WHEN name = '' THEN $3 ELSE name END WHERE psid = $1", [psid, upto, name]);
-    if (now.handled_ts !== c.handled_ts) { await run("UPDATE conversations SET read_ts = $2 WHERE psid = $1 AND last_in > $2", [psid, now.handled_ts]); return; }
+    if (now.handled_ts !== c.handled_ts) { await run("UPDATE conversations SET read_ts = $2 WHERE psid = $1 AND last_in > $2", [psid, now.handled_ts]); return false; }
     const open = (await run("SELECT id FROM found WHERE psid = $1 AND state = 'check' FOR UPDATE", [psid])).rows[0];
     if (open && a.kind === "none") {
       // Never drop something the owner has not seen yet.
@@ -68,7 +71,9 @@ async function readOnce(psid: string) {
     } else if (a.kind !== "none") {
       await run("INSERT INTO found (id, psid, kind, data, upto, order_id, created_at) VALUES ($1, $2, $3, $4, $5, $6, $7)", [randomUUID(), psid, a.kind, JSON.stringify(a), upto, before?.id ?? null, Date.now()]);
     }
+    return true;
   });
+  if (done) await answer(psid, u.reply, upto);
   return true;
 }
 

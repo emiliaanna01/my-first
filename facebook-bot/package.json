@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "check": "tsc --noEmit",
-    "test": "node test/run.mjs"
+    "test": "node test/run.mjs && node test/today.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.25.0",
@@ -17,6 +17,7 @@
     "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
     "esbuild": "^0.28.2",
+    "pg": "^8.23.1",
     "typescript": "^7.1.2"
   }
 }

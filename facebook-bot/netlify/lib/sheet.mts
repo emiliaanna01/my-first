@@ -13,8 +13,8 @@ export async function sendToSheet() {
   const orders = rows.map((r) => ({
     id: r.id, items: r.data.items.map((i: any) => [i.name, i.qty, i.price]),
     row: [r.day, new Date(r.at).toLocaleTimeString("en-GB", { timeZone: tz || "UTC", hour: "2-digit", minute: "2-digit" }), r.no, r.psid ? "Facebook" : "Direct",
-      r.data.type === "delivery" ? "Delivery" : "Stand", STATUS[r.status], r.data.items.map((i: any) => `${i.qty} x ${i.name}`).join("; "), r.data.items.reduce((a: number, i: any) => a + i.qty, 0),
-      r.data.fee, r.data.total, r.paid ? "Yes" : "No", r.paid ? PAY[r.data.pay] || "Cash" : "", r.data.name, r.data.phone, r.data.address, r.data.due, r.data.note],
+      r.data.type === "delivery" ? "Delivery" : "Pickup", STATUS[r.status], r.data.items.map((i: any) => `${i.qty} x ${i.name}`).join("; "), r.data.items.reduce((a: number, i: any) => a + i.qty, 0),
+      r.data.fee, r.data.total, r.paid ? "Yes" : "No", r.paid ? PAY[r.data.pay] || "Cash" : "", r.data.name, r.data.phone, r.data.address, r.data.due, r.data.note, r.data.meal || ""],
   }));
   const res = await fetch(url, { method: "POST", headers: { "content-type": "text/plain" }, body: JSON.stringify({ secret: (await secrets()).sheet, orders }), signal: AbortSignal.timeout(40_000) });
   const said = await res.text();
@@ -28,7 +28,7 @@ export async function sendToSheet() {
 /** The script the owner pastes into their own Google Sheet. */
 export const sheetScript = (secret: string) => `// Paste this into Extensions > Apps Script in your Google Sheet. Keep it private.
 const SECRET = ${JSON.stringify(secret)};
-const HEAD = ['Date','Time','Order no','From','Type','Status','Items','Quantity','Delivery fee','Total','Paid','Payment','Name','Phone','Address','Needed by','Note','Order id'];
+const HEAD = ['Date','Time','Order no','From','Type','Status','Items','Quantity','Delivery fee','Total','Paid','Payment','Name','Phone','Address','Needed by','Note','Meal','Order id'];
 const ITEM_HEAD = ['Date','Order no','Item','Quantity','Price','Amount','Status','Order id'];
 
 function doPost(e) {

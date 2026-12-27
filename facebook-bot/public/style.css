@@ -77,3 +77,9 @@ nav{padding:8px 24px;grid-template-columns:repeat(5,minmax(0,170px));gap:8px}}
 .say{background:var(--tint);border-radius:12px 12px 12px 3px;padding:7px 12px;max-width:88%;overflow-wrap:anywhere;white-space:pre-line}.say.shop{justify-self:end;border-radius:12px 12px 3px 12px;background:var(--deep);color:var(--ondeep)}
 .points{margin:8px 0;padding-inline-start:20px}.copy{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}
 ol.steps{padding-inline-start:22px;margin:0;display:grid;gap:8px}.list button.wide{flex:1;text-align:start;background:none;padding:4px 0;font-weight:400}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{border:1.5px solid var(--line);background:none;border-radius:22px;padding:6px 14px;font-weight:500}.chips button[aria-pressed=true]{background:var(--deep);color:var(--ondeep);border-color:var(--deep)}
+.meal{border:1.5px solid var(--line);border-radius:12px;padding:10px 12px 12px;margin:0}.meal legend{font:700 18px "Baloo Da 2",sans-serif;padding:0 6px}
+.reply{border-top:1.5px dashed var(--line);margin-top:10px;padding-top:10px}.pick{display:flex;align-items:center;gap:12px;min-height:44px}.pick input{width:24px;min-height:24px;margin:0;accent-color:var(--hot)}
+#today,#replybox{width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 32px);overflow-y:auto}.item .text{font-size:14px}
+/* keep messages off the Save button */
+body[data-view=new] #toast{bottom:158px}@media(min-width:900px){body[data-view=orders] #toast{bottom:158px}}

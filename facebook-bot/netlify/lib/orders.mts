@@ -10,14 +10,14 @@ export const isDay = (v: unknown): v is string => typeof v === "string" && /^\d{
 
 export function clean(b: any) {
   const items = (Array.isArray(b?.items) ? b.items : []).slice(0, 100)
-    .map((i: any) => ({ id: text(i?.id, 60), name: text(i?.name, 60), price: money(i?.price), qty: Math.floor(Number(i?.qty)) }))
+    .map((i: any) => ({ id: text(i?.id, 320), name: text(i?.name, 340), price: money(i?.price), qty: Math.floor(Number(i?.qty)) }))
     .filter((i: any) => i.name && i.qty > 0 && i.qty <= 1000);
   if (!items.length) throw new Bad("Add at least one item.");
   const type = b.type === "delivery" ? "delivery" : "stand", fee = type === "delivery" ? money(b.fee) : 0;
   return {
     type, items, fee, total: money(items.reduce((a: number, i: any) => a + i.price * i.qty, fee)),
     name: text(b.name, 80), phone: text(b.phone, 30), address: type === "delivery" ? text(b.address, 300) : "",
-    due: /^([01]\d|2[0-3]):[0-5]\d$/.test(b.due) ? b.due : "", note: text(b.note, 300), pay: PAY.includes(b.pay) ? b.pay : "",
+    due: /^([01]\d|2[0-3]):[0-5]\d$/.test(b.due) ? b.due : "", note: text(b.note, 300), meal: text(b.meal, 30), pay: PAY.includes(b.pay) ? b.pay : "",
   };
 }
 
@@ -45,13 +45,13 @@ export async function create(b: any) {
   return tx(async (run) => {
     await run("SELECT pg_advisory_xact_lock(hashtext($1))", ["orders " + day]);
     const again = (await run(`SELECT ${COLS} FROM orders WHERE id = $1`, [id])).rows[0];
-    if (again) return shape(again); // the phone sent it twice
+    if (again) return { order: shape(again), fresh: false }; // the phone sent it twice
     const psid = b.chat ? await settle(run, b.chat, id) : null;
     const r = await run(
       `INSERT INTO orders (id, day, no, status, paid, data, psid, at, updated_at)
        VALUES ($1, $2, (SELECT COALESCE(MAX(no), 0) + 1 FROM orders WHERE day = $2), 'new', $3, $4, $5, $6, $6) RETURNING ${COLS}`,
       [id, day, !!data.pay, JSON.stringify(data), psid, now]);
-    return shape(r.rows[0]);
+    return { order: shape(r.rows[0]), fresh: true };
   });
 }
 
@@ -82,5 +82,6 @@ export async function openFor(psid: string) {
   return r ? shape(r) : null;
 }
 export async function menu() {
-  return (await q(`SELECT id, name, price, cat, available AS "on", pos FROM menu ORDER BY pos`)).rows as { id: string; name: string; price: number; cat: string; on: boolean; pos: number }[];
+  return (await q(`SELECT id, name, price, cat, available AS "on", pos, options FROM menu ORDER BY pos`)).rows as { id: string; name: string; price: number; cat: string; on: boolean; pos: number; options: { name: string; price: number }[] }[];
 }
+export const options = (v: unknown) => (Array.isArray(v) ? v : []).slice(0, 8).map((o: any) => ({ name: text(o?.name, 30).replace(/\|/g, "/"), price: money(o?.price) })).filter((o) => o.name);

@@ -6,6 +6,7 @@ import path from "node:path";
 import { createHmac } from "node:crypto";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { build } from "esbuild";
+import pg from "pg";
 import { NetlifyDB } from "@netlify/database-dev";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -33,24 +34,50 @@ function fakeSheet(script) {
 
 export async function start() {
   const t = { ai: [], aiCalls: [], sheet: null, errors: [] };
-  const db = new NetlifyDB({ logger: () => {} });
-  process.env.NETLIFY_DB_URL = await db.start();
-  await db.applyMigrations(path.join(root, "netlify/database/migrations"));
+  // TEST_POSTGRES=postgres://postgres@localhost:5432 uses a real server. The built-in one shares a single
+  // session between connections, so it cannot show what happens when two requests arrive together.
+  let db;
+  if (process.env.TEST_POSTGRES) {
+    const admin = new pg.Client(process.env.TEST_POSTGRES + "/postgres"), name = "bot_test_" + process.pid;
+    await admin.connect(); await admin.query("CREATE DATABASE " + name); await admin.end();
+    process.env.NETLIFY_DB_URL = process.env.TEST_POSTGRES + "/" + name;
+    db = new pg.Client(process.env.NETLIFY_DB_URL); await db.connect(); t.together = true;
+    const dir = path.join(root, "netlify/database/migrations");
+    for (const m of fs.readdirSync(dir).sort()) await db.query(fs.readFileSync(path.join(dir, m, "migration.sql"), "utf8"));
+  } else {
+    db = new NetlifyDB({ logger: () => {} });
+    process.env.NETLIFY_DB_URL = await db.start();
+    await db.applyMigrations(path.join(root, "netlify/database/migrations"));
+  }
   Object.assign(process.env, { DASHBOARD_PASSWORD: "correct horse battery", META_APP_SECRET: "app-secret", CHAT_PAUSE_MS: "150", ANTHROPIC_API_KEY: "test" });
 
   const ai = http.createServer(async (req, res) => {
     let b = ""; for await (const c of req) b += c;
     const body = JSON.parse(b); t.aiCalls.push(body);
-    let a = t.ai.shift(); if (typeof a === "function") a = await a(body);
+  let a = t.ai.shift(); if (typeof a === "function") a = await a(body);
     if (!a || a.fail) { res.writeHead(400, { "content-type": "application/json" }); return res.end(JSON.stringify({ type: "error", error: { type: "invalid_request_error", message: "no answer queued" } })); }
     res.writeHead(200, { "content-type": "application/json" });
     res.end(JSON.stringify({ id: "msg", type: "message", role: "assistant", model: body.model, stop_reason: a.stop ?? "end_turn", stop_sequence: null, usage: { input_tokens: 1, output_tokens: 1 },
-      content: [{ type: "text", text: typeof a === "string" ? a : JSON.stringify({ kind: "order", summary: "", items: [], not_on_menu: [], type: "stand", name: "", phone: "", address: "", due: "", note: "", unclear: [], ...a }) }] }));
+      content: [{ type: "text", text: typeof a === "string" ? a : JSON.stringify({ kind: "order", summary: "", items: [], not_on_menu: [], type: "stand", name: "", phone: "", address: "", due: "", note: "", unclear: [], asks: [], meal: "", other_day: false, ...a, items: (a.items ?? []).map((i) => ({ options: [], ...i })) }) }] }));
   });
   process.env.ANTHROPIC_BASE_URL = "http://127.0.0.1:" + (await listen(ai));
 
   const real = globalThis.fetch;
-  globalThis.fetch = async (u, o) => (String(u).startsWith("https://script.google.com/") ? new Response(t.sheetDown ? "<html>error" : t.sheet.post(o.body)) : String(u).startsWith("https://api.deepseek.com/") ? deepseek(u, o) : real(u, o));
+  globalThis.fetch = async (u, o) => (String(u).startsWith("https://script.google.com/") ? new Response(t.sheetDown ? "<html>error" : t.sheet.post(o.body)) : String(u).startsWith("https://api.deepseek.com/") ? deepseek(u, o) : outside(String(u), o) ?? real(u, o));
+  // Facebook sending and Google Maps
+  Object.assign(t, { sent: [], google: [], links: {}, geo: null, meters: null, graphFail: false, graphIds: 0 });
+  const outside = (u, o) => {
+    const h = new URL(u).hostname;
+    if (h === "graph.facebook.com") {
+      if (o?.method !== "POST") return Response.json({ first_name: "Rina" });
+      if (t.graphFail) return Response.json({ error: { code: 190 } }, { status: 400 });
+      t.sent.push({ ...JSON.parse(o.body), key: o.headers.authorization }); return Response.json({ recipient_id: "x", message_id: "g" + ++t.graphIds });
+    }
+    if (h === "maps.googleapis.com") { t.google.push(u); return Response.json(t.geo ?? { status: "ZERO_RESULTS", results: [] }); }
+    if (h === "routes.googleapis.com") { t.google.push(o.body); return t.meters === null ? new Response("{}", { status: 403 }) : Response.json({ routes: [{ distanceMeters: t.meters }] }); }
+    if (/goo\.gl$|google\.com$/.test(h)) { t.google.push(u); return new Response("", t.links[u] ? { status: 302, headers: { location: t.links[u] } } : { status: 200 }); }
+    if (h !== "localhost" && h !== "127.0.0.1") throw new Error("Unexpected request to " + h);
+  };
   t.deep = []; t.deepCalls = [];
   const deepseek = async (u, o) => {
     t.deepCalls.push({ url: String(u), key: o.headers.authorization, body: JSON.parse(o.body) });
@@ -59,7 +86,7 @@ export async function start() {
   };
   t.fakeSheet = (s) => (t.sheet = fakeSheet(s));
 
-  const names = fs.readdirSync(path.join(root, "netlify/functions")), out = path.join(root, "test/.build");
+  const names = fs.readdirSync(path.join(root, "netlify/functions")), out = path.join(root, "test/.build", String(process.pid));
   await build({ entryPoints: names.map((n) => path.join(root, "netlify/functions", n)), outdir: out, bundle: true, format: "esm", platform: "node", packages: "external", outExtension: { ".js": ".mjs" }, logLevel: "error" });
   const routes = [];
   for (const n of names) {
@@ -89,7 +116,7 @@ export async function start() {
   t.sql = async (s, p) => (await db.query(s, p)).rows;
   let n = 0;
   t.facebook = async (events, { secret = "app-secret" } = {}) => {
-    const messaging = [events].flat().map((e) => ({ sender: { id: e.shop ? "999" : e.from ?? "111" }, recipient: { id: e.shop ? e.from ?? "111" : "999" }, timestamp: e.ts ?? Date.now() + n, message: { mid: e.mid ?? "m" + ++n, ...(e.text ? { text: e.text } : {}), ...(e.shop ? { is_echo: true } : {}), ...(e.attachments ? { attachments: e.attachments } : {}) } }));
+    const messaging = [events].flat().map((e) => ({ sender: { id: e.shop ? "999" : e.from ?? "111" }, recipient: { id: e.shop ? e.from ?? "111" : "999" }, timestamp: e.ts ?? Date.now() + n, message: { mid: e.mid ?? "m" + ++n, ...(e.text ? { text: e.text } : {}), ...(e.shop ? { is_echo: true } : {}), ...(e.metadata ? { metadata: e.metadata } : {}), ...(e.attachments ? { attachments: e.attachments } : {}) } }));
     const body = JSON.stringify({ object: "page", entry: [{ id: "999", time: Date.now(), messaging }] });
     return real(t.url + "/api/facebook", { method: "POST", body, headers: { "x-hub-signature-256": "sha256=" + createHmac("sha256", secret).update(body).digest("hex") } });
   };
