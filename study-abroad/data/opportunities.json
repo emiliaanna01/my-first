@@ -331,7 +331,7 @@
   "kind": "program",
   "link": "https://en.unipv.it/en/node/1148",
   "name": "University of Pavia: MSc Finance (Universitaly pre-enrolment windows)",
-  "notes": "Re-read the official application page 2026-12-16: a Bachelor degree taught entirely in English satisfies the B2 English requirement, so the NSU MOI letter should work; fee €35; tuition €3,550/year, or income-based. Apply in the 12–20 Jan window, because the March call may not open for non-EU applicants abroad. Earlier note (2026-11-08): Universitaly windows on https://en.unipv.it/en/node/1148 ; programme page https://portale.unipv.it/it/didattica/corsi-di-laurea/corsi-di-laurea-magistrale/finance",
+  "notes": "CORRECTED 2026-12-27 from the official application page (https://apply.unipv.eu/en_GB/courses/course/163-masters-degree-finance): for NON-EU applicants an English certificate at B2 or higher is compulsory to apply. The rule that a bachelor's taught in English is enough applies only to EU or EU-equivalent applicants, so the NSU MOI letter does not work here; use your IELTS result. Application fee €35; tuition €3,550/year, or income-based. GMAT/GRE optional but it counts in the evaluation. Apply in the 12–20 Jan window, because the March call may not open for non-EU applicants abroad. Universitaly windows: https://en.unipv.it/en/node/1148 ; programme page: https://portale.unipv.it/it/didattica/corsi-di-laurea/corsi-di-laurea-magistrale/finance",
   "status": "to-check",
   "verified": true
  },
@@ -507,7 +507,7 @@
   "kind": "search",
   "link": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/",
   "name": "German public MSc in Business Analytics / Data (shortlist)",
-  "notes": "Use the DAAD International Programmes filter: Master, English, no tuition. Check Kiel, Duisburg-Essen, Magdeburg, Halle, Leipzig. Checked 2026-12-25: Cologne's MSc Business Analytics and Econometrics is tuition-free and accepts an English-taught degree, but reserves only 7% of about 40 places for non-EU applicants and ranks by grade plus an optional GMAT/GTEBS test. Without a test the maximum is 68 of 100 points, so it is unrealistic with no GMAT: https://wiso.uni-koeln.de/en/studies/application/master/master-business-analytics-and-econometrics",
+  "notes": "2026-12-27: the DAAD database is offline after the 17 Dec cyberattack, and DAAD says affected sites stay off over the New Year. Until it returns, use each university's own page. Use the DAAD International Programmes filter: Master, English, no tuition. Check Kiel, Duisburg-Essen, Magdeburg, Halle, Leipzig. Checked 2026-12-25: Cologne's MSc Business Analytics and Econometrics is tuition-free and accepts an English-taught degree, but reserves only 7% of about 40 places for non-EU applicants and ranks by grade plus an optional GMAT/GTEBS test. Without a test the maximum is 68 of 100 points, so it is unrealistic with no GMAT: https://wiso.uni-koeln.de/en/studies/application/master/master-business-analytics-and-econometrics",
   "status": "to-check",
   "verified": true
  },
@@ -908,6 +908,22 @@
   "link": "https://www.wiwi.uni-frankfurt.de/en/study/study-programs/master/master-in-money-macro-and-finance/admission-and-requirements",
   "name": "Goethe Univ. Frankfurt: MSc Money, Macro and Finance",
   "notes": "Competitive and quant-heavy, in Germany's finance capital. Read the official faculty page on 2026-12-04: an English-only bachelor's counts as English proof if your university confirms the language of instruction (NSU MOI letter), otherwise IELTS 7.0. GRE/GMAT quant is optional (19% of the score); bachelor grade weighs 51%; you need 80% of credits done when applying. 40 places a year. Self-funded visa queue in Dhaka still applies.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "de-bremen-egc",
+  "country": "Germany",
+  "deadline": "2027-05-31",
+  "deadlineNote": "The official pages give 1 April – 31 May for a winter-semester start, the same for EU and non-EU applicants. No application fee. The dates are the standing yearly window, so recheck in March 2027.",
+  "eligibility": "Business Studies bachelor's accepted; at least 12 ECTS in economics and 9 ECTS in statistics/econometrics; German grade 2.7 or better (yours is about 1.79). Final-year students can apply once 130 ECTS are done. No English certificate if your latest degree was taught in English, with proof (MOI letter). No German needed and no GMAT listed.",
+  "field": "Economics (applied, data methods)",
+  "fit": "medium",
+  "funding": "No tuition; semester fee about €425–450 including the transport ticket. No scholarship attached.",
+  "kind": "program",
+  "link": "https://www.uni-bremen.de/en/wiwi/studies/master/the-economics-of-global-challenges/faq-masters-program-the-economics-of-global-challenges",
+  "name": "University of Bremen: MSc The Economics of Global Challenges (English)",
+  "notes": "Read the official FAQ, the study-programme page and the 2025 admission regulations on 2026-12-27. 'Open admission', meaning no limit on places at present. It is economics, not finance. Check that your NSU transcript shows enough economics and statistics credits after conversion to ECTS. The self-funded visa wait in Dhaka still applies; Bremen issues late-arrival letters for one semester only.",
   "status": "to-check",
   "verified": true
  },

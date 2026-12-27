@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "countries": [
   {
    "id": "de",
@@ -212,9 +212,9 @@
     }
    ],
    "next": [
-    "Today: choose your 3 Erasmus Mundus programmes, and enter your 5 Dec IELTS result in the tracker. Italy's Dhaka visa checklist lists only IELTS 6 or higher unless the university verifies your English, so an MOI letter alone is a risk.",
+    "Today: work on your GrEnFIn SOP, and enter your 5 Dec IELTS result in the tracker. You need the certificate for Pavia (12–20 Jan), and Italy's Dhaka visa checklist lists only IELTS 6 or higher unless the university verifies your English.",
     "Macerata: submit the pre-admission by 8 Jan (€20, final-year students accepted) for the 12 Jan non-EU interview.",
-    "Stipendium Hungaricum is extended to 1 Feb 2027, 2 p.m. CET (2 choices), but aim for 15 Jan until the Bangladesh ministry confirms its date. Italy in January: Siena early round 13 Jan, Bergamo 15 Jan (second window 1–31 Jan), Pavia 12–20 Jan, Cattolica 20 Jan.",
+    "Stipendium Hungaricum is extended to 1 Feb 2027, 2 p.m. CET (2 choices), but aim for 15 Jan until the Bangladesh ministry confirms its date. Italy in January: Siena early round 13 Jan, Bergamo 15 Jan (second window 1–31 Jan), Pavia 12–20 Jan (IELTS certificate needed), Cattolica 20 Jan.",
     "Then: Brescia LMINT (€8,000/yr) by 1 Feb with your degree finished by 15 June; Padua by 1 Mar; Tor Vergata Finance and Banking 11 Jan – 11 Mar; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa by 25 Mar; Sapienza by 30 Apr. Calabria's scholarship call is expected in January."
    ]
   },
@@ -241,10 +241,10 @@
     }
    ],
    "next": [
-    "By 31 Dec: EMLE closes for non-Europeans. GrEnFIn closes 7 Jan, 11:00 CET, 12 days away: finish the draft and confirm both referees have the portal emails.",
+    "By 31 Dec: EMLE closes for non-Europeans. GrEnFIn closes 7 Jan, 11:00 CET, 11 days away: finish the SOP and draft, and confirm both referees have the portal emails.",
     "Fix your 3 Erasmus Mundus choices: DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE, TSM M1 Finance, Lille International Economics); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
-    "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May), Magdeburg Business Analytics (15 Jun)."
+    "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May), Magdeburg Business Analytics (15 Jun). DAAD's portal and database are offline over the New Year, so use each university's own page."
    ]
   },
   "changedOn": "2026-12-25",
@@ -400,11 +400,11 @@
    "date": "2026-05-21",
    "country": "fr",
    "title": "France: non-EU Master's fees about €3,950/yr; exemptions capped",
-   "detail": "A May 2026 decree limits universities to exempting 30% of non-EU students in 2026/27, falling to 20%. Eiffel and French-government scholars pay nothing.",
+   "detail": "A May 2026 decree limits universities to exempting 30% of non-EU students in 2026/27, 25% in 2027/28 (your intake) and 20% later. The 2026/27 Master's rate is €3,950 a year, and an exemption can be full or partial.",
    "impact": "down",
    "factor": "cost",
-   "link": "https://iasservices.org.uk/france-tuition-fees-2026-2027-what-non-eu-students-need-to-know/",
-   "verified": false,
+   "link": "https://www.service-public.gouv.fr/particuliers/actualites/A18927?lang=en",
+   "verified": true,
    "added": "2026-10-25"
   },
   {
@@ -1324,9 +1324,9 @@
    "date": "2026-12-16",
    "added": "2026-12-16",
    "country": "it",
-   "title": "Pavia MSc Finance: non-EU window 12–20 Jan 2027, English-taught degree accepted",
-   "detail": "Pavia's official portal lists a 2nd call for EU and non-EU applicants from 12 to 20 Jan 2027; the March call opens to applicants abroad only if seats remain. A bachelor's taught entirely in English meets the B2 rule, and tuition is €3,550/yr or income-based.",
-   "impact": "up",
+   "title": "Pavia MSc Finance: non-EU window 12–20 Jan 2027, but an English certificate is compulsory",
+   "detail": "Corrected 27 Dec: Pavia's portal requires non-EU applicants to upload a B2 or higher certificate; an English-taught degree counts only for EU applicants. The 2nd call runs 12–20 Jan, the March call opens to applicants abroad only if seats remain, and tuition is €3,550/yr or income-based.",
+   "impact": "watch",
    "factor": "admission",
    "link": "https://apply.unipv.eu/en_GB/courses/course/163-masters-degree-finance",
    "verified": true
@@ -1606,6 +1606,30 @@
    "factor": "programmes",
    "link": "https://www.ovgu.de/unimagdeburg/en/Master-p-48820.html",
    "verified": true
+  },
+  {
+   "id": "de-daad-cyberattack-dec26",
+   "date": "2026-12-21",
+   "added": "2026-12-27",
+   "country": "de",
+   "title": "DAAD offline after a cyberattack; deadlines up to 10 Jan will be extended",
+   "detail": "DAAD shut its application portal and programme database after an attack on 17 Dec, and they stay off over the New Year. No applications can be submitted now; new dates will appear on its website. No German score changes, because the outage is temporary.",
+   "impact": "watch",
+   "factor": "funding",
+   "link": "https://www.daad.de/en/",
+   "verified": true
+  },
+  {
+   "id": "de-bremen-egc-moi",
+   "date": "2026-12-27",
+   "added": "2026-12-27",
+   "country": "de",
+   "title": "Bremen economics MSc: tuition-free, takes business graduates and an MOI letter",
+   "detail": "The Economics of Global Challenges is taught in English with open admission, 1 Apr – 31 May. It needs 12 ECTS in economics, 9 in statistics and a German grade of 2.7 or better. The self-funded visa wait in Dhaka still applies, so scores are unchanged.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://www.uni-bremen.de/en/wiwi/studies/master/the-economics-of-global-challenges/faq-masters-program-the-economics-of-global-challenges",
+   "verified": true
   }
  ],
  "picks": [
@@ -1682,7 +1706,7 @@
    "funding": "Income-based fees; Lombardy DSU",
    "deadline": "2027-01-20",
    "fit": "medium",
-   "why": "Small city, lower rent, near Milan's finance jobs; non-EU window 12–20 Jan 2027, your English-taught degree counts as B2, €3,550/yr or income-based.",
+   "why": "Small city, lower rent, near Milan's finance jobs; non-EU window 12–20 Jan 2027, €3,550/yr or income-based. You need an IELTS (B2+) certificate to apply, not an MOI letter.",
    "link": "https://portale.unipv.it/it/didattica/corsi-di-laurea/corsi-di-laurea-magistrale/finance",
    "verified": true,
    "added": "2026-10-25"
@@ -2582,6 +2606,19 @@
    "fit": "medium",
    "why": "English-taught analytics degree your grade qualifies for, if you have 4 quantitative modules and a C1 English score; an MOI letter is not accepted.",
    "link": "https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Master/Operations+Research+and+Business+Analytics-p-55760.html",
+   "verified": true
+  },
+  {
+   "id": "de-bremen-egc",
+   "name": "University of Bremen: MSc The Economics of Global Challenges",
+   "country": "de",
+   "kind": "program",
+   "funding": "No tuition; semester fee about €425–450",
+   "deadline": "2027-05-31",
+   "added": "2026-12-27",
+   "fit": "medium",
+   "why": "Takes business graduates with a 2.7 or better and an English-medium letter instead of IELTS; economics rather than finance, and realistic only if an award clears the visa queue.",
+   "link": "https://www.uni-bremen.de/en/wiwi/studies/master/the-economics-of-global-challenges/faq-masters-program-the-economics-of-global-challenges",
    "verified": true
   }
  ]
