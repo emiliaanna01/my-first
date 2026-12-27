@@ -178,7 +178,7 @@ $('setform').addEventListener('submit',e=>{e.preventDefault();if(db)api('shop','
 $('find').addEventListener('input',drawBoard);
 
 const clip=t=>navigator.clipboard.writeText(t).then(()=>toast('Copied.'),()=>toast("Copying isn't allowed here. Select the text and copy it."));
-function loadSetup(){api('setup').then(s=>{setup=s;$('hook').value=s.webhook;$('verify').value=s.verify;$('privacy').value=s.privacy;if(document.activeElement!==$('sheetUrl'))$('sheetUrl').value=s.sheetUrl;
+function loadSetup(){api('setup').then(s=>{setup=s;$('ainame').textContent='Chats are read by '+s.ai+'.';$('hook').value=s.webhook;$('verify').value=s.verify;$('privacy').value=s.privacy;if(document.activeElement!==$('sheetUrl'))$('sheetUrl').value=s.sheetUrl;
  $('sheetgo').textContent=s.sheetUrl?'Save and send again':'Connect the sheet';
  $('fbstate').textContent=!s.hasSecret?'Not ready: add META_APP_SECRET in Netlify and deploy again.':s.facebook?'Connected. Last message came in '+new Date(s.facebook).toLocaleString()+'.':'Waiting for the first message from Facebook.'},e=>toast(why(e)))}
 $('sheetform').addEventListener('submit',async e=>{e.preventDefault();$('sheetgo').disabled=true;try{const r=await api('setup','PATCH',{sheetUrl:$('sheetUrl').value.trim()});toast(`Connected. ${r.sent} ${r.sent===1?'order':'orders'} sent to the sheet.`);loadSetup()}catch(x){toast(why(x))}$('sheetgo').disabled=false});

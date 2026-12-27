@@ -134,6 +134,28 @@ test("the summary sends totals to the AI, never customer details", async () => {
   assert(!/House 12|01700/.test(JSON.stringify(t.aiCalls.at(-1))));
 });
 
+test("with a DeepSeek key, DeepSeek reads the chats and its answers are checked", async () => {
+  assert.match((await t.api("setup")).body.ai, /^Claude/);
+  Object.assign(process.env, { DEEPSEEK_API_KEY: "deep-key", AI_MODEL: "claude-haiku-5-5" });
+  try {
+    assert.equal((await t.api("setup")).body.ai, "DeepSeek (deepseek-flash)", "a Claude model name is not sent to DeepSeek");
+    const claude = t.aiCalls.length, good = JSON.stringify({ kind: "order", items: [{ menu_id: "egg", qty: "2" }, { menu_id: "nope", qty: 1 }], name: null, summary: "Two egg rolls." });
+    for (const first of [{ say: "   " }, { say: "not json" }, { say: '{"kind":"maybe"}' }, { say: good, why: "length" }, { status: 503 }]) {
+      t.deep.push(first, { say: good });
+      const r = await t.api("read", "POST", { text: "2 egg roll" });
+      assert.equal(r.code, 200, JSON.stringify(first)); assert.deepEqual(r.body.items, [{ id: "egg", name: "Egg roll", price: 80, qty: 2 }]); assert.equal(r.body.name, "");
+    }
+    const { url, key, body } = t.deepCalls.at(-1);
+    assert.equal(url, "https://api.deepseek.com/chat/completions"); assert.equal(key, "Bearer deep-key"); assert.equal(body.model, "deepseek-flash");
+    assert.deepEqual(body.response_format, { type: "json_object" }); assert.match(body.messages[0].content, /JSON/);
+    t.deep.push({ say: good }); await t.facebook({ from: "777", text: "2 egg rolls" }); await t.settle();
+    assert.equal((await state()).check.find((c) => c.psid === "777").data.items[0].qty, 2);
+    t.deep.push({ say: "A fine day." }); assert.equal((await t.api("summary", "POST", { day: "2026-05-05" })).body.text, "A fine day.");
+    t.deep.push({ status: 401 }, { status: 401 }); assert.equal((await t.api("read", "POST", { text: "2 egg roll" })).code, 500);
+    assert.equal(t.aiCalls.length, claude, "Claude was not used");
+  } finally { delete process.env.DEEPSEEK_API_KEY; delete process.env.AI_MODEL; }
+});
+
 let bad = 0;
 const log = console.error; console.error = () => {};
 for (const [name, fn] of steps) try { await fn(); console.log("ok   " + name); } catch (e) { bad++; console.log("FAIL " + name + "\n", e); }

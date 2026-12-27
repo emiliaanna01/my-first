@@ -50,7 +50,13 @@ export async function start() {
   process.env.ANTHROPIC_BASE_URL = "http://127.0.0.1:" + (await listen(ai));
 
   const real = globalThis.fetch;
-  globalThis.fetch = async (u, o) => (String(u).startsWith("https://script.google.com/") ? new Response(t.sheetDown ? "<html>error" : t.sheet.post(o.body)) : real(u, o));
+  globalThis.fetch = async (u, o) => (String(u).startsWith("https://script.google.com/") ? new Response(t.sheetDown ? "<html>error" : t.sheet.post(o.body)) : String(u).startsWith("https://api.deepseek.com/") ? deepseek(u, o) : real(u, o));
+  t.deep = []; t.deepCalls = [];
+  const deepseek = async (u, o) => {
+    t.deepCalls.push({ url: String(u), key: o.headers.authorization, body: JSON.parse(o.body) });
+    const a = t.deep.shift() ?? { status: 500 };
+    return a.status ? new Response("{}", { status: a.status }) : Response.json({ choices: [{ finish_reason: a.why ?? "stop", message: { content: a.say } }] });
+  };
   t.fakeSheet = (s) => (t.sheet = fakeSheet(s));
 
   const names = fs.readdirSync(path.join(root, "netlify/functions")), out = path.join(root, "test/.build");

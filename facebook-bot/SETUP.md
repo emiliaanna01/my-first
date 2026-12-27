@@ -10,9 +10,11 @@ Create a new Netlify project from this folder, then add these under Project conf
 | `DASHBOARD_PASSWORD` | The password you will sign in with, at least 10 characters |
 | `META_APP_SECRET` | From your Facebook app: App settings, Basic, App secret |
 | `PAGE_ACCESS_TOKEN` | Optional. Lets the bot show customer names |
-| `AI_MODEL` | Optional. Uses another Claude model, for example a cheaper one |
+| `DEEPSEEK_API_KEY` | Your DeepSeek key. The bot then uses DeepSeek |
+| `ANTHROPIC_API_KEY` | Your own Claude key, if you want Claude instead |
+| `AI_MODEL` | Optional. Another model of the same AI, for example `deepseek-v4-pro` or `claude-haiku-5-5` |
 
-The AI and the database come with Netlify, so they need no keys. The site must be open to visitors, because Facebook has to reach it. The orders stay behind your password.
+The database comes with Netlify. If you add no AI key, the bot uses Claude through Netlify and that uses up Netlify credits. Setup on your order page shows which AI is in use. The site must be open to visitors, because Facebook has to reach it. The orders stay behind your password.
 
 ## 2. Connect Facebook
 You must be an admin of the Page. Menu names at Meta change now and then.

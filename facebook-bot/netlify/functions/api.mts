@@ -5,7 +5,7 @@ import { env, q, saveSetting, secrets, setting } from "../lib/db.mts";
 import * as orders from "../lib/orders.mts";
 import { Bad, isDay, money } from "../lib/orders.mts";
 import * as chats from "../lib/chats.mts";
-import { daySummary, readChat } from "../lib/ai.mts";
+import { aiName, daySummary, readChat } from "../lib/ai.mts";
 import { isSheetUrl, sendToSheet, sheetScript } from "../lib/sheet.mts";
 
 const str = (v: unknown, n: number) => (typeof v === "string" ? v.trim().slice(0, n) : "");
@@ -74,7 +74,7 @@ async function route(req: Request, url: URL, context: Context): Promise<unknown>
 
     case "GET setup": {
       const s = await secrets();
-      return { webhook: url.origin + "/api/facebook", verify: s.verify, privacy: url.origin + "/privacy.html", hasSecret: !!env("META_APP_SECRET"), facebook: (await setting<{ last: number }>("facebook")).last || 0,
+      return { ai: aiName(), webhook: url.origin + "/api/facebook", verify: s.verify, privacy: url.origin + "/privacy.html", hasSecret: !!env("META_APP_SECRET"), facebook: (await setting<{ last: number }>("facebook")).last || 0,
         sheetUrl: (await setting<{ url: string }>("sheet")).url || "", script: sheetScript(s.sheet) };
     }
     case "PATCH setup": {
