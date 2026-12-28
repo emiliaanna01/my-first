@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "Today: work on your GrEnFIn SOP, and enter your 5 Dec IELTS result in the tracker. You need the certificate for Pavia (12–20 Jan), and Italy's Dhaka visa checklist lists only IELTS 6 or higher unless the university verifies your English.",
-    "Macerata: submit the pre-admission by 8 Jan (€20, final-year students accepted) for the 12 Jan non-EU interview.",
-    "Stipendium Hungaricum is extended to 1 Feb 2027, 2 p.m. CET (2 choices), but aim for 15 Jan until the Bangladesh ministry confirms its date. Italy in January: Siena early round 13 Jan, Bergamo 15 Jan (second window 1–31 Jan), Pavia 12–20 Jan (IELTS certificate needed), Cattolica 20 Jan.",
-    "Then: Brescia LMINT (€8,000/yr) by 1 Feb with your degree finished by 15 June; Padua by 1 Mar; Tor Vergata Finance and Banking 11 Jan – 11 Mar; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa by 25 Mar; Sapienza by 30 Apr. Calabria's scholarship call is expected in January."
+    "Today: scan and name your papers as PDFs, and enter your 5 Dec IELTS result in the tracker. You need the certificate for Pavia (12–20 Jan) and Trento (4 Mar), and Italy's Dhaka visa checklist lists only IELTS 6 or higher unless the university verifies your English.",
+    "Bergamo by 15 Jan (second window to 31 Jan): apply to Economics & Finance and Economics and Data Analysis together; both take your NSU English-medium letter. Also in January: Siena early round 13 Jan, Pavia 12–20 Jan, Cattolica 20 Jan.",
+    "Macerata: wait for 11 Jan – 1 Feb. The intake closing 8 Jan is not open to Bangladeshi citizens. Stipendium Hungaricum closes 1 Feb, 2 p.m. CET (2 choices), but aim for 15 Jan until the Bangladesh ministry confirms its date.",
+    "Then: Brescia LMINT (€8,000/yr) by 1 Feb with your degree finished by 15 June; Padua by 1 Mar; Ca' Foscari finance 4 Feb – 4 Mar; Trento by 4 Mar; Tor Vergata Finance and Banking 11 Jan – 11 Mar; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa by 25 Mar; Sapienza by 30 Apr."
    ]
   },
   "sch": {
@@ -241,7 +241,7 @@
     }
    ],
    "next": [
-    "By 31 Dec: EMLE closes for non-Europeans. GrEnFIn closes 7 Jan, 11:00 CET, 11 days away: finish the SOP and draft, and confirm both referees have the portal emails.",
+    "By 31 Dec: EMLE closes for non-Europeans. GrEnFIn closes 7 Jan, 11:00 CET, 10 days away: finish the SOP and portal draft, and confirm both referees have the portal emails.",
     "Fix your 3 Erasmus Mundus choices: DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE, TSM M1 Finance, Lille International Economics); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May), Magdeburg Business Analytics (15 Jun). DAAD's portal and database are offline over the New Year, so use each university's own page."
@@ -616,8 +616,8 @@
    "date": "2026-11-14",
    "added": "2026-11-14",
    "country": "it",
-   "title": "Ca' Foscari finance MA: €2,300/yr, 2027/28 applications from December",
-   "detail": "English-taught MA Economics, Finance and Sustainability needs a 70% CGPA and an online test. Its €10,000 Honours Scholarship needs 85% GPA, above your ~80%.",
+   "title": "Ca' Foscari finance MA: €700/yr for Bangladeshis, your round is 4 Feb – 4 Mar",
+   "detail": "Corrected 28 Dec: with Bangladeshi citizenship the portal shows €700 a year, not €2,300. It needs a 70% CGPA and an online test; the €10,000 Honours Scholarship needs 85% GPA, above your ~80%.",
    "impact": "up",
    "factor": "programmes",
    "link": "https://apply.unive.it/courses/course/262",
@@ -1180,8 +1180,8 @@
    "date": "2026-12-09",
    "added": "2026-12-09",
    "country": "it",
-   "title": "Ca' Foscari business-analytics MA: €2,300/yr, 70% CGPA, no GMAT",
-   "detail": "The official page for the English MA Data Analytics for Business and Society asks for 70% CGPA, 12 ECTS each in economics/business and maths/statistics, and an online test for visa applicants. Applications for visa applicants aren't open yet; no score change.",
+   "title": "Ca' Foscari business-analytics MA: €700/yr for Bangladeshis, 70% CGPA, no GMAT",
+   "detail": "Corrected 28 Dec: the portal shows €700 a year for Bangladeshi visa applicants. It asks for 12 ECTS each in economics/business and maths/statistics plus an online test; 2027/28 applications weren't open yet on 28 Dec.",
    "impact": "up",
    "factor": "programmes",
    "link": "https://apply.unive.it/courses/course/622",
@@ -1240,9 +1240,9 @@
    "date": "2026-12-13",
    "added": "2026-12-13",
    "country": "it",
-   "title": "Trento MSc International Management accepts an English-taught degree",
-   "detail": "Trento's non-EU call takes a previous degree taught entirely in English as B2 proof and awards limited merit scholarships automatically by admission score. The 2027/28 call isn't published yet; last year's closed 4 Mar.",
-   "impact": "up",
+   "title": "Trento MSc International Management: MOI letters not accepted for 2027/28",
+   "detail": "Corrected 28 Dec: the 2027/28 call takes an English-medium statement only from Europeans, so you need a B2 certificate such as IELTS. It closes 4 Mar 2027.",
+   "impact": "down",
    "factor": "admission",
    "link": "https://corsi.unitn.it/en/international-management/enrollment/admission-non-europeans",
    "verified": true
@@ -1337,7 +1337,7 @@
    "added": "2026-12-17",
    "country": "it",
    "title": "Macerata International Finance and Economics accepts an English-taught degree",
-   "detail": "The English-taught LM-16 at Macerata takes a bachelor's taught in English as B2 proof and is one of UniMC's Invest Your Talent programmes. Its last interview slot marked for non-EU applicants is 12 Jan 2027.",
+   "detail": "The English-taught LM-16 at Macerata takes a bachelor's taught in English as B2 proof and is one of UniMC's Invest Your Talent programmes. Bangladeshi citizens can apply from 11 Jan 2027.",
    "impact": "up",
    "factor": "admission",
    "link": "https://corsi.unimc.it/en/ife/how-to-enrol",
@@ -1540,8 +1540,8 @@
    "date": "2026-10-07",
    "added": "2026-12-24",
    "country": "it",
-   "title": "Macerata finance MSc: intake closes 8 Jan, and final-year students can apply",
-   "detail": "More intakes run to 30 Apr, but the course page marks the 12 Jan interview as the strict one for non-EU students. The fee is €20 and you can apply to only one programme.",
+   "title": "Macerata finance MSc: final-year students can apply; your intakes start 11 Jan",
+   "detail": "Corrected 28 Dec: the intake to 8 Jan is not open to Bangladeshi citizens; yours are 11 Jan – 1 Feb, then monthly to 30 Apr. The fee is €20 and you can apply to only one programme.",
    "impact": "up",
    "factor": "admission",
    "link": "https://apply.unimc.it/en_GB/news/new/95-and-complete-your-pre-admission-application-unimc-20272028",
@@ -1630,6 +1630,54 @@
    "factor": "programmes",
    "link": "https://www.uni-bremen.de/en/wiwi/studies/master/the-economics-of-global-challenges/faq-masters-program-the-economics-of-global-challenges",
    "verified": true
+  },
+  {
+   "id": "it-unimc-bd-intake-11jan",
+   "date": "2026-12-28",
+   "added": "2026-12-28",
+   "country": "it",
+   "title": "Macerata: 8 Jan intake is closed to Bangladeshis; yours opens 11 Jan",
+   "detail": "Set to Bangladeshi citizenship, the official portal marks the first two intakes 'not applicable'. Apply 11 Jan – 1 Feb 2027 instead; tuition for you shows as €156 a year.",
+   "impact": "watch",
+   "factor": "admission",
+   "link": "https://apply.unimc.it/en_GB/courses/course/13-ife-international-finance-and-economics-curriculum",
+   "verified": true
+  },
+  {
+   "id": "it-trento-im-2027-call",
+   "date": "2026-12-28",
+   "added": "2026-12-28",
+   "country": "it",
+   "title": "Trento International Management 2027/28 is open to 4 Mar, but needs IELTS",
+   "detail": "The new call rejects English-medium letters from non-EU applicants and needs your degree finished by 30 June. Tuition is €1,500 a year for lower-middle-income countries, with scholarships by ranking.",
+   "impact": "watch",
+   "factor": "admission",
+   "link": "https://corsi.unitn.it/en/international-management/enrollment/admission-non-europeans",
+   "verified": true
+  },
+  {
+   "id": "it-bd-country-fees-2027",
+   "date": "2026-12-28",
+   "added": "2026-12-28",
+   "country": "it",
+   "title": "Italian portals show much lower fees for Bangladeshi citizens",
+   "detail": "Set to Bangladesh, the official pages show Ca' Foscari €700, Padua €983, Pavia €390 and Macerata €156 a year. Italy's cost score already assumed low fees, so it is unchanged.",
+   "impact": "up",
+   "factor": "cost",
+   "link": "https://apply.unive.it/courses/course/262",
+   "verified": true
+  },
+  {
+   "id": "it-unibg-eda-moi",
+   "date": "2026-12-28",
+   "added": "2026-12-28",
+   "country": "it",
+   "title": "Bergamo Economics and Data Analysis takes your MOI letter, by 15 Jan",
+   "detail": "This English-taught Master's accepts an official English-medium certificate and charges €0–2,800 a year by family income. A second window runs to 31 Jan.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://apply.unibg.it/courses/course/15-ma-economics-and-data-analysis",
+   "verified": true
   }
  ],
  "picks": [
@@ -1703,10 +1751,10 @@
    "name": "University of Pavia: MSc Finance",
    "country": "it",
    "kind": "program",
-   "funding": "Income-based fees; Lombardy DSU",
+   "funding": "€390/yr for Bangladeshis, or income-based; Lombardy DSU",
    "deadline": "2027-01-20",
    "fit": "medium",
-   "why": "Small city, lower rent, near Milan's finance jobs; non-EU window 12–20 Jan 2027, €3,550/yr or income-based. You need an IELTS (B2+) certificate to apply, not an MOI letter.",
+   "why": "Small city, lower rent, near Milan's finance jobs; non-EU window 12–20 Jan 2027. You need an IELTS (B2+) certificate to apply, not an MOI letter.",
    "link": "https://portale.unipv.it/it/didattica/corsi-di-laurea/corsi-di-laurea-magistrale/finance",
    "verified": true,
    "added": "2026-10-25"
@@ -1859,7 +1907,7 @@
    "name": "University of Padua: MSc Accounting, Finance & Business Consulting",
    "country": "it",
    "kind": "program",
-   "funding": "€2,950/yr before income-based cuts; excellence scholarship or Veneto DSU possible",
+   "funding": "€983/yr for Bangladeshis; excellence scholarship or Veneto DSU possible",
    "deadline": "2027-03-01",
    "added": "2026-11-11",
    "fit": "high",
@@ -1885,11 +1933,11 @@
    "name": "Ca' Foscari Venice: MA Economics, Finance and Sustainability",
    "country": "it",
    "kind": "program",
-   "funding": "€2,300/yr listed fee; Veneto DSU",
-   "deadline": null,
+   "funding": "€700/yr for Bangladeshis; Veneto DSU possible",
+   "deadline": "2027-03-04",
    "added": "2026-11-14",
    "fit": "medium",
-   "why": "English-taught finance MA whose 70% CGPA bar you clear; 2027/28 applications open from December.",
+   "why": "English-taught finance MA whose 70% CGPA bar you clear; the only round for Bangladeshi visa applicants is 4 Feb – 4 Mar 2027.",
    "link": "https://apply.unive.it/courses/course/262",
    "verified": true
   },
@@ -2327,7 +2375,7 @@
    "name": "Ca' Foscari Venice: MA Data Analytics for Business and Society",
    "country": "it",
    "kind": "program",
-   "funding": "€2,300/yr tuition; Veneto DSU grant possible",
+   "funding": "€700/yr for Bangladeshis; Veneto DSU grant possible",
    "deadline": null,
    "added": "2026-12-09",
    "fit": "high",
@@ -2366,11 +2414,11 @@
    "name": "University of Trento: MSc International Management",
    "country": "it",
    "kind": "program",
-   "funding": "Merit scholarships by admission score; fees by score",
-   "deadline": null,
+   "funding": "€1,500/yr for lower-middle-income countries; merit scholarships by ranking",
+   "deadline": "2027-03-04",
    "added": "2026-12-13",
    "fit": "medium",
-   "why": "Accepts your NSU English-medium letter instead of IELTS and gives scholarships automatically; the 2027/28 call is expected early 2027.",
+   "why": "Open now with automatic merit scholarships and low fees, but it needs an IELTS certificate (no MOI letter) and your degree finished by 30 June 2027.",
    "link": "https://corsi.unitn.it/en/international-management/enrollment/admission-non-europeans",
    "verified": true
   },
@@ -2444,12 +2492,12 @@
    "name": "Macerata MSc International Finance and Economics",
    "country": "it",
    "kind": "program",
-   "funding": "Low fees; UniMC scholarships and Invest Your Talent eligible",
-   "deadline": "2027-01-08",
+   "funding": "€156/yr for Bangladeshis; UniMC scholarships and Invest Your Talent eligible",
+   "deadline": "2027-02-01",
    "added": "2026-12-17",
    "fit": "high",
-   "why": "English-taught finance Master's that accepts your NSU English-medium letter for admission and takes final-year students; apply by 8 Jan for the 12 Jan non-EU interview.",
-   "link": "https://corsi.unimc.it/en/ife/how-to-enrol",
+   "why": "English-taught finance Master's that accepts your NSU English-medium letter for admission and takes final-year students; your intake is 11 Jan – 1 Feb, not the one closing 8 Jan.",
+   "link": "https://apply.unimc.it/en_GB/courses/course/13-ife-international-finance-and-economics-curriculum",
    "verified": true
   },
   {
@@ -2619,6 +2667,19 @@
    "fit": "medium",
    "why": "Takes business graduates with a 2.7 or better and an English-medium letter instead of IELTS; economics rather than finance, and realistic only if an award clears the visa queue.",
    "link": "https://www.uni-bremen.de/en/wiwi/studies/master/the-economics-of-global-challenges/faq-masters-program-the-economics-of-global-challenges",
+   "verified": true
+  },
+  {
+   "id": "it-unibg-eda",
+   "name": "University of Bergamo: Economics and Data Analysis (English)",
+   "country": "it",
+   "kind": "program",
+   "funding": "Fees €0–2,800/yr by income; Lombardy DSU possible",
+   "deadline": "2027-01-15",
+   "added": "2026-12-28",
+   "fit": "high",
+   "why": "A low-cost data-focused Master's that takes your NSU English-medium letter and can be paired with Bergamo Economics & Finance.",
+   "link": "https://apply.unibg.it/courses/course/15-ma-economics-and-data-analysis",
    "verified": true
   }
  ]
