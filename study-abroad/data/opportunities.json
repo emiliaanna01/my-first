@@ -768,6 +768,22 @@
   "verified": true
  },
  {
+  "id": "it-unifi-frm",
+  "country": "Italy",
+  "deadline": "2027-04-09",
+  "deadlineNote": "2027/28 rounds, portal set to Bangladesh and 'non-EU residing abroad': round 1 closes 5 Feb 2027; round 2 runs 15 Feb – 9 Apr 2027 (23:59 GMT). Your bachelor's must already be finished when you apply.",
+  "eligibility": "Strong background in maths, statistics and social sciences, IT/data software familiarity; 'First Class or High Second Class' degree or equivalent; possible online test. English level and MOI acceptance not stated on the official page.",
+  "field": "Finance",
+  "fit": "medium",
+  "funding": "Public university fees (income-based); DSU Toscana grant possible; no programme scholarship listed",
+  "kind": "program",
+  "link": "https://www.unifi.it/en/study-us/degree-programs/second-cycle-degree/finance-and-risk-management",
+  "name": "University of Florence: Master's in Finance and Risk Management (FIRM)",
+  "notes": "Official pages read 2026-12-29. The programme says applications from students who have not completed their undergraduate degree 'will not be considered', so this only works if NSU has awarded your degree by 9 Apr 2027. It also expects a First Class or high Second Class degree; GMAT 580 / Focus 555 or GRE 150V+165Q counts as evidence but isn't stated as compulsory, and a test or interview is possible. English B2 required; MOI acceptance not stated. €30 fee, at least 1 reference. Apply: https://apply.unifi.it/courses/course/28-finance-and-risk-management Rules: https://www.frm.unifi.it/vp-107-prospective-students.html",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "fr-paris1-psme-fin",
   "country": "France",
   "deadline": "2027-04-10",
@@ -956,6 +972,22 @@
   "link": "https://www.wiwi.uni-frankfurt.de/en/study/study-programs/master/master-in-money-macro-and-finance/admission-and-requirements",
   "name": "Goethe Univ. Frankfurt: MSc Money, Macro and Finance",
   "notes": "Competitive and quant-heavy, in Germany's finance capital. Read the official faculty page on 2026-12-04: an English-only bachelor's counts as English proof if your university confirms the language of instruction (NSU MOI letter), otherwise IELTS 7.0. GRE/GMAT quant is optional (19% of the score); bachelor grade weighs 51%; you need 80% of credits done when applying. 40 places a year. Self-funded visa queue in Dhaka still applies.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "it-insubria-geem",
+  "country": "Italy",
+  "deadline": "2027-05-25",
+  "deadlineNote": "2027/28 pre-application form for non-EU applicants opens 25 Jan 2027, 10:00 Rome time, and closes 25 May 2027, 23:59. Apply on opening day if you can.",
+  "eligibility": "Bachelor in business, finance, accounting or economics, awarded from 2021 on, with a final grade of 80% or more. B2 English: certificate or MOI letter (2026/27 course regulations). Interview on Teams.",
+  "field": "Management, Corporate Finance, Applied Economics",
+  "fit": "medium",
+  "funding": "Flat fee about €200/yr for Bangladesh (country group 1) plus about €146–156 registration; Lombardy DSU grant possible (2026/27: up to €8,248 gross, by family income)",
+  "kind": "program",
+  "link": "https://www.uninsubria.eu/master-geem",
+  "name": "University of Insubria (Varese): MSc Global Entrepreneurship Economics and Management (English-taught)",
+  "notes": "Read on official pages 2026-12-29. English-medium letter: the 2026/27 regulations list 'certificate of English at B2 or higher, or MOI letter'; the 2027/28 version isn't out, and the web page only says 'proof of English (B2)'. Your 3.21/4 is about 80.25%, only just over the 80% line, and files are assessed from the highest grade down, so chances are uncertain. The rules speak of the final degree grade and ask for the diploma: email foreign.students.eco@uninsubria.it to ask whether a final-year student can apply and how they convert 3.21/4. The Dhaka visa checklist may still want IELTS 6 even with an MOI letter. Double degrees with Hohenheim, Jena and Bordeaux. Regulations: https://www.uninsubria.eu/sites/sten/files/2026-06/Reg_didattico_CdS_GEEM_ENG.pdf Fees: https://www.uninsubria.eu/services/all-services/enrollment-procedures",
   "status": "to-check",
   "verified": true
  },
@@ -1436,22 +1468,6 @@
   "link": "https://www.unical.it/internazionale/intenational-students/unical-admission/",
   "name": "University of Calabria: MSc Finance and Insurance with UnicalAdmission scholarship",
   "notes": "Read 2026-12-23: the UnicalAdmission page, the 2026/27 call PDF (https://www.unical.it/media/medias/2026/Bando_Unicaladmission_Lauree_Magistrali_aa_26-27_ING.pdf) and the course page (https://www.unical.it/internazionale/intenational-students/international-course-catalogue/finance-and-insurance/). All amounts are 2026/27; recheck when the new call appears. Last year's call asked for a degree already held and conditional enrolment by 10 June, so ask unicaladmission@unical.it whether a final-year student can apply. To keep the money last year: 20 ECTS by 30 Nov of the following year, and 30 ECTS by 10 Aug for renewal.",
-  "status": "to-check",
-  "verified": true
- },
- {
-  "id": "it-unifi-frm",
-  "country": "Italy",
-  "deadline": null,
-  "deadlineNote": "2027/28 rounds for non-EU applicants residing abroad not published yet. An aggregator reports the 2026/27 rounds closed 6 Feb and 17 Apr 2026 (not on the official page).",
-  "eligibility": "Strong background in maths, statistics and social sciences, IT/data software familiarity; 'First Class or High Second Class' degree or equivalent; possible online test. English level and MOI acceptance not stated on the official page.",
-  "field": "Finance",
-  "fit": "medium",
-  "funding": "Public university fees (income-based); DSU Toscana grant possible; no programme scholarship listed",
-  "kind": "program",
-  "link": "https://www.unifi.it/en/study-us/degree-programs/second-cycle-degree/finance-and-risk-management",
-  "name": "University of Florence: Master's in Finance and Risk Management (FIRM)",
-  "notes": "Official pages read 27 Nov 2026: 2-year, 120 ECTS, English-taught, class LM-16. Ask the school (scuola@economia.unifi.it) whether an NSU English-medium letter counts as B2 and what CGPA counts as 'High Second Class'.",
   "status": "to-check",
   "verified": true
  },

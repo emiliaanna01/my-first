@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "countries": [
   {
    "id": "de",
@@ -212,10 +212,10 @@
     }
    ],
    "next": [
-    "Today: scan and name your papers as PDFs, and enter your 5 Dec IELTS result in the tracker. You need the certificate for Pavia (12–20 Jan) and Trento (4 Mar), and Italy's Dhaka visa checklist lists only IELTS 6 or higher unless the university verifies your English.",
+    "Enter your 5 Dec IELTS result in the tracker. You need the certificate for GrEnFIn (7 Jan), Pavia (12–20 Jan) and Trento (4 Mar), and Italy's Dhaka visa checklist lists only IELTS 6 or higher unless the university verifies your English.",
     "Bergamo by 15 Jan (second window to 31 Jan): apply to Economics & Finance and Economics and Data Analysis together; both take your NSU English-medium letter. Also in January: Siena early round 13 Jan, Pavia 12–20 Jan, Cattolica 20 Jan.",
     "Macerata: wait for 11 Jan – 1 Feb. The intake closing 8 Jan is not open to Bangladeshi citizens. Stipendium Hungaricum closes 1 Feb, 2 p.m. CET (2 choices), but aim for 15 Jan until the Bangladesh ministry confirms its date.",
-    "Then: Brescia LMINT (€8,000/yr) by 1 Feb with your degree finished by 15 June; Padua by 1 Mar; Ca' Foscari finance 4 Feb – 4 Mar; Trento by 4 Mar; Tor Vergata Finance and Banking 11 Jan – 11 Mar; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa by 25 Mar; Sapienza by 30 Apr."
+    "Then: Insubria opens 25 Jan (email first about final-year applicants); Brescia LMINT (€8,000/yr) by 1 Feb with your degree finished by 15 June; Padua by 1 Mar; Ca' Foscari finance 4 Feb – 4 Mar; Trento by 4 Mar; Tor Vergata Finance and Banking 11 Jan – 11 Mar; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa by 25 Mar; Sapienza by 30 Apr."
    ]
   },
   "sch": {
@@ -241,7 +241,7 @@
     }
    ],
    "next": [
-    "By 31 Dec: EMLE closes for non-Europeans. GrEnFIn closes 7 Jan, 11:00 CET, 10 days away: finish the SOP and portal draft, and confirm both referees have the portal emails.",
+    "Today: fill in the GrEnFIn portal and save a draft; it closes 7 Jan, 11:00 CET, 9 days away. Confirm both referees have the portal emails. EMLE closes 31 Dec for non-Europeans, only if law and economics interests you.",
     "Fix your 3 Erasmus Mundus choices: DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
     "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE, TSM M1 Finance, Lille International Economics); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May), Magdeburg Business Analytics (15 Jun). DAAD's portal and database are offline over the New Year, so use each university's own page."
@@ -1678,6 +1678,30 @@
    "factor": "programmes",
    "link": "https://apply.unibg.it/courses/course/15-ma-economics-and-data-analysis",
    "verified": true
+  },
+  {
+   "id": "it-insubria-geem-2027",
+   "date": "2026-12-29",
+   "added": "2026-12-29",
+   "country": "it",
+   "title": "Insubria management Master's opens 25 Jan, about €200/yr for Bangladeshis",
+   "detail": "The English-taught course needs an 80% final grade (3.21/4 is about 80.25%) and ranks files from the highest grade down. Its 2026/27 rules accept an English-medium letter; the form closes 25 May 2027.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://www.uninsubria.eu/master-geem",
+   "verified": true
+  },
+  {
+   "id": "it-unifi-frm-2027-rounds",
+   "date": "2026-12-29",
+   "added": "2026-12-29",
+   "country": "it",
+   "title": "Florence finance: rounds to 5 Feb and 9 Apr, but only for finished degrees",
+   "detail": "The portal shows both rounds for Bangladeshi applicants abroad. The programme says it won't consider anyone who hasn't completed their bachelor's, so it works only if your NSU degree is awarded by 9 April.",
+   "impact": "down",
+   "factor": "admission",
+   "link": "https://www.frm.unifi.it/vp-107-prospective-students.html",
+   "verified": true
   }
  ],
  "picks": [
@@ -2155,11 +2179,11 @@
    "country": "it",
    "kind": "program",
    "funding": "Income-based fees; DSU Toscana possible",
-   "deadline": null,
+   "deadline": "2027-04-09",
    "added": "2026-11-27",
-   "fit": "medium",
-   "why": "English-taught finance MSc at a public university with low income-based fees; check whether your NSU English-medium letter counts.",
-   "link": "https://www.unifi.it/en/study-us/degree-programs/second-cycle-degree/finance-and-risk-management",
+   "fit": "low",
+   "why": "A strong finance course with a risk and FinTech angle, but it only considers finished degrees, so it works only if NSU awards yours by 9 April 2027.",
+   "link": "https://apply.unifi.it/courses/course/28-finance-and-risk-management",
    "verified": true
   },
   {
@@ -2680,6 +2704,19 @@
    "fit": "high",
    "why": "A low-cost data-focused Master's that takes your NSU English-medium letter and can be paired with Bergamo Economics & Finance.",
    "link": "https://apply.unibg.it/courses/course/15-ma-economics-and-data-analysis",
+   "verified": true
+  },
+  {
+   "id": "it-insubria-geem",
+   "name": "University of Insubria: MSc Global Entrepreneurship Economics and Management",
+   "country": "it",
+   "kind": "program",
+   "funding": "About €200/yr flat fee; Lombardy DSU possible",
+   "deadline": "2027-05-25",
+   "added": "2026-12-29",
+   "fit": "medium",
+   "why": "Takes business and finance graduates and, under its current rules, an English-medium letter; your CGPA only just clears the 80% line, so apply on 25 January.",
+   "link": "https://www.uninsubria.eu/master-geem",
    "verified": true
   }
  ]
