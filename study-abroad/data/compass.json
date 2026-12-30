@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "countries": [
   {
    "id": "de",
@@ -215,7 +215,7 @@
     "Enter your 5 Dec IELTS result in the tracker. You need the certificate for GrEnFIn (7 Jan), Pavia (12–20 Jan) and Trento (4 Mar), and Italy's Dhaka visa checklist lists only IELTS 6 or higher unless the university verifies your English.",
     "Bergamo by 15 Jan (second window to 31 Jan): apply to Economics & Finance and Economics and Data Analysis together; both take your NSU English-medium letter. Also in January: Siena early round 13 Jan, Pavia 12–20 Jan, Cattolica 20 Jan.",
     "Macerata: wait for 11 Jan – 1 Feb. The intake closing 8 Jan is not open to Bangladeshi citizens. Stipendium Hungaricum closes 1 Feb, 2 p.m. CET (2 choices), but aim for 15 Jan until the Bangladesh ministry confirms its date.",
-    "Then: Insubria opens 25 Jan (email first about final-year applicants); Brescia LMINT (€8,000/yr) by 1 Feb with your degree finished by 15 June; Padua by 1 Mar; Ca' Foscari finance 4 Feb – 4 Mar; Trento by 4 Mar; Tor Vergata Finance and Banking 11 Jan – 11 Mar; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa by 25 Mar; Sapienza by 30 Apr."
+    "Then: Insubria opens 25 Jan (email first about final-year applicants); Brescia LMINT (€8,000/yr) by 1 Feb with your degree finished by 15 June; Padua by 1 Mar; Ca' Foscari finance 4 Feb – 4 Mar; Trento by 4 Mar; Tor Vergata Finance and Banking 11 Jan – 11 Mar and its Economics MSc 11 Jan – 25 Feb; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa by 25 Mar; Sapienza by 30 Apr."
    ]
   },
   "sch": {
@@ -241,8 +241,8 @@
     }
    ],
    "next": [
-    "Today: fill in the GrEnFIn portal and save a draft; it closes 7 Jan, 11:00 CET, 9 days away. Confirm both referees have the portal emails. EMLE closes 31 Dec for non-Europeans, only if law and economics interests you.",
-    "Fix your 3 Erasmus Mundus choices: DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb.",
+    "Today: confirm both referees and check that your GrEnFIn draft is complete with an English certificate; it closes 7 Jan, 11:00 CET, 8 days away. EMLE closes tomorrow, 31 Dec, for non-Europeans, only if law and economics interests you.",
+    "Fix your 3 Erasmus Mundus choices: DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb (10 full scholarships).",
     "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE, TSM M1 Finance, Lille International Economics); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
     "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May), Magdeburg Business Analytics (15 Jun). DAAD's portal and database are offline over the New Year, so use each university's own page."
    ]
@@ -1702,6 +1702,42 @@
    "factor": "admission",
    "link": "https://www.frm.unifi.it/vp-107-prospective-students.html",
    "verified": true
+  },
+  {
+   "id": "it-torvergata-econ-2027-call",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "country": "it",
+   "title": "Tor Vergata Economics 2027/28 takes your MOI letter; opens 11 Jan",
+   "detail": "The official call gives visa applicants two windows, 11 Jan – 25 Feb and 1 Mar – 27 May, with no GMAT needed. Final-year students can have at most 18 ECTS left, and the visa's own English rule still applies. Italy's scores are unchanged.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://economia.uniroma2.it/master-science/economics/call-for-applications-a-y-2027-2028/",
+   "verified": true
+  },
+  {
+   "id": "it-parma-ibd-90pct",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "country": "it",
+   "title": "Parma business Master's: low fees, but 90%+ graduates get preference",
+   "detail": "International Business and Development costs €0–2,000 a year by income and exempts English-taught graduates from a test. It takes at most 40 foreign students, and 2027/28 dates are due within weeks.",
+   "impact": "watch",
+   "factor": "admission",
+   "link": "https://corsi.unipr.it/en/cdlm-ibd/modalita-di-iscrizione-e-scadenze",
+   "verified": true
+  },
+  {
+   "id": "eu-egei-10-scholarships",
+   "date": "2026-12-30",
+   "added": "2026-12-30",
+   "country": "eu",
+   "title": "EGEI confirms 10 full scholarships at €1,400 a month for 2027",
+   "detail": "The official page settles the earlier doubt about a €1,000 figure. Scholarship applications close 28 Feb 2027, later than most Erasmus Mundus programmes.",
+   "impact": "up",
+   "factor": "funding",
+   "link": "https://www.master-egei.eu/how-to-apply/",
+   "verified": true
   }
  ],
  "picks": [
@@ -2278,19 +2314,6 @@
    "verified": true
   },
   {
-   "id": "it-unimib-inteco",
-   "name": "Milano-Bicocca MSc International Economics (English)",
-   "country": "it",
-   "kind": "program",
-   "funding": "€30 fee; income-based tuition; auto-considered for €10,000/yr Bicocca scholarship",
-   "deadline": "2026-12-22",
-   "added": "2026-12-03",
-   "fit": "high",
-   "why": "An English-taught economics Master's in Milan that accepts your NSU English-medium degree instead of IELTS and closes early, on 22 Dec.",
-   "link": "https://apply.unimib.it/courses/course/59-international-economics",
-   "verified": true
-  },
-  {
    "id": "it-unimib-bisp",
    "name": "Bicocca International Scholarship",
    "country": "it",
@@ -2717,6 +2740,32 @@
    "fit": "medium",
    "why": "Takes business and finance graduates and, under its current rules, an English-medium letter; your CGPA only just clears the 80% line, so apply on 25 January.",
    "link": "https://www.uninsubria.eu/master-geem",
+   "verified": true
+  },
+  {
+   "id": "it-torvergata-economics",
+   "name": "Tor Vergata University of Rome: MSc Economics",
+   "country": "it",
+   "kind": "program",
+   "funding": "€0–4,250/yr by family income; LazioDisco grant possible",
+   "deadline": "2027-02-25",
+   "added": "2026-12-30",
+   "fit": "medium",
+   "why": "Accepts an English-medium letter and a business degree, with a data science and econometrics track; a second choice after its Finance and Banking MSc.",
+   "link": "https://economia.uniroma2.it/master-science/economics/call-for-applications-a-y-2027-2028/",
+   "verified": true
+  },
+  {
+   "id": "it-parma-ibd",
+   "name": "University of Parma: International Business and Development",
+   "country": "it",
+   "kind": "program",
+   "funding": "€0–2,000/yr by family income",
+   "deadline": null,
+   "added": "2026-12-30",
+   "fit": "low",
+   "why": "A cheap English-taught back-up, but applicants with 90%+ get preference and you are at about 80%.",
+   "link": "https://apply.unipr.it/courses/course/4",
    "verified": true
   }
  ]
