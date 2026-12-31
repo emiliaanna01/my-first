@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "countries": [
   {
    "id": "de",
@@ -213,7 +213,7 @@
    ],
    "next": [
     "Enter your 5 Dec IELTS result in the tracker. You need the certificate for GrEnFIn (7 Jan), Pavia (12–20 Jan) and Trento (4 Mar), and Italy's Dhaka visa checklist lists only IELTS 6 or higher unless the university verifies your English.",
-    "Bergamo by 15 Jan (second window to 31 Jan): apply to Economics & Finance and Economics and Data Analysis together; both take your NSU English-medium letter. Also in January: Siena early round 13 Jan, Pavia 12–20 Jan, Cattolica 20 Jan.",
+    "Bergamo by 15 Jan (second window to 31 Jan): apply to Economics & Finance and Economics and Data Analysis together; both take your NSU English-medium letter. With IELTS: Siena early round 13 Jan, Pavia Finance and Pavia Economics and Data Analysis 12–20 Jan, Cattolica 20 Jan (IELTS 6.5 for Banking and Finance, 6.0 for Data Analytics).",
     "Macerata: wait for 11 Jan – 1 Feb. The intake closing 8 Jan is not open to Bangladeshi citizens. Stipendium Hungaricum closes 1 Feb, 2 p.m. CET (2 choices), but aim for 15 Jan until the Bangladesh ministry confirms its date.",
     "Then: Insubria opens 25 Jan (email first about final-year applicants); Brescia LMINT (€8,000/yr) by 1 Feb with your degree finished by 15 June; Padua by 1 Mar; Ca' Foscari finance 4 Feb – 4 Mar; Trento by 4 Mar; Tor Vergata Finance and Banking 11 Jan – 11 Mar and its Economics MSc 11 Jan – 25 Feb; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa by 25 Mar; Sapienza by 30 Apr."
    ]
@@ -241,10 +241,10 @@
     }
    ],
    "next": [
-    "Today: confirm both referees and check that your GrEnFIn draft is complete with an English certificate; it closes 7 Jan, 11:00 CET, 8 days away. EMLE closes tomorrow, 31 Dec, for non-Europeans, only if law and economics interests you.",
-    "Fix your 3 Erasmus Mundus choices: DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, EGEI 28 Feb (10 full scholarships).",
+    "Today: finish your GrEnFIn draft, confirm both referees and have an English certificate ready; it closes 7 Jan, 11:00 CET, 7 days away. EMLE closes tonight, 31 Dec, 23:59 CET, for non-Europeans, only if law and economics interests you.",
+    "Fix your 3 Erasmus Mundus choices: DEAI 11 Jan, GLOCAL 14 Jan, M3EP 15 Jan, EPOG or GLOBAL COOP 27 Jan, GLODEP 31 Jan (takes your MOI letter; first ask if your BBA has enough economics), EGEI 28 Feb (10 full scholarships).",
     "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE, TSM M1 Finance, Lille International Economics); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
-    "If you win a German or EU award: Frankfurt MMF (opens 2 Jan), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May), Magdeburg Business Analytics (15 Jun). DAAD's portal and database are offline over the New Year, so use each university's own page."
+    "If you win a German or EU award: Frankfurt MMF (opens 2 Jan; first deadline 31 Jan, takes your MOI letter), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May), Magdeburg Business Analytics (15 Jun). DAAD's portal and database are offline over the New Year, so use each university's own page."
    ]
   },
   "changedOn": "2026-12-25",
@@ -1738,6 +1738,42 @@
    "factor": "funding",
    "link": "https://www.master-egei.eu/how-to-apply/",
    "verified": true
+  },
+  {
+   "id": "eu-glodep-31jan-moi",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "country": "eu",
+   "title": "Erasmus Mundus GLODEP takes your MOI letter; scholarship call closes 31 Jan",
+   "detail": "Tuition plus €1,400 a month, and no reference letters are listed. It needs 60 ECTS of economics, which a BBA Finance may not reach, and gets about 750 applications for 25 places.",
+   "impact": "up",
+   "factor": "funding",
+   "link": "https://glodep.eu/admission/criteria-and-requirements/",
+   "verified": true
+  },
+  {
+   "id": "it-pavia-medip-20jan",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "country": "it",
+   "title": "Pavia economics and data MSc: apply 12–20 Jan, English certificate needed",
+   "detail": "The second 2027/28 call is open to non-EU applicants; the March call opens to you only if seats remain. A B2 certificate is compulsory, so your English-medium letter is not enough. No score change.",
+   "impact": "up",
+   "factor": "programmes",
+   "link": "https://apply.unipv.eu/en_GB/courses/course/218-medip-masters-degree-economics-and-data-analysis-industry-and-policy",
+   "verified": true
+  },
+  {
+   "id": "it-ucsc-bd-ielts-2027",
+   "date": "2026-12-31",
+   "added": "2026-12-31",
+   "country": "it",
+   "title": "Cattolica: Bangladeshi visa applicants must upload IELTS, not an MOI letter",
+   "detail": "The 2027/28 rule names Bangladesh: IELTS 6.0 for Data Analytics for Business and 6.5 for Banking and Finance, uploaded when you apply. A missing or low score means rejection. No score change, as the Dhaka visa checklist already asked for IELTS 6.",
+   "impact": "down",
+   "factor": "language",
+   "link": "https://international.unicatt.it/ucscinternational-2-year-graduate-degrees-english-language-proficiency-requirement-for-laurea-magistrale",
+   "verified": true
   }
  ],
  "picks": [
@@ -2766,6 +2802,45 @@
    "fit": "low",
    "why": "A cheap English-taught back-up, but applicants with 90%+ get preference and you are at about 80%.",
    "link": "https://apply.unipr.it/courses/course/4",
+   "verified": true
+  },
+  {
+   "id": "emjm-glodep",
+   "name": "Erasmus Mundus GLODEP (Global Development Policy)",
+   "country": "eu",
+   "kind": "scholarship",
+   "funding": "Full: tuition + €1,400/month for the top-ranked",
+   "deadline": "2027-01-31",
+   "added": "2026-12-31",
+   "fit": "low",
+   "why": "Your NSU English-medium letter is accepted, but check first that your BBA reaches 60 ECTS of economics.",
+   "link": "https://glodep.eu/admission/criteria-and-requirements/",
+   "verified": true
+  },
+  {
+   "id": "it-pavia-medip",
+   "name": "University of Pavia: MSc Economics and Data Analysis (MEDIP)",
+   "country": "it",
+   "kind": "program",
+   "funding": "€3,550/yr listed, or lower by income or country; DSU grant possible",
+   "deadline": "2027-01-20",
+   "added": "2026-12-31",
+   "fit": "medium",
+   "why": "A data-focused second application on the same portal and dates as Pavia Finance; needs your IELTS result.",
+   "link": "https://apply.unipv.eu/en_GB/courses/course/218-medip-masters-degree-economics-and-data-analysis-industry-and-policy",
+   "verified": true
+  },
+  {
+   "id": "it-ucsc-data-analytics",
+   "name": "Università Cattolica: MSc Data Analytics for Business (Milan)",
+   "country": "it",
+   "kind": "program",
+   "funding": "€9,370/yr; €6,700/yr with UCSC International Scholarship",
+   "deadline": "2027-01-20",
+   "added": "2026-12-31",
+   "fit": "medium",
+   "why": "Matches your business-analytics goal in Milan with IELTS 6.0, but two years would use most of your budget.",
+   "link": "https://international.unicatt.it/ucscinternational-2-year-graduate-degrees-data-analytics-for-business",
    "verified": true
   }
  ]
