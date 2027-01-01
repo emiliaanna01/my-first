@@ -176,22 +176,6 @@
   "verified": true
  },
  {
-  "id": "emjm-deai",
-  "country": "EU (Belgium / Spain / Austria / Italy / France)",
-  "deadline": "2027-01-11",
-  "deadlineNote": "Grant period opened 20 Oct 2026; strict deadline 11 Jan 2027, 12:00 GMT; reference letters by 18 Jan 2027. Self-funded round for non-EU: 1 Mar - 15 May 2027.",
-  "eligibility": "Any 180-ECTS bachelor's from a ranked/WHED-listed university; final-year students may apply. English B2 by test (IELTS Academic 5.5, TOEFL iBT 72); MOI not mentioned. Selection score rewards the share of computer-science credits in your bachelor's.",
-  "field": "Data engineering, AI",
-  "fit": "low",
-  "funding": "Full Erasmus Mundus scholarship (tuition + monthly allowance) for grant-period applicants",
-  "kind": "scholarship",
-  "link": "https://deai.ulb.be/home/students/admission/",
-  "name": "Erasmus Mundus DEAI (Data Engineering and Artificial Intelligence)",
-  "notes": "Read on the official admission page 2026-11-19 (2027-2029 cohort). Real Erasmus Mundus option in data, but a BBA Finance with few CS credits will score low; only worth one of your 3 EM slots if you want a pure data/AI route. Needs your 5 Dec IELTS result before 11 Jan.",
-  "status": "to-check",
-  "verified": true
- },
- {
   "id": "emjm-glocal",
   "country": "EU (UK / Spain / Netherlands …)",
   "deadline": "2027-01-14",
@@ -304,6 +288,22 @@
   "verified": true
  },
  {
+  "id": "emjm-deai",
+  "country": "EU (Belgium / Spain / Austria / Italy / France)",
+  "deadline": "2027-01-18",
+  "deadlineNote": "Moved from 11 Jan: grant applications now close 18 Jan 2027, 11:00 UTC (17:00 Dhaka), strict. Reference letters by 25 Jan 2027. Self-funded round for non-EU: 1 Mar - 15 May 2027.",
+  "eligibility": "Any 180-ECTS bachelor's from a ranked/WHED-listed university; final-year students may apply. English B2 by test (IELTS Academic 5.5, TOEFL iBT 72); MOI not mentioned. Selection score rewards the share of computer-science credits in your bachelor's.",
+  "field": "Data engineering, AI",
+  "fit": "low",
+  "funding": "Full Erasmus Mundus scholarship (tuition + monthly allowance) for grant-period applicants",
+  "kind": "scholarship",
+  "link": "https://deai.ulb.be/home/students/admission/",
+  "name": "Erasmus Mundus DEAI (Data Engineering and Artificial Intelligence)",
+  "notes": "Read on the official admission page 2026-11-19 (2027-2029 cohort); re-read 2027-01-01, when the grant deadline had moved from 11 to 18 Jan. Real Erasmus Mundus option in data, but a BBA Finance with few CS credits will score low; only worth one of your 3 EM slots if you want a pure data/AI route. Needs your IELTS result before 18 Jan.",
+  "status": "to-check",
+  "verified": true
+ },
+ {
   "id": "hu-corvinus-finance",
   "country": "Hungary",
   "deadline": "2027-01-20",
@@ -411,7 +411,7 @@
   "kind": "scholarship",
   "link": "https://www.epog.eu/admission-and-scholarships/admission/",
   "name": "Erasmus Mundus EPOG (Economic Policies for the Global Bifurcation)",
-  "notes": "Can apply WITHOUT IELTS: use an NSU English-medium (MOI) letter. Re-read the official admission page 2026-10-30: deadline 27 Jan 2027, 13:00 Paris time confirmed; English exemption applies if your degree was taught entirely in English; Bachelor GPA should be at least 70% of the scale and you need at least 24 ECTS in economics and 6 ECTS in statistics/econometrics, so check your NSU transcript against those. Apply now; strongest immediate option. Re-checked 2026-11-18 on the official page: still 27 Jan 2027, 13:00 Paris (some aggregators wrongly say 29 Jan); GRE optional; English proof can come by 10 June.",
+  "notes": "Can apply WITHOUT IELTS: use an NSU English-medium (MOI) letter. Re-read the official admission page 2026-10-30: deadline 27 Jan 2027, 13:00 Paris time confirmed; English exemption applies if your degree was taught entirely in English; Bachelor GPA should be at least 70% of the scale and you need at least 24 ECTS in economics and 6 ECTS in statistics/econometrics, so check your NSU transcript against those. Apply now; strongest immediate option. Re-checked 2026-11-18 on the official page: still 27 Jan 2027, 13:00 Paris (some aggregators wrongly say 29 Jan); GRE optional; English proof can come by 10 June. Re-checked 2027-01-01: deadline unchanged. Needs two recommendation letters that assess your ability to follow the EPOG programme, and a statement of purpose of up to 500 words. Final-year students can apply if they graduate by 31 July, with a sworn statement.",
   "status": "to-check",
   "verified": true
  },
@@ -1275,7 +1275,7 @@
   "kind": "search",
   "link": "https://erasmus-plus.ec.europa.eu/node/5906",
   "name": "Erasmus Mundus: 37 new Joint Masters opening for 2027 intake",
-  "notes": "Official Commission page read 2026-10-29: 37 new Erasmus Mundus Joint Masters and 50 design measures selected. I could not tell from that page which are finance-related, so scan the list for finance, economics and data titles. Remember the limit of 3 Erasmus Mundus applications per year.",
+  "notes": "Official Commission page read 2026-10-29: 37 new Erasmus Mundus Joint Masters and 50 design measures selected. I could not tell from that page which are finance-related, so scan the list for finance, economics and data titles. Remember the limit of 3 Erasmus Mundus applications per year. Checked 2027-01-01: NavigAIte EU (AI for Business Transformation, Haaga-Helia) is not open to you, because it needs 24 months of work after your bachelor's and starts in January 2028: https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000104974/valintaperuste",
   "status": "to-check",
   "verified": true
  },
@@ -1440,6 +1440,22 @@
   "verified": true
  },
  {
+  "id": "it-cassino-geb",
+  "country": "Italy",
+  "deadline": null,
+  "deadlineNote": "The university's news page says 2027/28 pre-enrolment opens at the end of January 2027; no closing date found.",
+  "eligibility": "Bachelor's degree with basic accounting, law, economics and statistics. English B2 by a recognised certificate (IELTS 5.5 listed on a Cassino page). Foreign degrees must be from the last five years. No English-medium exemption found.",
+  "field": "Economics, Business",
+  "fit": "medium",
+  "funding": "2027/28 fees not confirmed. Pre-admission fee was €15. Regional DSU grants are income-based.",
+  "kind": "program",
+  "link": "https://www.unicas.it/international-unicas/international-bachelor-master-and-phd-programs/masters-degree-programs/global-economy-and-business",
+  "name": "University of Cassino: MSc Global Economy and Business (English-taught)",
+  "notes": "Found 2027-01-01 through search summaries of unicas.it pages; the site blocked me from opening them, so confirm everything there. A low-cost back-up, more business economics than finance. Check whether final-year students can pre-enrol. News page: https://www.unicas.it/international-unicas/international-bachelor-master-and-phd-programs-enrollment-26-27-now-open/masters-degree-programs/economics-and-entrepreneurship/news-from-the-program/",
+  "status": "to-check",
+  "verified": false
+ },
+ {
   "id": "it-iyt",
   "country": "Italy",
   "deadline": null,
@@ -1580,6 +1596,22 @@
   "link": "https://en.unimib.it/study/information-international-students/bicocca-international-scholarship",
   "name": "Bicocca International Scholarship (University of Milano-Bicocca)",
   "notes": "Official page read 2026-12-03 (shows the 2026/27 call; open-access enrolment had to be confirmed by 15 Mar 2026). Only one award per programme, so it's competitive; apply in the first round (22 Dec for International Economics).",
+  "status": "to-check",
+  "verified": true
+ },
+ {
+  "id": "it-unimore-im",
+  "country": "Italy",
+  "deadline": null,
+  "deadlineNote": "2027/28 call for visa applicants not found on 1 Jan 2027. Last year's window was 10 Jan - 20 Feb 2026, so check from 10 Jan.",
+  "eligibility": "2026/27 rules: bachelor's in economics, marketing, business administration or management, already obtained BEFORE applying. English B2: a university certificate that your bachelor's was taught in English is accepted. One reference letter, CV, personal statement, proof of computer skills.",
+  "field": "Management, International Business",
+  "fit": "low",
+  "funding": "Full fee about €2,200 a year; apply to ER.GO (regional DSU) for a fee exemption, grant and housing (last year's online application was due by end of August). €20 application fee.",
+  "kind": "program",
+  "link": "https://www.unimore.it/en/education/degree-programmes/international-management",
+  "name": "University of Modena and Reggio Emilia (UNIMORE): MSc International Management (English-taught)",
+  "notes": "Read the official 2026/27 call for visa applicants on 2027-01-01 (https://www.unimore.it/sites/default/files/2025-12/IM%2026-27%20eng_0.pdf). Takes an NSU English-medium (MOI) letter, but the Dhaka visa checklist lists IELTS 6. 99 places, minimum score 78/100, mostly on your grades. Low fit only because last year's rules needed a finished degree: ask clm_internationalmanagement@unimore.it whether final-year students can apply for 2027/28.",
   "status": "to-check",
   "verified": true
  },
