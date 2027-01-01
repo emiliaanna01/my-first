@@ -1,0 +1,58 @@
+The Robot Company. A movie in six scenes.
+
+Scene one. The Dream.
+There is a kid with big ideas. That's you. You are the Boss.
+One day you say: "I want a cool game. I want a website. I want a helper that sends me messages every morning."
+But building things is a lot of work. So you hire a team.
+
+Scene two. The Captain in the Sky Castle.
+Your team leader is called Claude. Think of Claude as the Captain.
+The Captain lives in a castle up in the clouds. That castle is a computer far away, on the internet.
+The Captain is very smart. The Captain is great at making plans, and great at checking work.
+But there is one problem. The Captain cannot walk into your house. Your computer at home is locked. The Captain can't touch it.
+
+Scene three. The Builder Robot in Your House.
+Inside your house lives a builder robot. Its name is OpenCode.
+The robot's brain comes from a company called DeepSeek. That brain is cheap and fast.
+The robot can build things on your computer. It can write code, make files, and test things.
+But the robot is a little bit like a new worker. It works hard, but sometimes it makes mistakes. Somebody needs to check its work.
+
+Scene four. The Magic Mailbox.
+So how does the Captain in the sky talk to the robot in your house?
+With a magic mailbox. That mailbox is called GitHub.
+The Captain writes a letter. The letter says: "Robot, please build this. Here is exactly how. And here is how you know you are finished."
+These letters are called tasks. The Captain drops them in the mailbox.
+In your house there is a little mail checker. It is a small program called the runner. Every minute, it peeks into the mailbox.
+When it finds a new letter, it gives it to the robot. The robot builds the thing.
+Then the mail checker writes a letter back. That letter is called a report. It says: "Here is what the robot did. Here is what changed. Here is whether the test passed."
+And it puts the report back in the mailbox.
+
+Scene five. The Teacher Checks the Homework.
+Now the Captain opens the report. But the Captain does not just believe the robot.
+The Captain is like a teacher checking homework. The Captain looks at the real work, and tests it again.
+If it is good, the Captain says: "Great job. Here is your next task."
+If it is wrong, the Captain writes a new letter: "This part is broken. Fix it like this."
+Letters go back and forth, back and forth, until everything really works.
+
+Scene six. The Happy Ending.
+When everything is finished and checked, the Captain comes to you, the Boss, and says:
+"Your project is done. Here is what we built. Here is where it is. Here is how I tested it."
+And you didn't have to do the hard work. You just gave the idea.
+
+Behind the scenes. Your Toy Box.
+Now let's look behind the scenes.
+Your GitHub is like a big toy box. Inside, there are about twenty five different projects all mixed together. A chess game, a study abroad helper, websites, videos, and more. That's why it feels messy.
+Every time you start a new chat with Claude, Claude opens a new notebook to write in. These notebooks are called branches. They get funny names, like "friendly cerf". That's why you see so many strange names.
+There is one special notebook called main. It is supposed to be the neat, best copy. But nobody has copied the new work into it since October. So it is old.
+And one more thing. Your toy box has glass walls. It is public. That means anyone on the internet can look inside. We might want to make the walls solid, so only you can see.
+
+What happens next.
+Step one. You plug in the robot. On your home computer, you set up the mail checker, and turn it on.
+Step two. The Captain sends a tiny test letter. It just says: "Robot, make a program that says hello." If the robot does it, we know the whole team works.
+Step three. We clean up the toy box. Make the neat notebook up to date, and throw away notebooks we don't need. But only when you say yes.
+Step four. You give your first real big idea. And the team builds it.
+
+One safety rule.
+The robot works by itself, without asking. So only let it work in the project folder, and keep a copy of your important stuff somewhere safe.
+
+The end. You are the Boss. Claude is the Captain. The robot is the builder. And GitHub is the magic mailbox.
