@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "countries": [
   {
    "id": "de",
@@ -214,7 +214,7 @@
    "next": [
     "Enter your 5 Dec IELTS result in the tracker. You need the certificate for GrEnFIn (7 Jan), Pavia (12–20 Jan) and Trento (4 Mar), and Italy's Dhaka visa checklist lists only IELTS 6 or higher unless the university verifies your English.",
     "Bergamo by 15 Jan (second window to 31 Jan): apply to Economics & Finance and Economics and Data Analysis together; both take your NSU English-medium letter. With IELTS: Siena early round 13 Jan, Pavia Finance and Pavia Economics and Data Analysis 12–20 Jan, Cattolica 20 Jan (IELTS 6.5 for Banking and Finance, 6.0 for Data Analytics).",
-    "Today: choose 2 Stipendium Hungaricum programmes and start the form; it closes 1 Feb, 2 p.m. CET, but aim for 15 Jan until the Bangladesh ministry confirms its date. Macerata: wait for 11 Jan – 1 Feb, because the intake closing 8 Jan is not open to Bangladeshi citizens.",
+    "Today: email the Bangladesh Ministry of Education to confirm its Stipendium Hungaricum nomination step and date; the form closes 1 Feb, 2 p.m. CET, but aim for 15 Jan until the ministry replies. Macerata: wait for 11 Jan – 1 Feb, because the intake closing 8 Jan is not open to Bangladeshi citizens.",
     "Then: Insubria opens 25 Jan (email first about final-year applicants); Brescia LMINT (€8,000/yr) by 1 Feb with your degree finished by 15 June; Padua by 1 Mar; Ca' Foscari finance 4 Feb – 4 Mar; Trento by 4 Mar; Tor Vergata Finance and Banking 11 Jan – 11 Mar and its Economics MSc 11 Jan – 25 Feb; Ancona 12 Feb – 12 Mar; Palermo 15 Jan – 15 Mar; Genoa by 25 Mar; Sapienza by 30 Apr."
    ]
   },
@@ -241,10 +241,10 @@
     }
    ],
    "next": [
-    "GrEnFIn closes 7 Jan, 11:00 CET, 6 days away: submit by 5 Jan, with both referees confirmed and your English certificate ready.",
+    "GrEnFIn closes 7 Jan, 11:00 CET (16:00 Dhaka), 5 days away: submit by 5 Jan, with both referees confirmed and your English certificate ready.",
     "Fix your 3 Erasmus Mundus choices: GLOCAL 14 Jan, M3EP 15 Jan, DEAI 18 Jan (moved from 11 Jan), EPOG or GLOBAL COOP 27 Jan, GLODEP 31 Jan (takes your MOI letter; first ask if your BBA has enough economics), EGEI 28 Feb (10 full scholarships).",
     "France: Eiffel nominations close 6 Jan 2027; Études en France Master's file by 15 Jan (AMSE, TSM M1 Finance, Lille International Economics); Dauphine M1 Finance 14 Jan – 24 Feb; Paris 1 PSME 26 Jan – 10 Apr.",
-    "If you win a German or EU award: Frankfurt MMF (opens tomorrow, 2 Jan; first deadline 31 Jan, takes your MOI letter), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May), Magdeburg Business Analytics (15 Jun). DAAD's portal and database are offline over the New Year, so use each university's own page."
+    "If you win a German or EU award: Frankfurt MMF (open from today, 2 Jan; first deadline 31 Jan, takes your MOI letter), Ulm (1 Feb – 15 Mar), Tübingen and HWR Berlin (15 May), Mannheim MMFACT (15 May), Magdeburg Business Analytics (15 Jun). DAAD's portal and database are still offline, so use each university's own page."
    ]
   },
   "changedOn": "2026-12-25",
@@ -1810,6 +1810,42 @@
    "factor": "programmes",
    "link": "https://www.unicas.it/international-unicas/international-bachelor-master-and-phd-programs/masters-degree-programs/global-economy-and-business",
    "verified": false
+  },
+  {
+   "id": "de-lmu-fees-2027",
+   "date": "2026-12-23",
+   "added": "2027-01-02",
+   "country": "de",
+   "title": "LMU Munich will charge new non-EU students from winter 2027/28",
+   "detail": "LMU's Senate voted on 17 Dec for fees of €2,500–10,000 a semester, up to €20,000 a year for some Master's. None of your German picks is at LMU and most other states stay tuition-free, so Germany's cost score is unchanged.",
+   "impact": "down",
+   "factor": "cost",
+   "link": "https://www.forschung-und-lehre.de/management/lmu-will-von-studierenden-aus-drittstaaten-kuenftig-bis-zu-20000-euro-8091",
+   "verified": false
+  },
+  {
+   "id": "de-min-wage-1460",
+   "date": "2027-01-01",
+   "added": "2027-01-02",
+   "country": "de",
+   "title": "Germany: minimum wage is €14.60 an hour from 1 January 2027",
+   "detail": "That is 70 cents more than in 2026, and the mini-job limit rises to €633 a month. It helps with living costs once you are there, but part-time pay does not replace the blocked account for the visa.",
+   "impact": "up",
+   "factor": "cost",
+   "link": "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010",
+   "verified": true
+  },
+  {
+   "id": "it-unibo-ipe-moi",
+   "date": "2027-01-02",
+   "added": "2027-01-02",
+   "country": "it",
+   "title": "Bologna International Politics and Economics exempts English-taught degrees",
+   "detail": "The official page says the 2027/28 call is due by spring 2027. Under last cycle's rules 15 of 95 places were reserved for non-EU applicants living abroad, and a degree taught fully in English needed no certificate.",
+   "impact": "up",
+   "factor": "admission",
+   "link": "https://corsi.unibo.it/2cycle/InternationalPoliticsEconomics/how-to-enrol",
+   "verified": true
   }
  ],
  "picks": [
@@ -2904,6 +2940,45 @@
    "why": "A low-cost back-up due to open at the end of January, after your first Italian deadlines; needs a B2 English certificate.",
    "link": "https://www.unicas.it/international-unicas/international-bachelor-master-and-phd-programs/masters-degree-programs/global-economy-and-business",
    "verified": false
+  },
+  {
+   "id": "it-unibo-ipe",
+   "name": "Bologna (Forlì): MSc International Politics and Economics",
+   "country": "it",
+   "kind": "program",
+   "funding": "Income-based fees; ER.GO regional grant possible",
+   "deadline": null,
+   "added": "2027-01-02",
+   "fit": "medium",
+   "why": "Your English-medium letter should count and places are reserved for non-EU applicants abroad, but it is part politics, not a finance degree.",
+   "link": "https://corsi.unibo.it/2cycle/InternationalPoliticsEconomics/how-to-enrol",
+   "verified": true
+  },
+  {
+   "id": "de-oldenburg-aeds",
+   "name": "Oldenburg: MSc Applied Economics and Data Science",
+   "country": "de",
+   "kind": "program",
+   "funding": "Public university; confirm the semester fee",
+   "deadline": "2027-06-15",
+   "added": "2027-01-02",
+   "fit": "medium",
+   "why": "Takes business graduates and teaches data skills, but needs 10 ECTS of mathematics and 5 of econometrics, and your English-medium letter may not count.",
+   "link": "https://uol.de/en/course-of-study/applied-economics-and-data-science-master-619",
+   "verified": true
+  },
+  {
+   "id": "de-rhine-waal-ef",
+   "name": "Rhine-Waal: MSc Economics and Finance",
+   "country": "de",
+   "kind": "program",
+   "funding": "Public university; confirm the semester fee",
+   "deadline": "2027-07-15",
+   "added": "2027-01-02",
+   "fit": "low",
+   "why": "A late-deadline finance back-up for when you have IELTS; an English-medium letter is not accepted.",
+   "link": "https://www.hochschule-rhein-waal.de/en/faculties/society-and-economics/degree-programmes/economics-and-finance-msc",
+   "verified": true
   }
  ]
 }
